@@ -157,8 +157,7 @@ function entryHtml(e){let extra='';
   return '<div class="price">'+fmt(e.price,e.unit)+unitTag+'</div><div class="note">'+extra+
     (e.name?'<br>'+entryNameOf(e)+(LANG!=='EN'&&entryNameOf(e)!==e.name?'<div class="note" style="opacity:.75">'+e.name+'</div>':''):'')+(e.note?'<br>'+e.note:'')+(e.valid_period?'<div class="note" style="opacity:.7">'+(LANG==='ZH'?'有效期 ':'Valid ')+e.valid_period+'</div>':'')+'</div>';}
 function storeBody(d,s){const es=ents(d,s);if(!es.length)return '<div>—</div>';
-  const tag=es.length>1?'<div class="note">'+es.length+' sizes</div>':'';
-  return tag+es.map(entryHtml).join('<hr style="border:0;border-top:1px solid #eee;margin:4px 0">');}
+  return es.map(entryHtml).join('<hr style="border:0;border-top:1px solid #eee;margin:4px 0">');}
 function pick(d,push=true){
   curItem=d;renderItems();
   // Patrick 2026-11-27: each opened group pushes a history entry so the
@@ -177,7 +176,7 @@ function pick(d,push=true){
     const isBest=es.some(e=>e.price!=null&&bestStoreName===s&&(e.unit==='/lb'?'/lb':'ea')===bestGroup);
     const cls=isBest?' class="best"':'';
     const alt='';
-    return '<tr'+cls+'><td><div class="sname"><b>'+s+'</b></div>'+storeBody(d,s)+'</td></tr>';}).join('');
+    return '<tr'+cls+'><td><div class="sname"><b>'+s+'</b>'+(es.length>1?' <span class="note">'+es.length+' sizes</span>':'')+'</div>'+storeBody(d,s)+'</td></tr>';}).join('');
   const dzh=d.name_zh?' <span class="zh">'+d.name_zh+'</span>':'';
   resultEl.innerHTML='<table><tr><th>Store &amp; Price 商店／價格</th></tr>'+rows+'</table>'+
    '<div class="note" style="margin-top:8px">Check units before comparing /lb vs each. Prices converted to per-unit where multi-buy. Flyers may contain errors. Verify in-store.</div>';
