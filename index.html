@@ -46,8 +46,9 @@ header .wkInfo{flex:1;text-align:center;font-size:20px;font-weight:700;color:#1a
   #langBtns .langopt{padding:6px 10px;font-size:13px}
   header .wkInfo{font-size:14px}
 }
-#result table{min-width:420px}
-#result{overflow-x:auto}
+#result table{min-width:0;width:100%;table-layout:fixed}
+#result{overflow-x:hidden}
+#result td{word-break:break-word;overflow-wrap:anywhere}
 #items button{border:0;background:none;text-align:left;padding:9px 12px;cursor:pointer;border-bottom:1px solid #f1e6c2;font-size:14px;display:flex;align-items:center;justify-content:space-between;gap:8px}
 #items button:hover{background:#f2f8f4}
 #items button.active{background:#e3efe8;font-weight:600}
@@ -170,7 +171,8 @@ function pick(d,push=true){
   Object.entries(groups).forEach(([u,arr])=>{const m=Math.min(...arr.map(o=>o.e.price));if(m<bestVal){bestVal=m;bestGroup=u;}});
   let bestStoreName=null;
   if(bestGroup)bestStoreName=groups[bestGroup].reduce((a,b)=>a.e.price<b.e.price?a:b).s;
-  let rows=act.map((s)=>{const es=ents(d,s);
+  const ordered=[...act].sort((a,b)=>(ents(d,b).length>0)-(ents(d,a).length>0));
+  let rows=ordered.map((s)=>{const es=ents(d,s);
     const isBest=es.some(e=>e.price!=null&&bestStoreName===s&&(e.unit==='/lb'?'/lb':'ea')===bestGroup);
     const cls=isBest?' class="best"':'';
     const alt='';
