@@ -153,7 +153,8 @@ function ents(d,s){const x=d.stores[s];if(!x)return [];return Array.isArray(x)?x
 function entryHtml(e){let extra='';
   if(e.member_price!=null)extra+='<span class="badge">Member $'+e.member_price.toFixed(2)+'</span>';
   if(e.regular_price!=null)extra+='<span class="note">reg '+fmt(e.regular_price,e.unit)+'</span>';
-  return '<div class="price">'+fmt(e.price,e.unit)+'</div><div class="note">'+(e.unit==='ea'?'each':e.unit)+extra+
+  const unitTag=(e.unit==='ea')?' each':((e.unit==='/lb'||e.unit==='case')?'':' '+e.unit);
+  return '<div class="price">'+fmt(e.price,e.unit)+unitTag+'</div><div class="note">'+extra+
     (e.name?'<br>'+entryNameOf(e)+(LANG!=='EN'&&entryNameOf(e)!==e.name?'<div class="note" style="opacity:.75">'+e.name+'</div>':''):'')+(e.note?'<br>'+e.note:'')+(e.valid_period?'<div class="note" style="opacity:.7">'+(LANG==='ZH'?'有效期 ':'Valid ')+e.valid_period+'</div>':'')+'</div>';}
 function storeBody(d,s){const es=ents(d,s);if(!es.length)return '<div>—</div>';
   const tag=es.length>1?'<div class="note">'+es.length+' sizes</div>':'';
