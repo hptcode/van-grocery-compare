@@ -65,6 +65,7 @@ th{background:var(--green);color:#fff;font-weight:600}
 td.price{font-size:17px;font-weight:700}
 tr.best td.price{color:#b3121f}
 .badge{display:inline-block;font-size:11px;background:var(--gold);border-radius:6px;padding:2px 6px;margin-left:6px}
+.memprice{display:inline-block;background:#0b7a45;color:#fff;border-radius:6px;padding:1px 8px}
 #storeBtn{padding:8px 12px;border:1px solid #ccc;border-radius:8px;background:#fff;cursor:pointer;font-size:14px}
 #storePanel{position:absolute;top:110%;left:0;z-index:60;background:#fff;border:1px solid #ccc;border-radius:8px;box-shadow:0 4px 14px rgba(0,0,0,.18);min-width:240px;max-height:320px;overflow:auto;padding:4px}
 .srow{display:flex;align-items:center;gap:8px;padding:8px 12px;font-size:14px;cursor:pointer;user-select:none}
@@ -151,10 +152,14 @@ function fmt(v,u){if(v==null)return '—';let s='$'+v.toFixed(2);if(u==='/lb')s+
 function ents(d,s){const x=d.stores[s];if(!x)return [];return Array.isArray(x)?x:[x];}
 function entryHtml(e){
   const unitTag=(e.unit==='ea')?' each':((e.unit==='/lb'||e.unit==='case')?'':' '+e.unit);
-  let line=fmt(e.price,e.unit)+unitTag;   // Patrick: price + member/reg info all on ONE line
+  // Patrick: highlight the member price — green pill when the headline IS the
+  // member price, green pill on the Member badge when members pay less.
+  let line=(e.member_price===e.price)
+    ?'<span class="memprice">'+fmt(e.price,e.unit)+unitTag+'</span>'
+    :fmt(e.price,e.unit)+unitTag;
   if(e.member_price!=null){
-    if(e.member_price===e.price)line+=' <span class="badge">會員價 Member Price</span>';  // headline IS the member price
-    else line+=' <span class="badge">Member $'+e.member_price.toFixed(2)+'</span>';
+    if(e.member_price===e.price)line+=' <span class="badge">會員價 Member Price</span>';
+    else line+=' <span class="memprice">Member $'+e.member_price.toFixed(2)+'</span>';
   }
   if(e.regular_price!=null)line+=' <span class="note">reg '+fmt(e.regular_price,e.unit)+'</span>';
   return '<div class="price">'+line+'</div><div class="note">'+
