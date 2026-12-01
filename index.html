@@ -187,7 +187,7 @@ function pick(d,push=true){
     return '<tr'+cls+'><td><div class="sname"><b>'+s+'</b>'+(es.length>1?' <span class="note">'+es.length+' sizes</span>':'')+'</div>'+storeBody(d,s)+'</td></tr>';}).join('');
   const dzh=d.name_zh?' <span class="zh">'+d.name_zh+'</span>':'';
   resultEl.innerHTML='<table><tr><th>Store &amp; Price 商店／價格</th></tr>'+rows+'</table>'+
-   '<div class="note" style="margin-top:8px">Check units before comparing /lb vs each. Prices converted to per-unit where multi-buy. Contents may contain errors. Verify in-store.</div>';
+   '<div class="note" style="margin-top:8px">Grouping of similar items is best effort — grouped items may not be identical or directly comparable. Check units before comparing /lb vs each. Prices converted to per-unit where multi-buy. Contents may contain errors. Verify in-store.</div>';
   // Mobile: bring the price table into view so users see the prices, not just the title bar
   if(window.matchMedia('(max-width:760px)').matches) resultEl.scrollIntoView({behavior:'smooth',block:'start'});
 }
