@@ -254,18 +254,16 @@ function renderStoreOptions(){
 const wkEl=document.getElementById("wkInfo");
 const WK_DEFAULT=wkEl.innerHTML;
 function _fmtDate(iso){const MN=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];const a=iso.split("-");return MN[+a[1]-1]+" "+(+a[2]);}
-// Patrick 2026-12-01: single-store view shows that store's FULL valid date
-// range (earliest -> furthest across all its items), 3 rows; multi-store
-// keeps the Thursday start-date one-liner
+// Patrick 2026-12-01: ALWAYS the 3-row view — row 1 = OLDEST start date among
+// all items of the selected stores, row 2 = arrow, row 3 = LAST end date among
+// all items (regardless of how many stores are selected)
 function updateWeekRange(){
-  if(selStores.size===1){
-    const s=[...selStores][0];let lo=null,hi=null;
-    for(const d of DATA)for(const e of ents(d,s)){
-      const ms=(e.valid_period||"").match(/\d{4}-\d{2}-\d{2}/g)||[];
-      if(ms.length){if(!lo||ms[0]<lo)lo=ms[0];if(!hi||ms[ms.length-1]>hi)hi=ms[ms.length-1];}
-    }
-    if(lo&&hi){wkEl.innerHTML='<div class="wkRange"><div class="wkDates">'+_fmtDate(lo)+'</div><div class="wkArrow">▼</div><div class="wkDates">'+_fmtDate(hi)+'</div></div>';return;}
+  let lo=null,hi=null;
+  for(const d of DATA)for(const s of selStores)for(const e of ents(d,s)){
+    const ms=(e.valid_period||"").match(/\d{4}-\d{2}-\d{2}/g)||[];
+    if(ms.length){if(!lo||ms[0]<lo)lo=ms[0];if(!hi||ms[ms.length-1]>hi)hi=ms[ms.length-1];}
   }
+  if(lo&&hi){wkEl.innerHTML='<div class="wkRange"><div class="wkDates">'+_fmtDate(lo)+'</div><div class="wkArrow">▼</div><div class="wkDates">'+_fmtDate(hi)+'</div></div>';return;}
   wkEl.innerHTML=WK_DEFAULT;
 }
 function applyStoreChange(v){
