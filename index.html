@@ -205,7 +205,9 @@ function renderItems(){
   const list=DATA.filter(d=>(curCat==='ALL'||!curCat||d.category===curCat)&&
     (!q||(d.name.toLowerCase().includes(q)||(d.name_zh||'').includes(q)||(d.search||'').includes(q)))&&
     act.some(s=>ents(d,s).length));
-  if(act.length===1)list.sort((a,b)=>{const ia=CAT_ORDER.indexOf(a.category),ib=CAT_ORDER.indexOf(b.category);
+  // Patrick 2026-12-02: ALWAYS sort the Items column by the 34-category
+  // order, regardless of how many stores are selected
+  list.sort((a,b)=>{const ia=CAT_ORDER.indexOf(a.category),ib=CAT_ORDER.indexOf(b.category);
     return (ia<0?999:ia)-(ib<0?999:ib)||a.name.localeCompare(b.name);});
   itemsEl.innerHTML='';
   emptyEl.style.display=list.length?'none':'block';
