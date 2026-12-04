@@ -59,9 +59,9 @@
 28,Korean Shine Muscat Grapes,韓國香印提子五百克,Fresh Fruits,Shine Muscat Grape (Korea),晴王葡萄(韓國),T&T 大統華,8.88,/lb,2026-11-27 to 2026-12-03,
 28,Korean Shine Muscat Grapes,韓國香印提子五百克,Fresh Fruits,Shine Muscat Grapes Korean 450G,韓國晴王提子,88 Supermarket,8.88,/ea,2026-11-27 to 2026-12-03,Richmond only 列治文分店限定
 29,Lemons,檸檬,Fresh Fruits,Lemons,檸檬,Buy-Low Foods,5.97,ea,2026-12-03 to 2026-12-09,
-30,Longan 龍眼,龍眼,Fresh Fruits,Longan 2kg,龍眼,Rice World 中國世界,9.99,/ea,2026-11-27 to 2026-12-03,
-30,Longan 龍眼,龍眼,Fresh Fruits,Vietnam Longan Case,精選龍眼兩公斤箱裝,PriceSmart 佳廉,8.99,ea,2026-12-03 to 2026-12-09,
-30,Longan 龍眼,龍眼,Fresh Fruits,Vietnamese longan 2kg,越南龙眼2kg,New Empire 新帝國,11.0,/ea,2026-11-27 to 2026-11-29,per box (箱)
+30,Longan,龍眼,Fresh Fruits,Longan 2kg,龍眼,Rice World 中國世界,9.99,/ea,2026-11-27 to 2026-12-03,
+30,Longan,龍眼,Fresh Fruits,Vietnam Longan Case,精選龍眼兩公斤箱裝,PriceSmart 佳廉,8.99,ea,2026-12-03 to 2026-12-09,
+30,Longan,龍眼,Fresh Fruits,Vietnamese longan 2kg,越南龙眼2kg,New Empire 新帝國,11.0,/ea,2026-11-27 to 2026-11-29,per box (箱)
 31,Mandarins,柑子,Fresh Fruits,Chinese Mandarin Oranges,Topsweet 中國柑橘,Save-On-Foods,6.99,ea,2026-12-03 to 2026-12-09,
 31,Mandarins,柑子,Fresh Fruits,Chinese Mandarins 4 lb Case Product of China 1.81 kg,中國柑橘 4 磅 箱 中國產品 1.81 公斤,FreshCo,5.99,ea,2026-12-03 to 2026-12-09,
 31,Mandarins,柑子,Fresh Fruits,Halos Mandarin 2LB,Halos 國語2LB,H-Mart 韓亞龍,4.88,/ea,2026-12-03 to 2026-12-09,Downtown Store ONLY; Dec 1-31; PROVISIONAL zh - needs review
@@ -150,8 +150,8 @@
 57,Young Coconut,椰青,Fresh Fruits,FRESH COCONUT WITH STRAW,新鮮椰青,Foody World 豐泰,1.94,/ea,2026-11-27 to 2026-12-03,2 for $3.88
 57,Young Coconut,椰青,Fresh Fruits,Green coconut,青椰子,Walmart,3.28,ea,2026-12-03 to 2026-12-09,
 57,Young Coconut,椰青,Fresh Fruits,Young Coconut (Thailand),新鮮椰青(泰國),T&T 大統華,2.0,/ea,2026-11-27 to 2026-12-03,5 for $10.00; or $2.50/ea; No Extra Service
-58,Yulu Pear 玉露香梨,禮盒裝玉露香梨/秋月梨,Fresh Fruits,Pear,秋月梨,PriceSmart 佳廉,2.29,ea,2026-12-03 to 2026-12-09,
-58,Yulu Pear 玉露香梨,禮盒裝玉露香梨/秋月梨,Fresh Fruits,YULU PEAR/QIUYUE PEAR,禮盒裝玉露香梨/秋月梨,Foody World 豐泰,16.88,/CASE,2026-11-27 to 2026-12-03,
+58,Yulu Pear,禮盒裝玉露香梨/秋月梨,Fresh Fruits,Pear,秋月梨,PriceSmart 佳廉,2.29,ea,2026-12-03 to 2026-12-09,
+58,Yulu Pear,禮盒裝玉露香梨/秋月梨,Fresh Fruits,YULU PEAR/QIUYUE PEAR,禮盒裝玉露香梨/秋月梨,Foody World 豐泰,16.88,/CASE,2026-11-27 to 2026-12-03,
 59,A-Choy (Chinese Lettuce),A菜(油麥菜),Fresh Vegetables,A-Choy (Chinese Lettuce),A菜(油麥菜),88 Supermarket,1.98,/lb,2026-11-27 to 2026-12-03,Richmond only 列治文分店限定
 60,ACORN SQUASH,橡果南瓜,Fresh Vegetables,ACORN SQUASH,栗子南瓜,Superstore,0.99,ea,2026-12-03 to 2026-12-09,
 61,Baby Bok Choy,白菜苗,Fresh Vegetables,Baby Bok Choy Mue,白菜苗,88 Supermarket,2.68,/lb,2026-11-27 to 2026-12-03,Richmond only 列治文分店限定
@@ -183,10 +183,10 @@
 67,Carrots,紅蘿蔔,Fresh Vegetables,Organic Carrots,有機紅蘿蔔,Save-On-Foods,4.99,ea,2026-12-03 to 2026-12-09,
 67,Carrots,紅蘿蔔,Fresh Vegetables,Your Fresh Market™ carrots or yellow onions,Your Fresh Market 胡蘿蔔或黃洋蔥,Walmart,2.74,ea,2026-12-03 to 2026-12-09,
 68,Cassava Squash,木薯南瓜,Fresh Vegetables,CASSAVA OR OPO SQUASH,木薯或 OPO 南瓜,No Frills,1.49,ea,2026-12-03 to 2026-12-09,
-69,Cauliflower 椰菜花,椰菜花,Fresh Vegetables,CAULIFLOWER,花椰菜,Freshmart,6.29,ea,2026-12-03 to 2026-12-09,
-69,Cauliflower 椰菜花,椰菜花,Fresh Vegetables,Local Taiwanese Cauliflower Flowers,本地台灣椰菜花,New Empire 新帝國,2.69,/lb,2026-11-27 to 2026-11-29,
-69,Cauliflower 椰菜花,椰菜花,Fresh Vegetables,T. W. Cauliflower,台湾菜花/LB,Big Crazy 柏仁超市,1.98,/lb,2026-11-27 to 2026-12-03,
-69,Cauliflower 椰菜花,椰菜花,Fresh Vegetables,Taiwan Cauliflower,台灣椰菜花,88 Supermarket,1.88,/lb,2026-11-27 to 2026-12-03,Richmond only 列治文分店限定
+69,Cauliflower,椰菜花,Fresh Vegetables,CAULIFLOWER,花椰菜,Freshmart,6.29,ea,2026-12-03 to 2026-12-09,
+69,Cauliflower,椰菜花,Fresh Vegetables,Local Taiwanese Cauliflower Flowers,本地台灣椰菜花,New Empire 新帝國,2.69,/lb,2026-11-27 to 2026-11-29,
+69,Cauliflower,椰菜花,Fresh Vegetables,T. W. Cauliflower,台湾菜花/LB,Big Crazy 柏仁超市,1.98,/lb,2026-11-27 to 2026-12-03,
+69,Cauliflower,椰菜花,Fresh Vegetables,Taiwan Cauliflower,台灣椰菜花,88 Supermarket,1.88,/lb,2026-11-27 to 2026-12-03,Richmond only 列治文分店限定
 70,Celery,芹菜,Fresh Vegetables,Celery Product of USA or Mexico No. I Grade - FreshCo Scene+,美國或墨西哥一級芹菜產品 - FreshCo Scene+,FreshCo,2.99,ea,2026-12-03 to 2026-12-09,
 70,Celery,芹菜,Fresh Vegetables,"CELERY, EACH",芹菜，每個,Freshmart,3.29,ea,2026-12-03 to 2026-12-09,
 71,Chard Lettuce,唐生菜,Fresh Vegetables,chard lettuce,唐生菜,New Empire 新帝國,1.5,/ea,2026-11-27 to 2026-11-29,2 for $2.99
@@ -269,10 +269,10 @@
 118,Red Cabbage,紅甘藍,Fresh Vegetables,red cabbage,紅甘藍,Walmart,0.98,ea,2026-12-03 to 2026-12-09,
 118,Red Cabbage,紅甘藍,Fresh Vegetables,"Rutabaga or Green, Red or Savoy Cabbage",蕪菁甘藍或綠、紅或皺葉甘藍,Safeway,1.27,ea,2026-12-03 to 2026-12-09,
 119,Roma Tomato California,加州羅馬番茄,Fresh Vegetables,Roma Tomato California,加州羅馬番茄,88 Supermarket,2.28,/lb,2026-11-27 to 2026-12-03,Vancouver stores only 只限溫哥華分店 (not Richmond)
-120,Romaine & Cos Lettuce 蘿蔓生菜,菜心,Fresh Vegetables,Romaine Heart 3pcs,羅馬生菜心 3 顆,H-Mart 韓亞龍,2.98,/ea,2026-12-03 to 2026-12-09,Product of Mexico; Arrive on Friday; PROVISIONAL zh - needs review
-120,Romaine & Cos Lettuce 蘿蔓生菜,菜心,Fresh Vegetables,Romaine Hearts,Andy Boy 羅馬生菜心,Safeway,3.99,ea,2026-12-03 to 2026-12-09,
-120,Romaine & Cos Lettuce 蘿蔓生菜,菜心,Fresh Vegetables,Romaine Hearts 3 pk Product of USA or Mexico - FreshCo Scene+,生菜心 3 包 美國或墨西哥產品 - FreshCo Scene+,FreshCo,4.99,ea,2026-12-03 to 2026-12-09,
-120,Romaine & Cos Lettuce 蘿蔓生菜,菜心,Fresh Vegetables,Western Family Romaine Hearts,Western Family 羅馬生菜心,Buy-Low Foods,3.97,ea,2026-12-03 to 2026-12-09,
+120,Romaine & Cos Lettuce,菜心,Fresh Vegetables,Romaine Heart 3pcs,羅馬生菜心 3 顆,H-Mart 韓亞龍,2.98,/ea,2026-12-03 to 2026-12-09,Product of Mexico; Arrive on Friday; PROVISIONAL zh - needs review
+120,Romaine & Cos Lettuce,菜心,Fresh Vegetables,Romaine Hearts,Andy Boy 羅馬生菜心,Safeway,3.99,ea,2026-12-03 to 2026-12-09,
+120,Romaine & Cos Lettuce,菜心,Fresh Vegetables,Romaine Hearts 3 pk Product of USA or Mexico - FreshCo Scene+,生菜心 3 包 美國或墨西哥產品 - FreshCo Scene+,FreshCo,4.99,ea,2026-12-03 to 2026-12-09,
+120,Romaine & Cos Lettuce,菜心,Fresh Vegetables,Western Family Romaine Hearts,Western Family 羅馬生菜心,Buy-Low Foods,3.97,ea,2026-12-03 to 2026-12-09,
 121,Russet Potatoes,大薯仔,Fresh Vegetables,COMPLIMENTS Potatoes,COMPLIMENTS馬鈴薯,Safeway,5.99,ea,2026-12-03 to 2026-12-09,
 121,Russet Potatoes,大薯仔,Fresh Vegetables,"NO NAME® NATURALLY IMPERFECT™ RED OR RUSSET POTATOES, 20 LB BAG",no name NATURALLY IMPERFECT™ 紅色或赤褐色土豆，20 磅袋裝,No Frills,7.0,ea,2026-12-03 to 2026-12-09,
 121,Russet Potatoes,大薯仔,Fresh Vegetables,"NO NAME® NATURALLY IMPERFECT™ RED POTATO, RUSSET POTATO, 20 LB",no name NATURALLY IMPERFECT™ 紅馬鈴薯，赤褐色馬鈴薯，20 磅,Superstore,7.0,ea,2026-12-03 to 2026-12-09,
@@ -293,9 +293,9 @@
 126,Shanghai Bok Choys,上海白菜,Fresh Vegetables,Shanghai Choy Mue,上海菜苗,PriceSmart 佳廉,2.69,ea,2026-12-03 to 2026-12-09,
 127,Shiitake Mushroom,香菇,Fresh Vegetables,Shiitake Mushroom,香菇,H-Mart 韓亞龍,3.98,/lb,2026-12-03 to 2026-12-09,Product of China; PROVISIONAL zh - needs review
 128,Short Siu Choy,短紹菜,Fresh Vegetables,Short Siu Choy,短紹菜,New Pacific 東昇超市,1.29,/LB,2026-11-26 to 2026-11-30,
-129,Sweet Potatoes & Yams 番薯/地瓜,紅心/黃心番薯,Fresh Vegetables,Bulk sweet potatoes,番薯,Walmart,1.44,ea,2026-12-03 to 2026-12-09,
-129,Sweet Potatoes & Yams 番薯/地瓜,紅心/黃心番薯,Fresh Vegetables,Yellow yam,黃山藥,Walmart,7.97,ea,2026-12-03 to 2026-12-09,
-129,Sweet Potatoes & Yams 番薯/地瓜,紅心/黃心番薯,Fresh Vegetables,YELLOW YAMS,黃山藥,No Frills,4.99,ea,2026-12-03 to 2026-12-09,
+129,Sweet Potatoes & Yams,紅心/黃心番薯,Fresh Vegetables,Bulk sweet potatoes,番薯,Walmart,1.44,ea,2026-12-03 to 2026-12-09,
+129,Sweet Potatoes & Yams,紅心/黃心番薯,Fresh Vegetables,Yellow yam,黃山藥,Walmart,7.97,ea,2026-12-03 to 2026-12-09,
+129,Sweet Potatoes & Yams,紅心/黃心番薯,Fresh Vegetables,YELLOW YAMS,黃山藥,No Frills,4.99,ea,2026-12-03 to 2026-12-09,
 130,Taro,芋頭,Fresh Vegetables,Large Taro,大芋頭,T&T 大統華,1.38,/lb,2026-11-27 to 2026-12-03,
 130,Taro,芋頭,Fresh Vegetables,Small Taro Root,紅芽芋仔,88 Supermarket,1.18,/lb,2026-11-27 to 2026-12-03,Richmond only 列治文分店限定
 130,Taro,芋頭,Fresh Vegetables,South American Taro,南美大芋头,New Empire 新帝國,1.69,/lb,2026-11-27 to 2026-11-29,
@@ -311,9 +311,9 @@
 135,White Long Beans,白豆角,Fresh Vegetables,white beans,白豆角,New Empire 新帝國,3.99,/lb,2026-11-27 to 2026-11-29,
 136,Winter Melon,冬瓜,Fresh Vegetables,Dong Gua,冬瓜,Rice World 中國世界,0.69,/lb,2026-11-27 to 2026-12-03,
 136,Winter Melon,冬瓜,Fresh Vegetables,WINTER MELON,冬瓜,Foody World 豐泰,0.88,/LB,2026-11-27 to 2026-12-03,
-137,Yellow & Yukon Gold Potatoes 黃肉馬鈴薯,黃皮薯仔,Fresh Vegetables,Butter Gold Potatoes,Earth Fresh 奶油黃金土豆,Save-On-Foods,7.99,ea,2026-12-03 to 2026-12-09,
-137,Yellow & Yukon Gold Potatoes 黃肉馬鈴薯,黃皮薯仔,Fresh Vegetables,"The Little Potato Co. red, yellow or trio potatoes",The Little Potato Co. 紅、黃或三色土豆,Walmart,3.44,ea,2026-12-03 to 2026-12-09,
-137,Yellow & Yukon Gold Potatoes 黃肉馬鈴薯,黃皮薯仔,Fresh Vegetables,Yellow Potatoes,黃馬鈴薯,Buy-Low Foods,4.97,ea,2026-12-03 to 2026-12-09,
+137,Yellow & Yukon Gold Potatoes,黃皮薯仔,Fresh Vegetables,Butter Gold Potatoes,Earth Fresh 奶油黃金土豆,Save-On-Foods,7.99,ea,2026-12-03 to 2026-12-09,
+137,Yellow & Yukon Gold Potatoes,黃皮薯仔,Fresh Vegetables,"The Little Potato Co. red, yellow or trio potatoes",The Little Potato Co. 紅、黃或三色土豆,Walmart,3.44,ea,2026-12-03 to 2026-12-09,
+137,Yellow & Yukon Gold Potatoes,黃皮薯仔,Fresh Vegetables,Yellow Potatoes,黃馬鈴薯,Buy-Low Foods,4.97,ea,2026-12-03 to 2026-12-09,
 138,Your Fresh Market Salad Greens,Your Fresh Market 沙拉蔬菜,Fresh Vegetables,Your Fresh Market salad greens,Your Fresh Market 沙拉蔬菜,Walmart,4.47,ea,2026-12-03 to 2026-12-09,
 138,Your Fresh Market Salad Greens,Your Fresh Market 沙拉蔬菜,Fresh Vegetables,Your Fresh Market™ salad greens,Your Fresh Market 沙拉蔬菜,Walmart,4.47,ea,2026-12-03 to 2026-12-09,
 139,YU CHOY SUM,新鮮油菜芯,Fresh Vegetables,Yu Choy Junior/Gai Lan Junior,油菜苗/芥蘭苗,T&T 大統華,3.68,/lb,2026-11-27 to 2026-12-03,
@@ -356,10 +356,10 @@
 164,Flavoured Dried Tofu,豆乾,Tofu,T&T Organic Pressed Tofu 280g,大統華有機豆乾 280g,T&T 大統華,3.17,/ea,2026-11-27 to 2026-12-03,
 165,Fresh Med Firm Tofu,頂好鮮豆腐,Tofu,Fresh Med Firm Tofu,頂好鮮豆腐,PriceSmart 佳廉,2.49,ea,2026-12-03 to 2026-12-09,
 165,Fresh Med Firm Tofu,頂好鮮豆腐,Tofu,"SUNRISE TOFU EXTRA FIRM, 350 G","Sunrise 特硬豆腐, 350 G",Freshmart,2.99,ea,2026-12-03 to 2026-12-09,
-166,fried bean curd roll 腐皮卷,頂好牌響鈴卷,Tofu,AC 3-Second Crispy Bean Curd Roll,3秒響鈴卷,超市2000,4.79,/ea,2026-11-27 to 2026-11-29,reg $5.29/ea
-166,fried bean curd roll 腐皮卷,頂好牌響鈴卷,Tofu,Superior Fried Bean Curd Roll,Superior Fried響鈴卷,PriceSmart 佳廉,3.89,ea,2026-12-03 to 2026-12-09,
-166,fried bean curd roll 腐皮卷,頂好牌響鈴卷,Tofu,Superior Fried Bean Curd Roll 120G,Superior Fried牌響鈴卷,88 Supermarket,4.28,/ea,2026-11-27 to 2026-12-03,Vancouver stores only 只限溫哥華分店 (not Richmond)
-166,fried bean curd roll 腐皮卷,頂好牌響鈴卷,Tofu,Superior Fried Bean Curd Roll 120g,Superior Fried饅鈴之卷,New Pacific 東昇超市,4.29,/EA,2026-11-26 to 2026-11-30,continues from p3
+166,Fried Bean Curd Roll,頂好牌響鈴卷,Tofu,AC 3-Second Crispy Bean Curd Roll,3秒響鈴卷,超市2000,4.79,/ea,2026-11-27 to 2026-11-29,reg $5.29/ea
+166,Fried Bean Curd Roll,頂好牌響鈴卷,Tofu,Superior Fried Bean Curd Roll,Superior Fried響鈴卷,PriceSmart 佳廉,3.89,ea,2026-12-03 to 2026-12-09,
+166,Fried Bean Curd Roll,頂好牌響鈴卷,Tofu,Superior Fried Bean Curd Roll 120G,Superior Fried牌響鈴卷,88 Supermarket,4.28,/ea,2026-11-27 to 2026-12-03,Vancouver stores only 只限溫哥華分店 (not Richmond)
+166,Fried Bean Curd Roll,頂好牌響鈴卷,Tofu,Superior Fried Bean Curd Roll 120g,Superior Fried饅鈴之卷,New Pacific 東昇超市,4.29,/EA,2026-11-26 to 2026-11-30,continues from p3
 167,KuoHua Seasoned Bean Curd Strips 227g,KuoHua五香干絲,Tofu,KuoHua Seasoned Bean Curd Strips 227g,KuoHua五香干絲,New Pacific 東昇超市,2.99,/EA,2026-11-26 to 2026-11-30,
 168,Risheng Hometown Tofu Pu 160g,日昇家鄉豆腐樸160g,Tofu,Risheng Hometown Tofu Pu 160g,日昇家鄉豆腐樸160g,New Empire 新帝國,3.79,/ea,2026-11-27 to 2026-11-29,
 169,Soft Tofu,滑豆腐,Tofu,Risheng Fresh Smooth Tofu King 700g,日昇鮮裝滑豆腐皇700g,New Empire 新帝國,2.99,/ea,2026-11-27 to 2026-11-29,
@@ -381,8 +381,8 @@
 177,Beef Omasum,牛柏葉,Beef,PREVIOUSLY FROZEN BEEF TRIPE OMASUM,鮮冰黑毛肚,Foody World 豐泰,6.99,/LB,2026-11-27 to 2026-12-03,
 178,Beef Plate Thin Sliced,牛肉板薄切,Beef,Beef Plate Thin Sliced,牛肉板薄切,H-Mart 韓亞龍,13.98,/lb,2026-12-03 to 2026-12-09,PROVISIONAL zh - needs review
 179,Beef Ribeye Bulgogi,肉眼韓式燒烤牛肉片,Beef,Beef Ribeye Bulgogi,肉眼韓式燒烤牛肉片,H-Mart 韓亞龍,13.48,/lb,2026-12-03 to 2026-12-09,
-180,beef shank boneless 無骨,牛𦟌／金錢腱,Beef,"Beef Shank (Fresh, Boneless)","牛腱(新鮮,無骨)",T&T 大統華,8.96,/lb,2026-11-27 to 2026-11-30,4 Days Only
-180,beef shank boneless 無骨,牛𦟌／金錢腱,Beef,Beef Shank Silver Meat,金錢腱,New Pacific 東昇超市,10.99,/LB,2026-11-26 to 2026-11-30,
+180,Beef Shank Boneless,牛𦟌／金錢腱,Beef,"Beef Shank (Fresh, Boneless)","牛腱(新鮮,無骨)",T&T 大統華,8.96,/lb,2026-11-27 to 2026-11-30,4 Days Only
+180,Beef Shank Boneless,牛𦟌／金錢腱,Beef,Beef Shank Silver Meat,金錢腱,New Pacific 東昇超市,10.99,/LB,2026-11-26 to 2026-11-30,
 181,Beef Short Plate,雪花肥牛,Beef,Beef Short Plate,一磅裝雪花肥牛,Rice World 中國世界,8.99,/ea,2026-11-27 to 2026-12-03,1-lb pack (Hotpot Hero)
 181,Beef Short Plate,雪花肥牛,Beef,Frozen Beef Short Plate,急凍牛腩 (Short Plate),Rice World 中國世界,5.79,/lb,2026-11-27 to 2026-12-03,
 182,"Beef Short Rib (Fresh, Boneless)","牛小排/牛坑腩(新鮮,無骨)",Beef,"Beef Short Rib (Fresh, Boneless)","牛小排/牛坑腩(新鮮,無骨)",T&T 大統華,19.97,/lb,2026-11-27 to 2026-12-03,
@@ -471,19 +471,19 @@
 243,Pork Hind Feet,豬腳,Pork,Fresh Whole Pork Hock,新鮮元蹄袋裝,88 Supermarket,1.88,/lb,2026-11-27 to 2026-12-03,Hot Deal; Vancouver stores only 只限溫哥華分店 (not Richmond)
 243,Pork Hind Feet,豬腳,Pork,Frozen Pork Feet Cut,急凍切粒豬腳仔,88 Supermarket,1.98,/lb,2026-11-27 to 2026-12-03,Kingsway only 僅限KINGSWAY分店
 243,Pork Hind Feet,豬腳,Pork,Pork Hind Feet,豬腳,Chong Lee 昌利,1.99,/lb,2026-11-27 to 2026-12-03,Reg $2.49
-244,Pork Loin boneless 無骨,新鮮無骨豬裡肌肉和肋骨組合排骨,Pork,COV Pork Loin Boneless,COV大里肌,Rice World 中國世界,3.59,/lb,2026-11-27 to 2026-12-03,
-244,Pork Loin boneless 無骨,新鮮無骨豬裡肌肉和肋骨組合排骨,Pork,Fresh Boneless Pork Loin Centre and Rib Combo Chops,新鮮無骨豬裡肌肉和肋骨組合排骨,Safeway,5.99,ea,2026-12-03 to 2026-12-09,
-244,Pork Loin boneless 無骨,新鮮無骨豬裡肌肉和肋骨組合排骨,Pork,Fresh Boneless Pork Loin Chops,新鮮梅頭豬扒,88 Supermarket,3.88,/lb,2026-11-26 to 2026-12-02,All BC stores 全分店適用
-244,Pork Loin boneless 無骨,新鮮無骨豬裡肌肉和肋骨組合排骨,Pork,Fresh Boneless Pork Loin Roast,新鮮無骨豬肉眼,88 Supermarket,3.68,/lb,2026-11-27 to 2026-12-03,Richmond only 列治文分店限定
-244,Pork Loin boneless 無骨,新鮮無骨豬裡肌肉和肋骨組合排骨,Pork,Fresh Boneless Pork Loins Cryovac 1/2 Loins 5.49/kg,新鮮無骨豬腰肉 Cryovac 1/2 腰肉 5.49/kg,FreshCo,2.49,ea,2026-12-03 to 2026-12-09,
-244,Pork Loin boneless 無骨,新鮮無骨豬裡肌肉和肋骨組合排骨,Pork,Fresh Pork Loin,新鮮豬柳肉,超市2000,5.99,/lb,2026-11-27 to 2026-11-29,reg $6.99/lb
+244,Pork Loin Boneless,新鮮無骨豬裡肌肉和肋骨組合排骨,Pork,COV Pork Loin Boneless,COV大里肌,Rice World 中國世界,3.59,/lb,2026-11-27 to 2026-12-03,
+244,Pork Loin Boneless,新鮮無骨豬裡肌肉和肋骨組合排骨,Pork,Fresh Boneless Pork Loin Centre and Rib Combo Chops,新鮮無骨豬裡肌肉和肋骨組合排骨,Safeway,5.99,ea,2026-12-03 to 2026-12-09,
+244,Pork Loin Boneless,新鮮無骨豬裡肌肉和肋骨組合排骨,Pork,Fresh Boneless Pork Loin Chops,新鮮梅頭豬扒,88 Supermarket,3.88,/lb,2026-11-26 to 2026-12-02,All BC stores 全分店適用
+244,Pork Loin Boneless,新鮮無骨豬裡肌肉和肋骨組合排骨,Pork,Fresh Boneless Pork Loin Roast,新鮮無骨豬肉眼,88 Supermarket,3.68,/lb,2026-11-27 to 2026-12-03,Richmond only 列治文分店限定
+244,Pork Loin Boneless,新鮮無骨豬裡肌肉和肋骨組合排骨,Pork,Fresh Boneless Pork Loins Cryovac 1/2 Loins 5.49/kg,新鮮無骨豬腰肉 Cryovac 1/2 腰肉 5.49/kg,FreshCo,2.49,ea,2026-12-03 to 2026-12-09,
+244,Pork Loin Boneless,新鮮無骨豬裡肌肉和肋骨組合排骨,Pork,Fresh Pork Loin,新鮮豬柳肉,超市2000,5.99,/lb,2026-11-27 to 2026-11-29,reg $6.99/lb
 245,Pork picnic roast,野餐烤豬肉,Pork,Pork picnic roast,野餐烤豬肉,Walmart,2.97,ea,2026-12-03 to 2026-12-09,
-246,pork shoulder/butt boneless 無骨,枚頭肉／梅肉／叉燒肉,Pork,COV Pork Shoulder Boneless,COV叉燒肉,Rice World 中國世界,2.99,/lb,2026-11-27 to 2026-12-03,
-246,pork shoulder/butt boneless 無骨,枚頭肉／梅肉／叉燒肉,Pork,Fresh Boneless Pork Shoulder Butt,新鮮梅頭豬肉,New Empire 新帝國,4.99,/lb,2026-11-27 to 2026-11-29,
-246,pork shoulder/butt boneless 無骨,枚頭肉／梅肉／叉燒肉,Pork,Fresh Boneless Pork Shoulder Butt Roast,新鮮無骨梅頭肉,88 Supermarket,2.98,/lb,2026-11-27 to 2026-12-03,Hot Deal; Richmond only 列治文分店限定
-246,pork shoulder/butt boneless 無骨,枚頭肉／梅肉／叉燒肉,Pork,FRESH PORK BUTT,新鮮全自然梅頭（叉燒肉）,Foody World 豐泰,2.99,/LB,2026-11-27 to 2026-12-03,
-246,pork shoulder/butt boneless 無骨,枚頭肉／梅肉／叉燒肉,Pork,Pork Butt Chunks,豬屁股塊,H-Mart 韓亞龍,5.98,/lb,2026-12-03 to 2026-12-09,Metro-Vancouver Stores ONLY; Korean name likely 순육갈비/앞다리살 (small print approximate); PROVISIONAL zh - needs review
-246,pork shoulder/butt boneless 無骨,枚頭肉／梅肉／叉燒肉,Pork,"Pork Shoulder Butt (Fresh, Boneless)","叉燒肉(新鮮,無骨)",T&T 大統華,4.47,/lb,2026-11-27 to 2026-12-03,
+246,Pork Shoulder/butt Boneless,枚頭肉／梅肉／叉燒肉,Pork,COV Pork Shoulder Boneless,COV叉燒肉,Rice World 中國世界,2.99,/lb,2026-11-27 to 2026-12-03,
+246,Pork Shoulder/butt Boneless,枚頭肉／梅肉／叉燒肉,Pork,Fresh Boneless Pork Shoulder Butt,新鮮梅頭豬肉,New Empire 新帝國,4.99,/lb,2026-11-27 to 2026-11-29,
+246,Pork Shoulder/butt Boneless,枚頭肉／梅肉／叉燒肉,Pork,Fresh Boneless Pork Shoulder Butt Roast,新鮮無骨梅頭肉,88 Supermarket,2.98,/lb,2026-11-27 to 2026-12-03,Hot Deal; Richmond only 列治文分店限定
+246,Pork Shoulder/butt Boneless,枚頭肉／梅肉／叉燒肉,Pork,FRESH PORK BUTT,新鮮全自然梅頭（叉燒肉）,Foody World 豐泰,2.99,/LB,2026-11-27 to 2026-12-03,
+246,Pork Shoulder/butt Boneless,枚頭肉／梅肉／叉燒肉,Pork,Pork Butt Chunks,豬屁股塊,H-Mart 韓亞龍,5.98,/lb,2026-12-03 to 2026-12-09,Metro-Vancouver Stores ONLY; Korean name likely 순육갈비/앞다리살 (small print approximate); PROVISIONAL zh - needs review
+246,Pork Shoulder/butt Boneless,枚頭肉／梅肉／叉燒肉,Pork,"Pork Shoulder Butt (Fresh, Boneless)","叉燒肉(新鮮,無骨)",T&T 大統華,4.47,/lb,2026-11-27 to 2026-12-03,
 247,Pork Side Ribs-Whole,原塊西排骨,Pork,Pork Side Ribs-Whole,原塊西排骨,New Pacific 東昇超市,4.59,/LB,2026-11-26 to 2026-11-30,
 248,Pork Soft Bones,豬軟骨,Pork,Pork Soft Bones,豬軟骨,Chong Lee 昌利,4.49,/lb,2026-11-27 to 2026-12-03,Reg $4.99
 249,PREVIOUSLY FROZEN PORK TRIPE,鮮冰豬大肚,Pork,PREVIOUSLY FROZEN PORK TRIPE,鮮冰豬大肚,Foody World 豐泰,2.99,/LB,2026-11-27 to 2026-12-03,
@@ -544,8 +544,8 @@
 294,"PC® CHICKEN WINGS, 907 G",PC® 雞翅，907 公克,Poultry,"PC® CHICKEN WINGS, 907 G",PC® 雞翅，907 公克,No Frills,15.0,ea,2026-12-03 to 2026-12-09,
 295,"PC® SHAWARMA CHICKEN BREAST STRIPS, 300 G",PC 沙瓦瑪雞胸肉條，300 克,Poultry,"PC® SHAWARMA CHICKEN BREAST STRIPS, 300 G",PC 沙瓦瑪雞胸肉條，300 克,No Frills,13.0,ea,2026-12-03 to 2026-12-09,
 296,"PC® THE GREAT CANADIAN COTTAGE ROAST, 1 KG",PC 優質加拿大小屋烤肉，1 公斤,Poultry,"PC® THE GREAT CANADIAN COTTAGE ROAST, 1 KG",PC 優質加拿大小屋烤肉，1 公斤,Superstore,14.0,ea,2026-12-03 to 2026-12-09,
-297,skinless chicken breast boneless 無骨,去骨無皮雞胸肉,Poultry,"BONELESS, SKINLESS CHICKEN BREAST FILLETS FRESH, UP TO, 925 G",新鮮去骨去皮雞胸肉，最多 925 克,Superstore,15.0,ea,2026-12-03 to 2026-12-09,
-297,skinless chicken breast boneless 無骨,去骨無皮雞胸肉,Poultry,Fresh Boneless Skinless Chicken Breast,新鮮無骨去皮雞胸肉,88 Supermarket,5.98,/lb,2026-11-27 to 2026-12-03,Richmond only 列治文分店限定
+297,Skinless Chicken Breast Boneless,去骨無皮雞胸肉,Poultry,"BONELESS, SKINLESS CHICKEN BREAST FILLETS FRESH, UP TO, 925 G",新鮮去骨去皮雞胸肉，最多 925 克,Superstore,15.0,ea,2026-12-03 to 2026-12-09,
+297,Skinless Chicken Breast Boneless,去骨無皮雞胸肉,Poultry,Fresh Boneless Skinless Chicken Breast,新鮮無骨去皮雞胸肉,88 Supermarket,5.98,/lb,2026-11-27 to 2026-12-03,Richmond only 列治文分店限定
 298,Smoky Maple or Sweet Chili Chicken,Sikorski 煙楓或甜辣雞,Poultry,Smoky Maple or Sweet Chili Chicken,Sikorski 煙楓或甜辣雞,Safeway,3.99,ea,2026-12-03 to 2026-12-09,
 299,"SUFRA® HALAL CHICKEN BREAST, UP TO 1.505 KG",Sufra 清真雞胸肉，重達 1.505 公斤,Poultry,"SUFRA® HALAL CHICKEN BREAST, UP TO 1.505 KG",Sufra 清真雞胸肉，重達 1.505 公斤,Superstore,30.0,ea,2026-12-03 to 2026-12-09,
 300,"SUFRA® HALAL EXTRA LEAN GROUND CHICKEN, 454 G",Sufra 清真超低脂絞雞肉，454 公克,Poultry,"SUFRA® HALAL EXTRA LEAN GROUND CHICKEN, 454 G",Sufra 清真超低脂絞雞肉，454 公克,Superstore,9.0,ea,2026-12-03 to 2026-12-09,
@@ -678,9 +678,9 @@
 405,Ligo sardines,Ligo 沙丁魚,Seafood,Ligo sardines,Ligo 沙丁魚,Walmart,0.97,ea,2026-12-03 to 2026-12-09,
 406,Live Barra,游水桂花魚,Seafood,Live Barra,游水桂花魚,PriceSmart 佳廉,17.99,ea,2026-12-03 to 2026-12-09,
 407,Live Dungeness Crab,生猛大蟹,Seafood,Live Dungeness Crab,生猛大蟹,PriceSmart 佳廉,14.99,ea,2026-12-03 to 2026-12-09,
-408,live geoduck 象拔蚌,象拔蚌,Seafood,"Geoduck (Live, B Grade)","象拔蚌(游水,B級)",T&T 大統華,23.97,/lb,2026-11-27 to 2026-11-30,4 Days Only
-408,live geoduck 象拔蚌,象拔蚌,Seafood,Live Geoduck (Service Included),活象拔蚌 (可加工),88 Supermarket,26.98,/lb,2026-11-27 to 2026-12-03,Seafood Dept 海鮮部; Kingsway only 僅限KINGSWAY分店
-408,live geoduck 象拔蚌,象拔蚌,Seafood,LIVE PACIFIC GEODUCK,游水象拔蚌B蚌,Foody World 豐泰,19.99,/LB,2026-11-27 to 2026-12-03,
+408,Live Geoduck,象拔蚌,Seafood,"Geoduck (Live, B Grade)","象拔蚌(游水,B級)",T&T 大統華,23.97,/lb,2026-11-27 to 2026-11-30,4 Days Only
+408,Live Geoduck,象拔蚌,Seafood,Live Geoduck (Service Included),活象拔蚌 (可加工),88 Supermarket,26.98,/lb,2026-11-27 to 2026-12-03,Seafood Dept 海鮮部; Kingsway only 僅限KINGSWAY分店
+408,Live Geoduck,象拔蚌,Seafood,LIVE PACIFIC GEODUCK,游水象拔蚌B蚌,Foody World 豐泰,19.99,/LB,2026-11-27 to 2026-12-03,
 409,Live Grouper,游水石斑魚,Seafood,Fresh Aged Rockfish 120g,新鮮石斑魚 120g,H-Mart 韓亞龍,34.98,/pk,2026-12-03 to 2026-12-09,Arrive on Friday; 항공직송 (air-freighted); Only in December; Korean small print approximate; PROVISIONAL zh - needs review
 409,Live Grouper,游水石斑魚,Seafood,Fresh Sashimi Combo (Flounder & Rockfish & Sea Bream) 400g,新鮮生魚片套餐（比目魚、石斑魚、鯛魚）400g,H-Mart 韓亞龍,99.98,/pk,2026-12-03 to 2026-12-09,Arrive on Friday; 항공직송 (air-freighted); Only in December; Korean small print approximate; Coquitlam Store Only; 맛간레몬 1종 증정 (free Sambap 1 pack); PROVISIONAL zh - needs review
 409,Live Grouper,游水石斑魚,Seafood,Fresh Sashimi Combo (Flounder & Rockfish) 400g,新鮮生魚片套餐（比目魚和石斑魚）400g,H-Mart 韓亞龍,99.98,/pk,2026-12-03 to 2026-12-09,Arrive on Friday; 항공직송 (air-freighted); Only in December; Korean small print approximate; Coquitlam Store Only; 맛간레몬 1종 증정 (free Sambap 1 pack); PROVISIONAL zh - needs review
@@ -1940,7 +1940,7 @@
 1451,Excelsior Crackers 300-336 g,Excelsior 蘇打餅乾 300-336 公克,Savory Snacks,Excelsior Crackers 300-336 g,Excelsior 蘇打餅乾 300-336 公克,FreshCo,1.99,ea,2026-12-03 to 2026-12-09,
 1452,Excelsior Cream Crackers 225 g,Excelsior 奶油餅乾 225 克,Savory Snacks,Excelsior Cream Crackers 225 g,Excelsior 奶油餅乾 225 克,FreshCo,1.69,ea,2026-12-03 to 2026-12-09,
 1453,FITZELS PROTEIN PRETZELS,Fitzels 蛋白質椒鹽捲餅,Savory Snacks,FITZELS PROTEIN PRETZELS,Fitzels 蛋白質椒鹽捲餅,Superstore,3.5,ea,2026-12-03 to 2026-12-09,
-1454,Fried Broad Beans 原味/蒜味,好之味 香酥莲花豆,Savory Snacks,Fried Broad Beans 原味/蒜味,好之味 香酥莲花豆,Big Crazy 柏仁超市,4.99,/ea,2026-11-27 to 2026-12-03,465g; original/garlic; reg $5.99/ea
+1454,Fried Broad Beans,好之味 香酥莲花豆,Savory Snacks,Fried Broad Beans 原味/蒜味,好之味 香酥莲花豆,Big Crazy 柏仁超市,4.99,/ea,2026-11-27 to 2026-12-03,465g; original/garlic; reg $5.99/ea
 1455,GanYuan Mixed Beans & Nuts 208g,GanYuan繽紛綜合果仁,Savory Snacks,GanYuan Mixed Beans & Nuts 208g,GanYuan繽紛綜合果仁,New Pacific 東昇超市,2.99,/EA,2026-11-26 to 2026-11-30,
 1456,GARDEN POP-PAN SPRING ONION CRACKERS 200g,garden 香蔥薄餅,Savory Snacks,GARDEN POP-PAN SPRING ONION CRACKERS 200g,garden 香蔥薄餅,Foody World 豐泰,2.5,/ea,2026-11-27 to 2026-12-03,2 for $5.00
 1457,Goldfish crackers,Goldfish crackers餅乾,Savory Snacks,Goldfish crackers,Goldfish crackers餅乾,Walmart,2.98,ea,2026-12-03 to 2026-12-09,
@@ -2280,7 +2280,7 @@
 1707,BRÜST PROTEIN COFFEE,布魯斯特蛋白咖啡,Hot Drink Infusions & Mixes,BRÜST PROTEIN COFFEE,布魯斯特蛋白咖啡,Superstore,10.0,ea,2026-12-03 to 2026-12-09,
 1708,Camino Organic Dark Hot Chocolate Mix,Camino 有機黑巧克力熱飲粉,Hot Drink Infusions & Mixes,Camino Organic Dark Hot Chocolate Mix,Camino 有機黑巧克力熱飲粉,Save-On-Foods,9.99,ea,2026-12-03 to 2026-12-09,
 1709,"CARNATION HOT CHOCOLATE, 400/450 G",卡內森熱巧克力，400/450 公克,Hot Drink Infusions & Mixes,"CARNATION HOT CHOCOLATE, 400/450 G",卡內森熱巧克力，400/450 公克,Superstore,6.97,ea,2026-12-03 to 2026-12-09,
-1710,Chekhup Coffee 原味/香浓/二合一,泽和恰保白咖啡,Hot Drink Infusions & Mixes,Chekhup Coffee 原味/香浓/二合一,泽和恰保白咖啡,Big Crazy 柏仁超市,8.99,/ea,2026-11-27 to 2026-12-03,480g; reg $9.49/ea
+1710,Chekhup Coffee,泽和恰保白咖啡,Hot Drink Infusions & Mixes,Chekhup Coffee 原味/香浓/二合一,泽和恰保白咖啡,Big Crazy 柏仁超市,8.99,/ea,2026-11-27 to 2026-12-03,480g; reg $9.49/ea
 1711,Children Seven-Star Tea,三公仔小兒七星茶,Hot Drink Infusions & Mixes,Children Seven-Star Tea,三公仔小兒七星茶,Rice World 中國世界,1.25,/ea,2026-11-27 to 2026-12-03,2 for $2.50; Single $5.99 ea
 1712,coffee grounds/ground coffee/roast coffee/drip coffee,咖啡粉／掛耳咖啡,Hot Drink Infusions & Mixes,Roast & Ground Coffee,Roast &啡,Safeway,13.99,ea,2026-12-03 to 2026-12-09,
 1712,coffee grounds/ground coffee/roast coffee/drip coffee,咖啡粉／掛耳咖啡,Hot Drink Infusions & Mixes,Roast & Ground Coffee,Roast &啡,Safeway,17.99,ea,2026-12-03 to 2026-12-09,
