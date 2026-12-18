@@ -1,5 +1,5 @@
 {
- "source_commit": "f2498e0 2026-12-18 05:00:30 +0000 (last commit touching deploy/data.json)",
+ "source_commit": "d52da7b 2026-12-18 05:15:16 +0000 (last commit touching deploy/data.json)",
  "rows": [
   {
    "group_label": "Ambrosia Apple",
@@ -2616,7 +2616,7 @@
   },
   {
    "group_label": "French Beans",
-   "group_label_zh": "FRENCH",
+   "group_label_zh": "四季豆",
    "category": "Fresh Vegetables",
    "member_name": "FRENCH BEANS, 400 G",
    "member_zh": "FRENCH，400克",
@@ -2629,7 +2629,7 @@
   },
   {
    "group_label": "French Beans",
-   "group_label_zh": "FRENCH",
+   "group_label_zh": "四季豆",
    "category": "Fresh Vegetables",
    "member_name": "FRENCH BEANS, 520-550 G",
    "member_zh": "FRENCH, 520-550 克",
