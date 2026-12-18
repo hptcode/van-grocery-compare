@@ -1,5 +1,5 @@
 {
- "source_commit": "9d1424d 2026-12-18 21:00:01 +0000 (last commit touching deploy/data.json)",
+ "source_commit": "5fb3752 2026-12-18 21:09:47 +0000 (last commit touching deploy/data.json)",
  "rows": [
   {
    "group_label": "Akizuki Pears",
@@ -2810,19 +2810,6 @@
    "group_id": 84
   },
   {
-   "group_label": "Golden Fuji Nice Mushroom Soda Biscuit Box",
-   "group_label_zh": "金富士山珍九菌菇梳打餅",
-   "category": "Fresh Vegetables",
-   "member_name": "NO NAME® NATURALLY IMPERFECT™ BROWN OR WHITE MUSHROOMS, 660 G",
-   "member_zh": "NO NAME® NATURALLY IMPERFECT™ 啡或白蘑菇 660克",
-   "store": "Freshmart",
-   "price": 3.99,
-   "unit": "ea",
-   "valid_period": "2026-12-17 to 2026-12-23",
-   "note": "680 G",
-   "group_id": 85
-  },
-  {
    "group_label": "Green Beans",
    "group_label_zh": "四季豆",
    "category": "Fresh Vegetables",
@@ -2833,7 +2820,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-23",
    "note": "",
-   "group_id": 86
+   "group_id": 85
   },
   {
    "group_label": "Green Beans",
@@ -2846,7 +2833,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-24",
    "note": "",
-   "group_id": 86
+   "group_id": 85
   },
   {
    "group_label": "GREEN CABBAGE",
@@ -2859,7 +2846,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-17 to 2026-12-24",
    "note": "3.28/kg",
-   "group_id": 87
+   "group_id": 86
   },
   {
    "group_label": "GREEN CABBAGE",
@@ -2872,7 +2859,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-17 to 2026-12-24",
    "note": "1.96/kg",
-   "group_id": 87
+   "group_id": 86
   },
   {
    "group_label": "GREEN CABBAGE",
@@ -2885,7 +2872,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-17 to 2026-12-24",
    "note": "3.28/kg",
-   "group_id": 87
+   "group_id": 86
   },
   {
    "group_label": "Green Leaf Lettuce",
@@ -2898,7 +2885,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "2 for 3.00",
-   "group_id": 88
+   "group_id": 87
   },
   {
    "group_label": "Green Onion",
@@ -2911,7 +2898,7 @@
    "unit": "/ea",
    "valid_period": "2026-12-18 to 2026-12-24",
    "note": "Reg $1.29",
-   "group_id": 89
+   "group_id": 88
   },
   {
    "group_label": "Green Onion",
@@ -2924,7 +2911,7 @@
    "unit": "/ea",
    "valid_period": "2026-12-17 to 2026-12-23",
    "note": "Buy More Save More: 2FOR $1.00; Product of Mexico; 4 DAYS ONLY 12/17-12/20; Metro-Vancouver Stores Only",
-   "group_id": 89
+   "group_id": 88
   },
   {
    "group_label": "Hairy Gourd",
@@ -2937,7 +2924,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-11 to 2026-12-13",
    "note": "",
-   "group_id": 90
+   "group_id": 89
   },
   {
    "group_label": "Hawaiian & Purple Sweet Potato",
@@ -2950,7 +2937,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-17 to 2026-12-24",
    "note": "4.39/kg",
-   "group_id": 91
+   "group_id": 90
   },
   {
    "group_label": "Hawaiian & Purple Sweet Potato",
@@ -2963,7 +2950,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-17 to 2026-12-24",
    "note": "",
-   "group_id": 91
+   "group_id": 90
   },
   {
    "group_label": "Hawaiian & Purple Sweet Potato",
@@ -2976,7 +2963,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-24",
    "note": "",
-   "group_id": 91
+   "group_id": 90
   },
   {
    "group_label": "Iceberg Lettuce",
@@ -2989,7 +2976,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "2 for 4.00",
-   "group_id": 92
+   "group_id": 91
   },
   {
    "group_label": "Iceberg Lettuce",
@@ -3002,7 +2989,7 @@
    "unit": "/ea",
    "valid_period": "2026-12-18 to 2026-12-24",
    "note": "2 for $4; Reg $2.49",
-   "group_id": 92
+   "group_id": 91
   },
   {
    "group_label": "Iceberg Lettuce",
@@ -3015,7 +3002,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-24",
    "note": "",
-   "group_id": 92
+   "group_id": 91
   },
   {
    "group_label": "Iceberg Lettuce",
@@ -3028,7 +3015,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-11 to 2026-12-13",
    "note": "",
-   "group_id": 92
+   "group_id": 91
   },
   {
    "group_label": "Iceberg Lettuce",
@@ -3041,7 +3028,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-18 to 2026-12-24",
    "note": "",
-   "group_id": 92
+   "group_id": 91
   },
   {
    "group_label": "Japanese Potatoes",
@@ -3054,7 +3041,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-11 to 2026-12-13",
    "note": "",
-   "group_id": 93
+   "group_id": 92
   },
   {
    "group_label": "Japanese Potatoes",
@@ -3067,7 +3054,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-18 to 2026-12-24",
    "note": "",
-   "group_id": 93
+   "group_id": 92
   },
   {
    "group_label": "Japanese Potatoes",
@@ -3080,7 +3067,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-18 to 2026-12-24",
    "note": "Vancouver stores only 優惠只限溫哥華所有店鋪",
-   "group_id": 93
+   "group_id": 92
   },
   {
    "group_label": "Japanese Potatoes",
@@ -3093,7 +3080,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-17 to 2026-12-24",
    "note": "6.59/kg",
-   "group_id": 93
+   "group_id": 92
   },
   {
    "group_label": "Japanese Potatoes",
@@ -3106,7 +3093,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-18 to 2026-12-24",
    "note": "Richmond only 列治文分店限定",
-   "group_id": 93
+   "group_id": 92
   },
   {
    "group_label": "Korean Napa",
@@ -3119,7 +3106,7 @@
    "unit": "/box",
    "valid_period": "2026-12-17 to 2026-12-23",
    "note": "15KG / 33LB; Product of Korea; 4 DAYS ONLY 12/17-12/20; Coquitlam, Port Coquitlam, Central Coquitlam Centre Stores Only",
-   "group_id": 94
+   "group_id": 93
   },
   {
    "group_label": "Lettuce",
@@ -3132,7 +3119,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-23",
    "note": "",
-   "group_id": 95
+   "group_id": 94
   },
   {
    "group_label": "LOCAL CABBAGE",
@@ -3145,7 +3132,7 @@
    "unit": "/LB",
    "valid_period": "2026-12-18 to 2026-12-24",
    "note": "regular $0.99",
-   "group_id": 96
+   "group_id": 95
   },
   {
    "group_label": "Lotus Root",
@@ -3158,7 +3145,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-18 to 2026-12-24",
    "note": "",
-   "group_id": 97
+   "group_id": 96
   },
   {
    "group_label": "Mini Cucumbers",
@@ -3171,7 +3158,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-24",
    "note": "",
-   "group_id": 98
+   "group_id": 97
   },
   {
    "group_label": "Mini Cucumbers",
@@ -3184,7 +3171,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-24",
    "note": "454 g",
-   "group_id": 98
+   "group_id": 97
   },
   {
    "group_label": "Mini Cucumbers",
@@ -3197,7 +3184,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-24",
    "note": "",
-   "group_id": 98
+   "group_id": 97
   },
   {
    "group_label": "Mini King Oyster Mushroom",
@@ -3210,7 +3197,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "200g",
-   "group_id": 99
+   "group_id": 98
   },
   {
    "group_label": "Mini King Oyster Mushroom",
@@ -3223,7 +3210,7 @@
    "unit": "/ea",
    "valid_period": "2026-12-18 to 2026-12-24",
    "note": "2 for $1.98; Richmond only 列治文分店限定",
-   "group_id": 99
+   "group_id": 98
   },
   {
    "group_label": "Mini King Oyster Mushroom",
@@ -3236,7 +3223,7 @@
    "unit": "/ea",
    "valid_period": "2026-12-18 to 2026-12-24",
    "note": "2 for $2.29",
-   "group_id": 99
+   "group_id": 98
   },
   {
    "group_label": "Mini Potatoes",
@@ -3249,7 +3236,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-24",
    "note": "5 lb",
-   "group_id": 100
+   "group_id": 99
   },
   {
    "group_label": "Mini Potatoes",
@@ -3262,7 +3249,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-24",
    "note": "",
-   "group_id": 100
+   "group_id": 99
   },
   {
    "group_label": "Mini Potatoes",
@@ -3275,7 +3262,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-24",
    "note": "",
-   "group_id": 100
+   "group_id": 99
   },
   {
    "group_label": "Mixed Mushroom Imported",
@@ -3288,7 +3275,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "300g",
-   "group_id": 101
+   "group_id": 100
   },
   {
    "group_label": "Mushroom Enoki",
@@ -3301,7 +3288,7 @@
    "unit": "/ea",
    "valid_period": "2026-12-18 to 2026-12-24",
    "note": "2 for $1.49",
-   "group_id": 102
+   "group_id": 101
   },
   {
    "group_label": "Mushroom Seafood",
@@ -3314,6 +3301,19 @@
    "unit": "/ea",
    "valid_period": "2026-12-18 to 2026-12-24",
    "note": "3 for $1.59",
+   "group_id": 102
+  },
+  {
+   "group_label": "Mushrooms",
+   "group_label_zh": "蘑菇",
+   "category": "Fresh Vegetables",
+   "member_name": "NO NAME® NATURALLY IMPERFECT™ BROWN OR WHITE MUSHROOMS, 660 G",
+   "member_zh": "NO NAME® NATURALLY IMPERFECT™ 啡或白蘑菇 660克",
+   "store": "Freshmart",
+   "price": 3.99,
+   "unit": "ea",
+   "valid_period": "2026-12-17 to 2026-12-23",
+   "note": "680 G",
    "group_id": 103
   },
   {
