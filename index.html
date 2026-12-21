@@ -241,17 +241,23 @@ function renderItems(){
   emptyEl.style.display=list.length?'none':'block';
   cntEl.textContent='('+list.length+(q?' · search':'')+')';
   list.forEach(d=>{
+    const catTag=(curCat==='ALL'||q)?'<span class="catcol">'+catLabel(d.category)+'</span>':'';
+    if(act.length===1){
+      // Patrick 2026-12-21: ONE supermarket selected -> the Items column lists
+      // every ITEM name with its own price (one row per member), not group names.
+      const s=act[0];
+      ents(d,s).forEach(e=>{
+        const b=document.createElement('button');
+        let right='<span class="pricetag">'+(e.member_price===e.price?'<span class="memprice">'+fmt(e.price,e.unit)+'</span>':fmt(e.price,e.unit))+(e.member_price!=null&&e.member_price!==e.price?' <span class="badge">M$'+e.member_price.toFixed(2)+'</span>':'')+'</span>';
+        b.innerHTML='<span>'+entryNameOf(e)+'</span>'+catTag+right;
+        b.onclick=()=>pick(d);itemsEl.appendChild(b);});
+      return;
+    }
+    // Patrick 2026-12-21: MULTIPLE supermarkets selected -> always show the GROUP
+    // name (supersedes the 2026-11-27 same-member fallback in labelOf).
     const b=document.createElement('button');
     const ns=act.filter(s=>ents(d,s).length).length;
-    const catTag=(curCat==='ALL'||q)?'<span class="catcol">'+catLabel(d.category)+'</span>':'';
-    let right;
-    if(act.length===1){
-      const es=ents(d,act[0]);
-      right='<span class="pricetag">'+es.map(e=>(e.member_price===e.price?'<span class="memprice">'+fmt(e.price,e.unit)+'</span>':fmt(e.price,e.unit))+(e.member_price!=null&&e.member_price!==e.price?' <span class="badge">M$'+e.member_price.toFixed(2)+'</span>':'')).join(' / ')+'</span>';
-    }else{
-      right='<span class="stores">'+ns+' store'+(ns>1?'s':'')+'</span>';
-    }
-    b.innerHTML='<span>'+labelOf(d,act)+'</span>'+catTag+right;
+    b.innerHTML='<span>'+itemNameOf(d)+'</span>'+catTag+'<span class="stores">'+ns+' store'+(ns>1?'s':'')+'</span>';
     if(curItem===d)b.classList.add('active');
     b.onclick=()=>pick(d);itemsEl.appendChild(b);});
   updItemsFade();
