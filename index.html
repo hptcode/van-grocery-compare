@@ -248,7 +248,11 @@ function renderItems(){
       const s=act[0];
       ents(d,s).forEach(e=>{
         const b=document.createElement('button');
-        let right='<span class="pricetag">'+(e.member_price===e.price?'<span class="memprice">'+fmt(e.price,e.unit)+'</span>':fmt(e.price,e.unit))+(e.member_price!=null&&e.member_price!==e.price?' <span class="badge">M$'+e.member_price.toFixed(2)+'</span>':'')+'</span>';
+        // Patrick 2026-12-21: show the UNIT with the price (each / lb / kg / ml …),
+        // same wording as the detail view's unit tag.
+        const unitTag=(e.unit==='ea')?' each':((e.unit==='/lb'||e.unit==='case')?'':' '+(e.unit||''));
+        const priceHtml=(e.member_price===e.price?'<span class="memprice">'+fmt(e.price,e.unit)+unitTag+'</span>':fmt(e.price,e.unit)+unitTag);
+        let right='<span class="pricetag">'+priceHtml+(e.member_price!=null&&e.member_price!==e.price?' <span class="badge">M$'+e.member_price.toFixed(2)+'</span>':'')+'</span>';
         b.innerHTML='<span>'+entryNameOf(e)+'</span>'+catTag+right;
         b.onclick=()=>pick(d);itemsEl.appendChild(b);});
       return;
