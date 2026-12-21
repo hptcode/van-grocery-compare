@@ -1,5 +1,5 @@
 {
- "source_commit": "0c0195f 2026-12-21 03:47:42 +0000 (last commit touching deploy/data.json)",
+ "source_commit": "8bd1db9 2026-12-21 04:06:10 +0000 (last commit touching deploy/data.json)",
  "rows": [
   {
    "group_label": "Apples",
@@ -3018,32 +3018,6 @@
    "group_id": 63
   },
   {
-   "group_label": "Korean Napa",
-   "group_label_zh": "韓國冷藏大白菜",
-   "category": "Fresh Vegetables",
-   "member_name": "Korean Napa",
-   "member_zh": "韓國冷藏大白菜 15公斤",
-   "store": "H-Mart 韓亞龍",
-   "price": 28.98,
-   "unit": "/box",
-   "valid_period": "2026-12-17 to 2026-12-23",
-   "note": "15KG / 33LB; Product of Korea; 4 DAYS ONLY 12/17-12/20; Coquitlam, Port Coquitlam, Central Coquitlam Centre Stores Only",
-   "group_id": 64
-  },
-  {
-   "group_label": "Korean Napa",
-   "group_label_zh": "韓國冷藏大白菜",
-   "category": "Fresh Vegetables",
-   "member_name": "Napa Cabbage",
-   "member_zh": "本地短絹菜",
-   "store": "New Empire 新帝國",
-   "price": 0.99,
-   "unit": "/lb",
-   "valid_period": "2026-12-18 to 2026-12-20",
-   "note": "",
-   "group_id": 64
-  },
-  {
    "group_label": "Lettuce",
    "group_label_zh": "西生菜",
    "category": "Fresh Vegetables",
@@ -3054,7 +3028,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "2 for 3.00",
-   "group_id": 65
+   "group_id": 64
   },
   {
    "group_label": "Lettuce",
@@ -3067,7 +3041,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "2 for 4.00",
-   "group_id": 65
+   "group_id": 64
   },
   {
    "group_label": "Lettuce",
@@ -3080,7 +3054,7 @@
    "unit": "/ea",
    "valid_period": "2026-12-18 to 2026-12-24",
    "note": "2 for $4; Reg $2.49",
-   "group_id": 65
+   "group_id": 64
   },
   {
    "group_label": "Lettuce",
@@ -3093,7 +3067,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-24",
    "note": "",
-   "group_id": 65
+   "group_id": 64
   },
   {
    "group_label": "Lettuce",
@@ -3106,7 +3080,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-23",
    "note": "",
-   "group_id": 65
+   "group_id": 64
   },
   {
    "group_label": "Lettuce",
@@ -3119,7 +3093,7 @@
    "unit": "/ea",
    "valid_period": "2026-12-17 to 2026-12-23",
    "note": "Product of Mexico; Arrive on Friday 금요일 입고; Metro-Vancouver Stores Only",
-   "group_id": 65
+   "group_id": 64
   },
   {
    "group_label": "Lettuce",
@@ -3132,7 +3106,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-24",
    "note": "",
-   "group_id": 65
+   "group_id": 64
   },
   {
    "group_label": "Lettuce",
@@ -3145,7 +3119,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-24",
    "note": "",
-   "group_id": 65
+   "group_id": 64
   },
   {
    "group_label": "Lotus Root",
@@ -3158,7 +3132,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-18 to 2026-12-24",
    "note": "",
-   "group_id": 66
+   "group_id": 65
   },
   {
    "group_label": "Mini King Oyster Mushroom",
@@ -3171,7 +3145,7 @@
    "unit": "/bag",
    "valid_period": "2026-12-18 to 2026-12-20",
    "note": "",
-   "group_id": 67
+   "group_id": 66
   },
   {
    "group_label": "Mini King Oyster Mushroom",
@@ -3184,7 +3158,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "200g",
-   "group_id": 67
+   "group_id": 66
   },
   {
    "group_label": "Mini King Oyster Mushroom",
@@ -3197,7 +3171,7 @@
    "unit": "/ea",
    "valid_period": "2026-12-18 to 2026-12-24",
    "note": "2 for $1.98; Richmond only 列治文分店限定",
-   "group_id": 67
+   "group_id": 66
   },
   {
    "group_label": "Mini King Oyster Mushroom",
@@ -3210,7 +3184,7 @@
    "unit": "/ea",
    "valid_period": "2026-12-18 to 2026-12-24",
    "note": "2 for $2.29",
-   "group_id": 67
+   "group_id": 66
   },
   {
    "group_label": "Mixed Mushroom Imported",
@@ -3223,7 +3197,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "300g",
-   "group_id": 68
+   "group_id": 67
   },
   {
    "group_label": "Mushroom Enoki",
@@ -3236,7 +3210,7 @@
    "unit": "/ea",
    "valid_period": "2026-12-18 to 2026-12-24",
    "note": "2 for $1.49",
-   "group_id": 69
+   "group_id": 68
   },
   {
    "group_label": "Mushroom Seafood",
@@ -3249,7 +3223,7 @@
    "unit": "/ea",
    "valid_period": "2026-12-18 to 2026-12-24",
    "note": "3 for $1.59",
-   "group_id": 70
+   "group_id": 69
   },
   {
    "group_label": "Mushrooms",
@@ -3262,7 +3236,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-24",
    "note": "227 g",
-   "group_id": 71
+   "group_id": 70
   },
   {
    "group_label": "Mushrooms",
@@ -3275,7 +3249,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-23",
    "note": "680 G",
-   "group_id": 71
+   "group_id": 70
   },
   {
    "group_label": "Mushrooms",
@@ -3288,7 +3262,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-24",
    "note": "680 G",
-   "group_id": 71
+   "group_id": 70
   },
   {
    "group_label": "Mushrooms",
@@ -3301,7 +3275,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-24",
    "note": "227 g / 454 G",
-   "group_id": 71
+   "group_id": 70
   },
   {
    "group_label": "Mushrooms",
@@ -3314,6 +3288,32 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-24",
    "note": "227 g",
+   "group_id": 70
+  },
+  {
+   "group_label": "Napa",
+   "group_label_zh": "紹菜",
+   "category": "Fresh Vegetables",
+   "member_name": "Korean Napa",
+   "member_zh": "韓國冷藏大白菜 15公斤",
+   "store": "H-Mart 韓亞龍",
+   "price": 28.98,
+   "unit": "/box",
+   "valid_period": "2026-12-17 to 2026-12-23",
+   "note": "15KG / 33LB; Product of Korea; 4 DAYS ONLY 12/17-12/20; Coquitlam, Port Coquitlam, Central Coquitlam Centre Stores Only",
+   "group_id": 71
+  },
+  {
+   "group_label": "Napa",
+   "group_label_zh": "紹菜",
+   "category": "Fresh Vegetables",
+   "member_name": "Napa Cabbage",
+   "member_zh": "本地短絹菜",
+   "store": "New Empire 新帝國",
+   "price": 0.99,
+   "unit": "/lb",
+   "valid_period": "2026-12-18 to 2026-12-20",
+   "note": "",
    "group_id": 71
   },
   {
