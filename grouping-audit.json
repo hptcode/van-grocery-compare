@@ -1,5 +1,5 @@
 {
- "source_commit": "091c33a 2026-12-22 00:20:28 +0000 (last commit touching deploy/data.json)",
+ "source_commit": "9dd4715 2026-12-22 02:09:12 +0000 (last commit touching deploy/data.json)",
  "rows": [
   {
    "group_label": "Apples",
@@ -5254,8 +5254,8 @@
    "group_id": 140
   },
   {
-   "group_label": "Ribeye (Boneless)",
-   "group_label_zh": "肉眼扒",
+   "group_label": "Prime Rib (Boneless)",
+   "group_label_zh": "肉眼烤肉",
    "category": "Beef",
    "member_name": "BONELESS RIB ROAST",
    "member_zh": "無骨肋肉",
@@ -5267,8 +5267,8 @@
    "group_id": 141
   },
   {
-   "group_label": "Ribeye (Boneless)",
-   "group_label_zh": "肉眼扒",
+   "group_label": "Prime Rib (Boneless)",
+   "group_label_zh": "肉眼烤肉",
    "category": "Beef",
    "member_name": "BONELESS RIB ROAST PORTIONS",
    "member_zh": "無骨肋眼扒份裝",
@@ -5280,8 +5280,8 @@
    "group_id": 141
   },
   {
-   "group_label": "Ribeye (Boneless)",
-   "group_label_zh": "肉眼扒",
+   "group_label": "Prime Rib (Boneless)",
+   "group_label_zh": "肉眼烤肉",
    "category": "Beef",
    "member_name": "Fresh Boneless Rib Premium Oven Roast or Family Size Grilling Steak cut by your meat expert from Canada AAA grade beef",
    "member_zh": "新鮮無骨肋肉優質烤焗或家庭裝燒烤牛排 由加拿大AAA級牛肉專家切割",
@@ -5293,8 +5293,8 @@
    "group_id": 141
   },
   {
-   "group_label": "Ribeye (Boneless)",
-   "group_label_zh": "肉眼扒",
+   "group_label": "Prime Rib (Boneless)",
+   "group_label_zh": "肉眼烤肉",
    "category": "Beef",
    "member_name": "Fresh Capless Rib Premium Oven Roast or Family Size Grilling Steak",
    "member_zh": "新鮮無骨牛肋條 焗爐燒烤或家庭裝燒烤牛扒",
