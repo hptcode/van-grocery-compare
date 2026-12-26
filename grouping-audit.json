@@ -1,5 +1,5 @@
 {
- "source_commit": "80008e7 2026-12-26 07:04:30 +0000 (last commit touching deploy/data.json)",
+ "source_commit": "4a9944d 2026-12-26 07:10:11 +0000 (last commit touching deploy/data.json)",
  "rows": [
   {
    "group_label": "Apples",
@@ -574,6 +574,19 @@
    "group_id": 14
   },
   {
+   "group_label": "Pineapple",
+   "group_label_zh": "菠蘿",
+   "category": "Fresh Fruits",
+   "member_name": "Honeyglow Pineapple",
+   "member_zh": "蜜糖菠蘿",
+   "store": "Buy-Low Foods",
+   "price": 4.77,
+   "unit": "ea",
+   "valid_period": "2026-12-17 to 2026-12-26",
+   "note": "reclassified per audit r22",
+   "group_id": 15
+  },
+  {
    "group_label": "Pomegranates",
    "group_label_zh": "紅石榴",
    "category": "Fresh Fruits",
@@ -584,7 +597,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 15
+   "group_id": 16
   },
   {
    "group_label": "Raspberries",
@@ -597,7 +610,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "170g",
-   "group_id": 16
+   "group_id": 17
   },
   {
    "group_label": "Red Grapes",
@@ -610,7 +623,7 @@
    "unit": "lb",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 17
+   "group_id": 18
   },
   {
    "group_label": "Red Grapes",
@@ -623,7 +636,7 @@
    "unit": "lb",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 17
+   "group_id": 18
   },
   {
    "group_label": "Red Honey Pomelo",
@@ -636,7 +649,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Vancouver stores only 優惠只限溫哥華所有店舖",
-   "group_id": 18
+   "group_id": 19
   },
   {
    "group_label": "Red Honey Pomelo",
@@ -649,7 +662,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "2/$5.00",
-   "group_id": 18
+   "group_id": 19
   },
   {
    "group_label": "Red Honey Pomelo",
@@ -662,7 +675,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Richmond only 列治文分店限定",
-   "group_id": 18
+   "group_id": 19
   },
   {
    "group_label": "Shine Muscat Grapes",
@@ -675,7 +688,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "450g; Product of Korea",
-   "group_id": 19
+   "group_id": 20
   },
   {
    "group_label": "Shine Muscat Grapes",
@@ -688,7 +701,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "450g",
-   "group_id": 19
+   "group_id": 20
   },
   {
    "group_label": "Shine Muscat Grapes",
@@ -701,7 +714,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "2/$13.88",
-   "group_id": 19
+   "group_id": 20
   },
   {
    "group_label": "Strawberries",
@@ -714,7 +727,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "1lb",
-   "group_id": 20
+   "group_id": 21
   },
   {
    "group_label": "Sugar Mandarin",
@@ -727,7 +740,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Richmond only 列治文分店限定",
-   "group_id": 21
+   "group_id": 22
   },
   {
    "group_label": "Sugar Mandarin",
@@ -740,7 +753,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-24 to 2026-12-28",
    "note": "",
-   "group_id": 21
+   "group_id": 22
   },
   {
    "group_label": "Western Family Fruit",
@@ -753,7 +766,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "708g or 950g, 600g",
-   "group_id": 22
+   "group_id": 23
   },
   {
    "group_label": "Western Family Fruit",
@@ -766,7 +779,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 22
+   "group_id": 23
   },
   {
    "group_label": "Yellow Pitahaya",
@@ -779,7 +792,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "Product of Ecuador",
-   "group_id": 23
+   "group_id": 24
   },
   {
    "group_label": "Yellow Pitahaya",
@@ -792,7 +805,7 @@
    "unit": "lb",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 23
+   "group_id": 24
   },
   {
    "group_label": "Bamboo Shoot",
@@ -805,7 +818,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Fresh",
-   "group_id": 24
+   "group_id": 25
   },
   {
    "group_label": "Bitter Melon",
@@ -818,7 +831,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Alberta stores only banner",
-   "group_id": 25
+   "group_id": 26
   },
   {
    "group_label": "Bok Choy",
@@ -831,7 +844,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "每個家庭限購3包 LIMITED 3 PER FAMILY",
-   "group_id": 26
+   "group_id": 27
   },
   {
    "group_label": "Broccoli",
@@ -844,7 +857,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Richmond only 列治文分店限定",
-   "group_id": 27
+   "group_id": 28
   },
   {
    "group_label": "Broccoli",
@@ -857,7 +870,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "Canada or USA, 6.55/kg",
-   "group_id": 27
+   "group_id": 28
   },
   {
    "group_label": "Broccoli",
@@ -870,7 +883,7 @@
    "unit": "lb",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 27
+   "group_id": 28
   },
   {
    "group_label": "Broccoli",
@@ -883,7 +896,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 27
+   "group_id": 28
   },
   {
    "group_label": "Broccoli",
@@ -896,7 +909,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 27
+   "group_id": 28
   },
   {
    "group_label": "Broccoli",
@@ -909,7 +922,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "每個家庭限購5磅 LIMITED 5 lbs PER FAMILY",
-   "group_id": 27
+   "group_id": 28
   },
   {
    "group_label": "Brussels Sprouts",
@@ -922,7 +935,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "BC, 4.34/kg",
-   "group_id": 28
+   "group_id": 29
   },
   {
    "group_label": "Brussels Sprouts",
@@ -935,7 +948,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "6.59/kg",
-   "group_id": 28
+   "group_id": 29
   },
   {
    "group_label": "Cabbage",
@@ -948,7 +961,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-24 to 2026-12-28",
    "note": "",
-   "group_id": 29
+   "group_id": 30
   },
   {
    "group_label": "Carrots",
@@ -961,7 +974,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "2 lb",
-   "group_id": 30
+   "group_id": 31
   },
   {
    "group_label": "Carrots",
@@ -974,7 +987,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "3 lb",
-   "group_id": 30
+   "group_id": 31
   },
   {
    "group_label": "Carrots",
@@ -987,7 +1000,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Richmond only 列治文分店限定",
-   "group_id": 30
+   "group_id": 31
   },
   {
    "group_label": "Celery",
@@ -1000,7 +1013,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 31
+   "group_id": 32
   },
   {
    "group_label": "Chinese Lo Bok",
@@ -1013,7 +1026,7 @@
    "unit": "lb",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 32
+   "group_id": 33
   },
   {
    "group_label": "Chives",
@@ -1026,7 +1039,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-24 to 2026-12-28",
    "note": "",
-   "group_id": 33
+   "group_id": 34
   },
   {
    "group_label": "Cucumbers",
@@ -1039,7 +1052,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Vancouver stores only 優惠只限溫哥華所有店舖",
-   "group_id": 34
+   "group_id": 35
   },
   {
    "group_label": "Fresh Okra",
@@ -1052,7 +1065,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用",
-   "group_id": 35
+   "group_id": 36
   },
   {
    "group_label": "Gai Lan",
@@ -1065,7 +1078,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 36
+   "group_id": 37
   },
   {
    "group_label": "Gai Lan",
@@ -1078,7 +1091,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Vancouver stores only 優惠只限溫哥華所有店舖",
-   "group_id": 36
+   "group_id": 37
   },
   {
    "group_label": "Gai Lan",
@@ -1091,7 +1104,7 @@
    "unit": "lb",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 36
+   "group_id": 37
   },
   {
    "group_label": "Garlic",
@@ -1104,7 +1117,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Richmond only 列治文分店限定",
-   "group_id": 37
+   "group_id": 38
   },
   {
    "group_label": "Garlic",
@@ -1117,7 +1130,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-28",
    "note": "per pack (PACK)",
-   "group_id": 37
+   "group_id": 38
   },
   {
    "group_label": "Green Bell Pepper",
@@ -1130,7 +1143,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-24 to 2026-12-28",
    "note": "",
-   "group_id": 38
+   "group_id": 39
   },
   {
    "group_label": "GREEN MUSTARD",
@@ -1143,7 +1156,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 39
+   "group_id": 40
   },
   {
    "group_label": "Green Onion",
@@ -1156,7 +1169,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-28",
    "note": "per bunch (BUN)",
-   "group_id": 40
+   "group_id": 41
   },
   {
    "group_label": "Large Taro Root",
@@ -1169,7 +1182,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Richmond only 列治文分店限定",
-   "group_id": 41
+   "group_id": 42
   },
   {
    "group_label": "Lettuce",
@@ -1182,7 +1195,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Richmond only 列治文分店限定",
-   "group_id": 42
+   "group_id": 43
   },
   {
    "group_label": "Lettuce",
@@ -1195,7 +1208,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "2 for 3.00",
-   "group_id": 42
+   "group_id": 43
   },
   {
    "group_label": "Lettuce",
@@ -1208,7 +1221,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "2 for 4.00",
-   "group_id": 42
+   "group_id": 43
   },
   {
    "group_label": "Lotus Root",
@@ -1221,7 +1234,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 43
+   "group_id": 44
   },
   {
    "group_label": "Mixed Mushroom Imported",
@@ -1234,7 +1247,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "300g",
-   "group_id": 44
+   "group_id": 45
   },
   {
    "group_label": "Napa",
@@ -1247,7 +1260,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "1kg; Product of Korea",
-   "group_id": 45
+   "group_id": 46
   },
   {
    "group_label": "Napa",
@@ -1260,7 +1273,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Richmond only 列治文分店限定",
-   "group_id": 45
+   "group_id": 46
   },
   {
    "group_label": "Oyster Mushroom",
@@ -1273,7 +1286,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "200g",
-   "group_id": 46
+   "group_id": 47
   },
   {
    "group_label": "Oyster Mushroom",
@@ -1286,7 +1299,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "2/$2.59",
-   "group_id": 46
+   "group_id": 47
   },
   {
    "group_label": "Pea Tips",
@@ -1299,19 +1312,6 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 47
-  },
-  {
-   "group_label": "Pineapple",
-   "group_label_zh": "菠蘿",
-   "category": "Fresh Vegetables",
-   "member_name": "Honeyglow Pineapple",
-   "member_zh": "蜜糖菠蘿",
-   "store": "Buy-Low Foods",
-   "price": 4.77,
-   "unit": "ea",
-   "valid_period": "2026-12-17 to 2026-12-26",
-   "note": "reclassified per audit r22",
    "group_id": 48
   },
   {
