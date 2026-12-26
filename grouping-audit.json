@@ -1,5 +1,5 @@
 {
- "source_commit": "e8ae35f 2026-12-26 06:55:09 +0000 (last commit touching deploy/data.json)",
+ "source_commit": "68527f7 2026-12-26 07:02:20 +0000 (last commit touching deploy/data.json)",
  "rows": [
   {
    "group_label": "Apples",
@@ -54,19 +54,6 @@
    "group_id": 1
   },
   {
-   "group_label": "ARGENTINE CHERRIES",
-   "group_label_zh": "阿根延車厘子",
-   "category": "Fresh Fruits",
-   "member_name": "ARGENTINE CHERRIES",
-   "member_zh": "阿根延車厘子",
-   "store": "Foody World 豐泰",
-   "price": 9.66,
-   "unit": "/lb",
-   "valid_period": "2026-12-25 to 2026-12-31",
-   "note": "空運 by air, 特大 EXTRA LARGE",
-   "group_id": 2
-  },
-  {
    "group_label": "Avocados",
    "group_label_zh": "牛油果",
    "category": "Fresh Fruits",
@@ -77,6 +64,19 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用",
+   "group_id": 2
+  },
+  {
+   "group_label": "Cherries",
+   "group_label_zh": "車厘子",
+   "category": "Fresh Fruits",
+   "member_name": "ARGENTINE CHERRIES",
+   "member_zh": "阿根延車厘子",
+   "store": "Foody World 豐泰",
+   "price": 9.66,
+   "unit": "/lb",
+   "valid_period": "2026-12-25 to 2026-12-31",
+   "note": "空運 by air, 特大 EXTRA LARGE",
    "group_id": 3
   },
   {
@@ -246,6 +246,19 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "10 kg box; Product of Korea",
+   "group_id": 10
+  },
+  {
+   "group_label": "Mandarins",
+   "group_label_zh": "柑/桔",
+   "category": "Fresh Fruits",
+   "member_name": "Mandarin Oranges",
+   "member_zh": "金山橙",
+   "store": "Buy-Low Foods",
+   "price": 1.97,
+   "unit": "/lb",
+   "valid_period": "2026-12-17 to 2026-12-26",
+   "note": "China, 4.34/kg | reclassified per audit r22",
    "group_id": 10
   },
   {
@@ -1341,19 +1354,6 @@
    "group_id": 51
   },
   {
-   "group_label": "Roasted Papa Chicken Lemongrass",
-   "group_label_zh": "香茅趴趴烤雞",
-   "category": "Fresh Vegetables",
-   "member_name": "Roasted Pappa Chicken Lemongrass",
-   "member_zh": "香茅趴趴烤雞",
-   "store": "T&T 大統華",
-   "price": 15.0,
-   "unit": "each",
-   "valid_period": "2026-12-25 to 2026-12-31",
-   "note": "/each; Except Summit Store 該店除外",
-   "group_id": 52
-  },
-  {
    "group_label": "Shanghai Bok Choy",
    "group_label_zh": "上海白菜",
    "category": "Fresh Vegetables",
@@ -1364,7 +1364,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 53
+   "group_id": 52
   },
   {
    "group_label": "Shanghai Bok Choy",
@@ -1377,7 +1377,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 53
+   "group_id": 52
   },
   {
    "group_label": "Shanghai Bok Choy",
@@ -1390,7 +1390,7 @@
    "unit": "lb",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 53
+   "group_id": 52
   },
   {
    "group_label": "Spinach",
@@ -1403,7 +1403,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "300g",
-   "group_id": 54
+   "group_id": 53
   },
   {
    "group_label": "Stem Lettuce",
@@ -1416,7 +1416,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 55
+   "group_id": 54
   },
   {
    "group_label": "Sweet Potatoes",
@@ -1429,7 +1429,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "bagged",
-   "group_id": 56
+   "group_id": 55
   },
   {
    "group_label": "Sweet Potatoes",
@@ -1442,7 +1442,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "2.2 kg; Product of Korea",
-   "group_id": 56
+   "group_id": 55
   },
   {
    "group_label": "Sweet Potatoes",
@@ -1455,7 +1455,7 @@
    "unit": "lb",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 56
+   "group_id": 55
   },
   {
    "group_label": "Sweet Potatoes",
@@ -1468,7 +1468,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 56
+   "group_id": 55
   },
   {
    "group_label": "Sweet Potatoes",
@@ -1481,7 +1481,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "4.39/kg",
-   "group_id": 56
+   "group_id": 55
   },
   {
    "group_label": "Tomatoes",
@@ -1494,7 +1494,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用",
-   "group_id": 57
+   "group_id": 56
   },
   {
    "group_label": "Vegetables",
@@ -1507,7 +1507,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 58
+   "group_id": 57
   },
   {
    "group_label": "Vegetables",
@@ -1520,7 +1520,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "500g or 750g, 310g or 375g, 10 kg",
-   "group_id": 58
+   "group_id": 57
   },
   {
    "group_label": "Vegetables",
@@ -1533,7 +1533,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "500g",
-   "group_id": 58
+   "group_id": 57
   },
   {
    "group_label": "Yue Choy Sum",
@@ -1546,7 +1546,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 59
+   "group_id": 58
   },
   {
    "group_label": "Yue Choy Sum",
@@ -1559,7 +1559,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Richmond only 列治文分店限定",
-   "group_id": 59
+   "group_id": 58
   },
   {
    "group_label": "ANT FARM DURIAN WITH SEED",
@@ -1572,7 +1572,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 60
+   "group_id": 59
   },
   {
    "group_label": "ANT FARM DURIAN WITH SEED",
@@ -1585,7 +1585,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Vancouver stores only 優惠只限溫哥華所有店舖",
-   "group_id": 60
+   "group_id": 59
   },
   {
    "group_label": "ANT FARM DURIAN WITH SEED",
@@ -1598,7 +1598,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Richmond only 列治文分店限定",
-   "group_id": 60
+   "group_id": 59
   },
   {
    "group_label": "Fresh Kimchi",
@@ -1611,7 +1611,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "200g",
-   "group_id": 61
+   "group_id": 60
   },
   {
    "group_label": "Fresh Kimchi",
@@ -1624,7 +1624,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "1580g",
-   "group_id": 61
+   "group_id": 60
   },
   {
    "group_label": "Fresh Kimchi",
@@ -1637,7 +1637,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "2.3kg",
-   "group_id": 61
+   "group_id": 60
   },
   {
    "group_label": "Frozen Chestnut",
@@ -1650,7 +1650,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "reclassified per audit r22",
-   "group_id": 62
+   "group_id": 61
   },
   {
    "group_label": "Jaja Lobok (주아)",
@@ -1663,7 +1663,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "1.1 kg box",
-   "group_id": 63
+   "group_id": 62
   },
   {
    "group_label": "Kao Shan Tun Edamame In Pods",
@@ -1676,7 +1676,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用",
-   "group_id": 64
+   "group_id": 63
   },
   {
    "group_label": "Kao Shan Tun Mixed Vegetables/Peas",
@@ -1689,7 +1689,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用",
-   "group_id": 65
+   "group_id": 64
   },
   {
    "group_label": "Kau Shan Tun Quick Waxy Sweet Corn Black",
@@ -1702,7 +1702,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用",
-   "group_id": 66
+   "group_id": 65
   },
   {
    "group_label": "PSF Easy Open - Young Coconut",
@@ -1715,7 +1715,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "2 for 5.00; no product name text printed on tile",
-   "group_id": 67
+   "group_id": 66
   },
   {
    "group_label": "Radish Kimchi",
@@ -1728,7 +1728,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "",
-   "group_id": 68
+   "group_id": 67
   },
   {
    "group_label": "T&T Soy Bean (Cooked/Edamame)",
@@ -1741,7 +1741,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "2/$4.97 (or 2.99/ea), 454g",
-   "group_id": 69
+   "group_id": 68
   },
   {
    "group_label": "Vegetables",
@@ -1754,7 +1754,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 70
+   "group_id": 69
   },
   {
    "group_label": "Western Family Frozen Fruit",
@@ -1767,7 +1767,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "600g",
-   "group_id": 71
+   "group_id": 70
   },
   {
    "group_label": "Bean Curd Stick Pack",
@@ -1780,7 +1780,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "300g | reclassified per audit r22",
-   "group_id": 72
+   "group_id": 71
   },
   {
    "group_label": "Egg Tofu",
@@ -1793,7 +1793,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "2/$4.50",
-   "group_id": 73
+   "group_id": 72
   },
   {
    "group_label": "Frozen Bean Curd Fish Roll",
@@ -1806,7 +1806,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "300g",
-   "group_id": 74
+   "group_id": 73
   },
   {
    "group_label": "Seasoned Fried Tofu (Inari)",
@@ -1819,7 +1819,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "500g",
-   "group_id": 75
+   "group_id": 74
   },
   {
    "group_label": "Seasoned Fried Tofu (Inari)",
@@ -1832,7 +1832,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Richmond only 列治文分店限定",
-   "group_id": 75
+   "group_id": 74
   },
   {
    "group_label": "Soft Tofu",
@@ -1845,7 +1845,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-28",
    "note": "",
-   "group_id": 76
+   "group_id": 75
   },
   {
    "group_label": "Soft Tofu",
@@ -1858,7 +1858,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Richmond only 列治文分店限定",
-   "group_id": 76
+   "group_id": 75
   },
   {
    "group_label": "Soft Tofu",
@@ -1871,7 +1871,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "300g",
-   "group_id": 76
+   "group_id": 75
   },
   {
    "group_label": "Soft Tofu",
@@ -1884,7 +1884,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-28",
    "note": "",
-   "group_id": 76
+   "group_id": 75
   },
   {
    "group_label": "Sunrise Tofu Puffs Chinese",
@@ -1897,7 +1897,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Vancouver stores only 優惠只限溫哥華所有店舖",
-   "group_id": 77
+   "group_id": 76
   },
   {
    "group_label": "Superior Natural Fried Bean Curd Roll",
@@ -1910,7 +1910,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "2/$7.97 (or 5.27/ea), 120g",
-   "group_id": 78
+   "group_id": 77
   },
   {
    "group_label": "Tofu",
@@ -1923,7 +1923,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Smoked 3.27/ea; 400g/ 350g | reclassified per audit r22",
-   "group_id": 79
+   "group_id": 78
   },
   {
    "group_label": "Beef Back Ribs (Bone-in)",
@@ -1936,7 +1936,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "",
-   "group_id": 80
+   "group_id": 79
   },
   {
    "group_label": "Beef Ball",
@@ -1949,7 +1949,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Richmond only 列治文分店限定 | reclassified per audit r22",
-   "group_id": 81
+   "group_id": 80
   },
   {
    "group_label": "Beef Fillet Bulgogi",
@@ -1962,7 +1962,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "",
-   "group_id": 82
+   "group_id": 81
   },
   {
    "group_label": "Beef Finger Meat (Boneless)",
@@ -1975,7 +1975,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 83
+   "group_id": 82
   },
   {
    "group_label": "Beef Finger Meat (Boneless)",
@@ -1988,7 +1988,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Richmond only 列治文分店限定",
-   "group_id": 83
+   "group_id": 82
   },
   {
    "group_label": "Beef Shank (Boneless)",
@@ -2001,7 +2001,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-24 to 2026-12-28",
    "note": "",
-   "group_id": 84
+   "group_id": 83
   },
   {
    "group_label": "Beef Shank (Boneless)",
@@ -2014,7 +2014,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 84
+   "group_id": 83
   },
   {
    "group_label": "Beef Shank (Boneless)",
@@ -2027,7 +2027,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用",
-   "group_id": 84
+   "group_id": 83
   },
   {
    "group_label": "Beef Tendon",
@@ -2040,7 +2040,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-24 to 2026-12-28",
    "note": "",
-   "group_id": 85
+   "group_id": 84
   },
   {
    "group_label": "Beef Tendon",
@@ -2053,7 +2053,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Richmond only 列治文分店限定",
-   "group_id": 85
+   "group_id": 84
   },
   {
    "group_label": "Beef Tripe",
@@ -2066,7 +2066,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-24 to 2026-12-28",
    "note": "",
-   "group_id": 86
+   "group_id": 85
   },
   {
    "group_label": "Beef Tripe",
@@ -2079,7 +2079,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 86
+   "group_id": 85
   },
   {
    "group_label": "Beef Tripe",
@@ -2092,7 +2092,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 86
+   "group_id": 85
   },
   {
    "group_label": "Boneless Short Ribs (Boneless)",
@@ -2105,7 +2105,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 87
+   "group_id": 86
   },
   {
    "group_label": "Chuck/Blade Roast/Steak (Boneless or Bone-in)",
@@ -2118,7 +2118,7 @@
    "unit": "lb",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 88
+   "group_id": 87
   },
   {
    "group_label": "Hotpot Beef",
@@ -2131,7 +2131,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 89
+   "group_id": 88
   },
   {
    "group_label": "Hotpot Beef",
@@ -2144,7 +2144,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 89
+   "group_id": 88
   },
   {
    "group_label": "Hotpot Beef",
@@ -2157,7 +2157,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "630g",
-   "group_id": 89
+   "group_id": 88
   },
   {
    "group_label": "Inside/outside Round (Boneless)",
@@ -2170,7 +2170,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "",
-   "group_id": 90
+   "group_id": 89
   },
   {
    "group_label": "Inside/outside Round (Boneless)",
@@ -2183,7 +2183,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Richmond only 列治文分店限定",
-   "group_id": 90
+   "group_id": 89
   },
   {
    "group_label": "Inside/outside Round (Boneless)",
@@ -2196,7 +2196,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Richmond only 列治文分店限定",
-   "group_id": 90
+   "group_id": 89
   },
   {
    "group_label": "New York Steak (Boneless)",
@@ -2209,7 +2209,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "AAA",
-   "group_id": 91
+   "group_id": 90
   },
   {
    "group_label": "New York Steak (Boneless)",
@@ -2222,7 +2222,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Richmond only 列治文分店限定 | reclassified per audit r22",
-   "group_id": 91
+   "group_id": 90
   },
   {
    "group_label": "Prime Rib (Bone-in)",
@@ -2235,7 +2235,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "32.65/kg",
-   "group_id": 92
+   "group_id": 91
   },
   {
    "group_label": "Prime Rib (Bone-in)",
@@ -2248,7 +2248,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 92
+   "group_id": 91
   },
   {
    "group_label": "Short Ribs (Bone-in)",
@@ -2261,7 +2261,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "",
-   "group_id": 93
+   "group_id": 92
   },
   {
    "group_label": "Short Ribs (Bone-in)",
@@ -2274,7 +2274,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "Always Fresh Premium Meats; sliced",
-   "group_id": 93
+   "group_id": 92
   },
   {
    "group_label": "Soup Bones",
@@ -2287,7 +2287,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "reclassified per audit r22",
-   "group_id": 94
+   "group_id": 93
   },
   {
    "group_label": "Soup Bones",
@@ -2300,7 +2300,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "3 for $18.98; 10 pcs; 350g; 2-week special Dec 24 - Jan 6 | reclassified per audit r22",
-   "group_id": 94
+   "group_id": 93
   },
   {
    "group_label": "Fresh Ham",
@@ -2313,7 +2313,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Richmond only 列治文分店限定",
-   "group_id": 95
+   "group_id": 94
   },
   {
    "group_label": "Fresh Pork Conical Muscle",
@@ -2326,7 +2326,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Vancouver stores only 優惠只限溫哥華所有店舖",
-   "group_id": 96
+   "group_id": 95
   },
   {
    "group_label": "Ground Pork",
@@ -2339,7 +2339,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Vancouver stores only 優惠只限溫哥華所有店舖",
-   "group_id": 97
+   "group_id": 96
   },
   {
    "group_label": "Hot Pot Pork",
@@ -2352,7 +2352,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 98
+   "group_id": 97
   },
   {
    "group_label": "Hot Pot Pork",
@@ -2365,7 +2365,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "",
-   "group_id": 98
+   "group_id": 97
   },
   {
    "group_label": "Pork Belly",
@@ -2378,7 +2378,7 @@
    "unit": "lb",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "piece; skin on",
-   "group_id": 99
+   "group_id": 98
   },
   {
    "group_label": "Pork Belly",
@@ -2391,7 +2391,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-24 to 2026-12-28",
    "note": "",
-   "group_id": 99
+   "group_id": 98
   },
   {
    "group_label": "Pork Belly",
@@ -2404,7 +2404,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 99
+   "group_id": 98
   },
   {
    "group_label": "Pork Chop",
@@ -2417,7 +2417,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-24 to 2026-12-28",
    "note": "",
-   "group_id": 100
+   "group_id": 99
   },
   {
    "group_label": "Pork CT Butt Shabu Shabu",
@@ -2430,7 +2430,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "",
-   "group_id": 101
+   "group_id": 100
   },
   {
    "group_label": "Pork Hock (Bone-in or Boneless)",
@@ -2443,7 +2443,7 @@
    "unit": "lb",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "RWA",
-   "group_id": 102
+   "group_id": 101
   },
   {
    "group_label": "Pork Hock (Bone-in or Boneless)",
@@ -2456,7 +2456,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "不設加工 NO CUTTING SERVICE",
-   "group_id": 102
+   "group_id": 101
   },
   {
    "group_label": "Pork Hock (Bone-in or Boneless)",
@@ -2469,7 +2469,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用",
-   "group_id": 102
+   "group_id": 101
   },
   {
    "group_label": "Pork Hock (Bone-in or Boneless)",
@@ -2482,7 +2482,7 @@
    "unit": "lb",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 102
+   "group_id": 101
   },
   {
    "group_label": "Pork Hock (Bone-in or Boneless)",
@@ -2495,7 +2495,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "12/25-12/28 4 days only; No Extra Service 不設加工",
-   "group_id": 102
+   "group_id": 101
   },
   {
    "group_label": "Pork Hock (Bone-in or Boneless)",
@@ -2508,7 +2508,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-24 to 2026-12-28",
    "note": "",
-   "group_id": 102
+   "group_id": 101
   },
   {
    "group_label": "Pork Loin",
@@ -2521,7 +2521,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Richmond only 列治文分店限定",
-   "group_id": 103
+   "group_id": 102
   },
   {
    "group_label": "Pork Shoulder",
@@ -2534,7 +2534,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Richmond only 列治文分店限定",
-   "group_id": 104
+   "group_id": 103
   },
   {
    "group_label": "Pork Shoulder",
@@ -2547,7 +2547,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "350g",
-   "group_id": 104
+   "group_id": 103
   },
   {
    "group_label": "Pork Side Ribs",
@@ -2560,7 +2560,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Richmond only 列治文分店限定",
-   "group_id": 105
+   "group_id": 104
   },
   {
    "group_label": "Pork Side Ribs",
@@ -2573,7 +2573,7 @@
    "unit": "lb",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "St Louis Style",
-   "group_id": 105
+   "group_id": 104
   },
   {
    "group_label": "Pork Side Ribs",
@@ -2586,7 +2586,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Richmond only 列治文分店限定",
-   "group_id": 105
+   "group_id": 104
   },
   {
    "group_label": "Pork Side Ribs",
@@ -2599,7 +2599,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "reclassified per audit r22",
-   "group_id": 105
+   "group_id": 104
   },
   {
    "group_label": "Pork Soup Bones",
@@ -2612,7 +2612,7 @@
    "unit": "lb",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "RWA",
-   "group_id": 106
+   "group_id": 105
   },
   {
    "group_label": "PREVIOUSLY FROZEN PORK TRIPE",
@@ -2625,7 +2625,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 107
+   "group_id": 106
   },
   {
    "group_label": "Chicken (Fresh)",
@@ -2638,7 +2638,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "12/25-12/28 4 days only; No Extra Service 不設加工; Air-chilled",
-   "group_id": 108
+   "group_id": 107
   },
   {
    "group_label": "chicken breasts",
@@ -2651,7 +2651,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "15.17/kg",
-   "group_id": 109
+   "group_id": 108
   },
   {
    "group_label": "chicken breasts",
@@ -2664,7 +2664,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用",
-   "group_id": 109
+   "group_id": 108
   },
   {
    "group_label": "Chicken Drumsticks",
@@ -2677,7 +2677,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "8.80/kg",
-   "group_id": 110
+   "group_id": 109
   },
   {
    "group_label": "Chicken Drumsticks",
@@ -2690,7 +2690,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "5 kg box; works out to $1.49/lb",
-   "group_id": 110
+   "group_id": 109
   },
   {
    "group_label": "chicken wings/chicken wingettes/drumettes",
@@ -2703,7 +2703,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 111
+   "group_id": 110
   },
   {
    "group_label": "chicken wings/chicken wingettes/drumettes",
@@ -2716,7 +2716,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 111
+   "group_id": 110
   },
   {
    "group_label": "Fraser Valley Fresh Specialty Chicken – Loong Kong",
@@ -2729,7 +2729,7 @@
    "unit": "lb",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 112
+   "group_id": 111
   },
   {
    "group_label": "free-range/silkie chicken",
@@ -2742,7 +2742,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Vancouver stores only 優惠只限溫哥華所有店舖",
-   "group_id": 113
+   "group_id": 112
   },
   {
    "group_label": "free-range/silkie chicken",
@@ -2755,7 +2755,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-24 to 2026-12-28",
    "note": "",
-   "group_id": 113
+   "group_id": 112
   },
   {
    "group_label": "Fresh Whole Fryer Chicken",
@@ -2768,7 +2768,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Richmond only 列治文分店限定",
-   "group_id": 114
+   "group_id": 113
   },
   {
    "group_label": "Fresh Whole Fryer Chicken",
@@ -2781,7 +2781,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "per 18kg case",
-   "group_id": 114
+   "group_id": 113
   },
   {
    "group_label": "FROZEN A GRADE BROMELAKE YOUNG DUCK",
@@ -2794,7 +2794,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 115
+   "group_id": 114
   },
   {
    "group_label": "Frozen Duck Grade A",
@@ -2807,7 +2807,7 @@
    "unit": "lb",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "Hot Offers 熱門優惠",
-   "group_id": 116
+   "group_id": 115
   },
   {
    "group_label": "Grade A Turkey",
@@ -2820,7 +2820,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 117
+   "group_id": 116
   },
   {
    "group_label": "Grade A Turkey",
@@ -2833,7 +2833,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "6.59/kg",
-   "group_id": 117
+   "group_id": 116
   },
   {
    "group_label": "Grade A Turkey",
@@ -2846,7 +2846,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "6.59/kg",
-   "group_id": 117
+   "group_id": 116
   },
   {
    "group_label": "Stuffed Turkey Roast",
@@ -2859,7 +2859,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "reclassified per audit r22",
-   "group_id": 118
+   "group_id": 117
   },
   {
    "group_label": "Stuffed Turkey Roast",
@@ -2872,7 +2872,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "reclassified per audit r22",
-   "group_id": 118
+   "group_id": 117
   },
   {
    "group_label": "Turkey Breasts",
@@ -2885,7 +2885,7 @@
    "unit": "/100g",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 119
+   "group_id": 118
   },
   {
    "group_label": "WINGTAT FRESH CHICKEN",
@@ -2898,7 +2898,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 120
+   "group_id": 119
   },
   {
    "group_label": "FRESH LAMB STOMACH",
@@ -2911,7 +2911,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 121
+   "group_id": 120
   },
   {
    "group_label": "FROZEN AUSTRALIAN LAMB SHOULDER BLADE BONELESS",
@@ -2924,7 +2924,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 122
+   "group_id": 121
   },
   {
    "group_label": "FROZEN HOTPOT SLICED MUTTON ROLL",
@@ -2937,7 +2937,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 123
+   "group_id": 122
   },
   {
    "group_label": "Frozen New Zealand Lamb Loin Chops",
@@ -2950,7 +2950,7 @@
    "unit": "lb",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 124
+   "group_id": 123
   },
   {
    "group_label": "Lamb Rolls",
@@ -2963,7 +2963,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 125
+   "group_id": 124
   },
   {
    "group_label": "SECRET RECIPE LAMB SPINE",
@@ -2976,7 +2976,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "廠總價 BLOWOUT PRICE",
-   "group_id": 126
+   "group_id": 125
   },
   {
    "group_label": "Venison",
@@ -2989,7 +2989,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Raised without the use of antibiotics | reclassified per audit r22",
-   "group_id": 127
+   "group_id": 126
   },
   {
    "group_label": "3Fish Fz. Tilapia Fish Slice",
@@ -3002,7 +3002,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-28",
    "note": "",
-   "group_id": 128
+   "group_id": 127
   },
   {
    "group_label": "3Fish Snakehead Fish / Tilapia Fish Slice",
@@ -3015,7 +3015,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "250g",
-   "group_id": 129
+   "group_id": 128
   },
   {
    "group_label": "Aged Mackerel (Sashimi Cut)",
@@ -3028,7 +3028,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "$2 OFF Friday special; 120g | reclassified per audit r22",
-   "group_id": 130
+   "group_id": 129
   },
   {
    "group_label": "Aged Skipjack Sashimi",
@@ -3041,7 +3041,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "$2 OFF Friday special; 120g | reclassified per audit r22",
-   "group_id": 131
+   "group_id": 130
   },
   {
    "group_label": "Alaska Snow Crab Section",
@@ -3054,6 +3054,19 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "8-10 oz section",
+   "group_id": 131
+  },
+  {
+   "group_label": "Atlantic Lobster Tails (Frozen)",
+   "group_label_zh": "龍蝦尾(急凍)",
+   "category": "Seafood",
+   "member_name": "Atlantic Lobster Tails (Frozen)",
+   "member_zh": "龍蝦尾(急凍)",
+   "store": "T&T 大統華",
+   "price": 24.97,
+   "unit": "each",
+   "valid_period": "2026-12-25 to 2026-12-31",
+   "note": "8oz",
    "group_id": 132
   },
   {
@@ -3827,32 +3840,6 @@
    "group_label": "Lobster",
    "group_label_zh": "龍蝦",
    "category": "Seafood",
-   "member_name": "Atlantic Lobster Tails (Frozen)",
-   "member_zh": "龍蝦尾(急凍)",
-   "store": "T&T 大統華",
-   "price": 24.97,
-   "unit": "each",
-   "valid_period": "2026-12-25 to 2026-12-31",
-   "note": "8oz | reclassified per audit r22",
-   "group_id": 180
-  },
-  {
-   "group_label": "Lobster",
-   "group_label_zh": "龍蝦",
-   "category": "Seafood",
-   "member_name": "Creamy Garlic Lobster Noodles",
-   "member_zh": "蒜香龍蝦伊麵",
-   "store": "T&T 大統華",
-   "price": 38.99,
-   "unit": "each",
-   "valid_period": "2026-11-13 to 2026-12-26",
-   "note": "1300g; NEW 新商品; T&T Kitchen Winter Joy; 11/13-12/26; BC & Alberta stores only (except Surrey store) | reclassified per audit r22",
-   "group_id": 180
-  },
-  {
-   "group_label": "Lobster",
-   "group_label_zh": "龍蝦",
-   "category": "Seafood",
    "member_name": "Lobster (Live, A Grade, Medium)",
    "member_zh": "龍蝦(游水, A級, 中)",
    "store": "T&T 大統華",
@@ -3860,19 +3847,6 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "12/25-12/28 4 days only | reclassified per audit r22",
-   "group_id": 180
-  },
-  {
-   "group_label": "Lobster",
-   "group_label_zh": "龍蝦",
-   "category": "Seafood",
-   "member_name": "SF Frozen Raw Lobster Tails",
-   "member_zh": "冷凍龍蝦尾",
-   "store": "PriceSmart 佳廉",
-   "price": 22.99,
-   "unit": "ea",
-   "valid_period": "2026-12-17 to 2026-12-26",
-   "note": "2x4oz (8oz) | reclassified per audit r22",
    "group_id": 180
   },
   {
@@ -3941,19 +3915,6 @@
    "group_id": 181
   },
   {
-   "group_label": "Nongshim Noodle-Shrimp",
-   "group_label_zh": "Nongshim麵-鮮蝦",
-   "category": "Seafood",
-   "member_name": "Nongshim Noodle-Shrimp 5x120g",
-   "member_zh": "Nongshim麵-鮮蝦",
-   "store": "New Pacific 東昇超市",
-   "price": 2.99,
-   "unit": "each",
-   "valid_period": "2026-12-24 to 2026-12-28",
-   "note": "",
-   "group_id": 182
-  },
-  {
    "group_label": "OCEAN FOREST COOKED SHORT NECK CLAM",
    "group_label_zh": "OF熟短頸蛤",
    "category": "Seafood",
@@ -3964,7 +3925,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "2/$5.00",
-   "group_id": 183
+   "group_id": 182
   },
   {
    "group_label": "Ocean Ria Ball Assorted",
@@ -3977,7 +3938,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Richmond only 列治文分店限定",
-   "group_id": 184
+   "group_id": 183
   },
   {
    "group_label": "Ocean Ria Ball Assorted Flavor",
@@ -3990,7 +3951,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Vancouver stores only 優惠只限溫哥華所有店舖",
-   "group_id": 185
+   "group_id": 184
   },
   {
    "group_label": "Ocean Ria White/Fried Fish Ball",
@@ -4003,7 +3964,7 @@
    "unit": "lb",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 186
+   "group_id": 185
   },
   {
    "group_label": "Pollack Fillet",
@@ -4016,7 +3977,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "2-week special Dec 24 - Jan 6",
-   "group_id": 187
+   "group_id": 186
   },
   {
    "group_label": "Prawn Platters",
@@ -4029,7 +3990,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "455g",
-   "group_id": 188
+   "group_id": 187
   },
   {
    "group_label": "PREVIOUSLY FROZEN HEADLESS WHITE SHRIMP",
@@ -4042,7 +4003,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 189
+   "group_id": 188
   },
   {
    "group_label": "PREVIOUSLY FROZEN HEADLESS WHITE SHRIMP",
@@ -4055,7 +4016,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Vancouver stores only 優惠只限溫哥華所有店舖",
-   "group_id": 189
+   "group_id": 188
   },
   {
    "group_label": "PREVIOUSLY FROZEN HEADLESS WHITE SHRIMP",
@@ -4068,7 +4029,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Richmond only 列治文分店限定",
-   "group_id": 189
+   "group_id": 188
   },
   {
    "group_label": "S. Choice FZ Tiger Shrimp 31/40 HLSO",
@@ -4081,7 +4042,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Vancouver stores only 優惠只限溫哥華所有店舖",
-   "group_id": 190
+   "group_id": 189
   },
   {
    "group_label": "Sardine Roll",
@@ -4094,6 +4055,19 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "250g",
+   "group_id": 190
+  },
+  {
+   "group_label": "SF Frozen Raw Lobster Tails",
+   "group_label_zh": "冷凍龍蝦尾",
+   "category": "Seafood",
+   "member_name": "SF Frozen Raw Lobster Tails",
+   "member_zh": "冷凍龍蝦尾",
+   "store": "PriceSmart 佳廉",
+   "price": 22.99,
+   "unit": "ea",
+   "valid_period": "2026-12-17 to 2026-12-26",
+   "note": "2x4oz (8oz)",
    "group_id": 191
   },
   {
@@ -5527,6 +5501,32 @@
    "group_id": 295
   },
   {
+   "group_label": "Culinary Creamer (Shelf-Stable)",
+   "group_label_zh": "淡奶",
+   "category": "Canned & Jarred Goods",
+   "member_name": "Angel All Purpose Creamer",
+   "member_zh": "",
+   "store": "T&T 大統華",
+   "price": 2.99,
+   "unit": "each",
+   "valid_period": "2026-12-25 to 2026-12-31",
+   "note": "2/$5.98 (or 3.35/ea), 370ml; Alberta stores only banner | reclassified per audit r22",
+   "group_id": 296
+  },
+  {
+   "group_label": "Culinary Creamer (Shelf-Stable)",
+   "group_label_zh": "淡奶",
+   "category": "Canned & Jarred Goods",
+   "member_name": "Angel All Purpose Creamer 370ML",
+   "member_zh": "Angel 多用造忌廉",
+   "store": "88 Supermarket",
+   "price": 2.48,
+   "unit": "each",
+   "valid_period": "2026-12-25 to 2026-12-31",
+   "note": "Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用 | reclassified per audit r22",
+   "group_id": 296
+  },
+  {
    "group_label": "Dole Pineapple Slices 398 mL",
    "group_label_zh": "Dole 菠蘿",
    "category": "Canned & Jarred Goods",
@@ -5537,7 +5537,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 296
+   "group_id": 297
   },
   {
    "group_label": "Dole Pineapple Slices 398 mL",
@@ -5550,7 +5550,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 296
+   "group_id": 297
   },
   {
    "group_label": "EAGLE COIN FRIED DACE WITH SALTED BLACK BEANS",
@@ -5563,7 +5563,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "2/$5.00",
-   "group_id": 297
+   "group_id": 298
   },
   {
    "group_label": "Evaporated Milk",
@@ -5576,7 +5576,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "250g",
-   "group_id": 298
+   "group_id": 299
   },
   {
    "group_label": "Faraon White Hominy Corn",
@@ -5589,7 +5589,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Vancouver stores only 優惠只限溫哥華所有店舖",
-   "group_id": 299
+   "group_id": 300
   },
   {
    "group_label": "Fermented Sweet Rice",
@@ -5602,7 +5602,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-28",
    "note": "reclassified per audit r22",
-   "group_id": 300
+   "group_id": 301
   },
   {
    "group_label": "Indigo Organic Coconut Milk 400ML",
@@ -5615,7 +5615,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Richmond only 列治文分店限定",
-   "group_id": 301
+   "group_id": 302
   },
   {
    "group_label": "Longevity Sweetened Condensed Milk 300ML",
@@ -5628,7 +5628,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用",
-   "group_id": 302
+   "group_id": 303
   },
   {
    "group_label": "Lotus Root Soup",
@@ -5641,7 +5641,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Richmond only 列治文分店限定 | reclassified per audit r22",
-   "group_id": 303
+   "group_id": 304
   },
   {
    "group_label": "Maling Pork Luncheon Meat",
@@ -5654,19 +5654,6 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "397g",
-   "group_id": 304
-  },
-  {
-   "group_label": "Mandarin Oranges",
-   "group_label_zh": "金山橙",
-   "category": "Canned & Jarred Goods",
-   "member_name": "Mandarin Oranges",
-   "member_zh": "金山橙",
-   "store": "Buy-Low Foods",
-   "price": 1.97,
-   "unit": "/lb",
-   "valid_period": "2026-12-17 to 2026-12-26",
-   "note": "China, 4.34/kg",
    "group_id": 305
   },
   {
@@ -5943,19 +5930,6 @@
    "group_id": 324
   },
   {
-   "group_label": "Full Fit Propolis Honey Overnight Mask",
-   "group_label_zh": "",
-   "category": "Baking Ingredients & Sugars",
-   "member_name": "Full Fit Propolis Honey Overnight Mask",
-   "member_zh": "",
-   "store": "H-Mart 韓亞龍",
-   "price": 16.98,
-   "unit": "each",
-   "valid_period": "2026-12-24 to 2026-12-30",
-   "note": "60ml",
-   "group_id": 325
-  },
-  {
    "group_label": "Instant Potatoes Mixes",
    "group_label_zh": "即食薯蓉",
    "category": "Baking Ingredients & Sugars",
@@ -5966,7 +5940,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "141g or 215g",
-   "group_id": 326
+   "group_id": 325
   },
   {
    "group_label": "Instant Potatoes Mixes",
@@ -5979,7 +5953,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "226g",
-   "group_id": 326
+   "group_id": 325
   },
   {
    "group_label": "Pearl Milling Company Pancake & Waffle Mix",
@@ -5992,7 +5966,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "905g or 710 mL",
-   "group_id": 327
+   "group_id": 326
   },
   {
    "group_label": "Pie Shells",
@@ -6005,7 +5979,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "280g or 330g",
-   "group_id": 328
+   "group_id": 327
   },
   {
    "group_label": "Pie Shells",
@@ -6018,7 +5992,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "350g or 380g",
-   "group_id": 328
+   "group_id": 327
   },
   {
    "group_label": "Plum Extract",
@@ -6031,7 +6005,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "1000g | reclassified per audit r22",
-   "group_id": 329
+   "group_id": 328
   },
   {
    "group_label": "Rice Syrup",
@@ -6044,7 +6018,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "1.2kg",
-   "group_id": 330
+   "group_id": 329
   },
   {
    "group_label": "Robin Hood Flour",
@@ -6057,7 +6031,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "5 kg",
-   "group_id": 331
+   "group_id": 330
   },
   {
    "group_label": "Splenda Sweetener",
@@ -6070,7 +6044,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 332
+   "group_id": 331
   },
   {
    "group_label": "Surasang Bread Crumbs",
@@ -6083,7 +6057,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Richmond only 列治文分店限定",
-   "group_id": 333
+   "group_id": 332
   },
   {
    "group_label": "Tempura / Pancake Mix (Assorted)",
@@ -6096,7 +6070,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "1kg; 2-week special Dec 24 - Jan 6",
-   "group_id": 334
+   "group_id": 333
   },
   {
    "group_label": "Western Family Flour",
@@ -6109,7 +6083,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 335
+   "group_id": 334
   },
   {
    "group_label": "Western Family Pancake Mix",
@@ -6122,7 +6096,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "(905g) or Syrup (710 mL)",
-   "group_id": 336
+   "group_id": 335
   },
   {
    "group_label": "Aming Shaoxing Cooking Wine 640ML",
@@ -6135,7 +6109,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Richmond only 列治文分店限定",
-   "group_id": 337
+   "group_id": 336
   },
   {
    "group_label": "Arowana Peanut Oil 900ml Golden Dragon",
@@ -6148,7 +6122,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-28",
    "note": "Chinese label printed at bottom of page 2; price on page 3",
-   "group_id": 338
+   "group_id": 337
   },
   {
    "group_label": "Asian Family Pure Sesame Oil",
@@ -6161,7 +6135,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "210mL",
-   "group_id": 339
+   "group_id": 338
   },
   {
    "group_label": "Cooking Wine Mirin",
@@ -6174,7 +6148,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "1L",
-   "group_id": 340
+   "group_id": 339
   },
   {
    "group_label": "Cuihong Red Oil Mixed Ingredient",
@@ -6187,7 +6161,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "750g",
-   "group_id": 341
+   "group_id": 340
   },
   {
    "group_label": "Kadoya Sesame Oil",
@@ -6200,7 +6174,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 342
+   "group_id": 341
   },
   {
    "group_label": "Kadoya Sesame Oil",
@@ -6213,7 +6187,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "Members Only $18.98 (Special Price $19.98); 1.65L",
-   "group_id": 342
+   "group_id": 341
   },
   {
    "group_label": "Red Label Taiwan Cooking Wine",
@@ -6226,7 +6200,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "600ml",
-   "group_id": 343
+   "group_id": 342
   },
   {
    "group_label": "Bull Head BBQ Sauce",
@@ -6239,7 +6213,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Richmond only 列治文分店限定",
-   "group_id": 344
+   "group_id": 343
   },
   {
    "group_label": "Chili Spread",
@@ -6252,7 +6226,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "300g or 250g | reclassified per audit r22",
-   "group_id": 345
+   "group_id": 344
   },
   {
    "group_label": "Chubang Light Soy Sauce 500ml",
@@ -6265,7 +6239,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-28",
    "note": "2 for $3.00; Chinese label at bottom of page 2, price on page 3",
-   "group_id": 346
+   "group_id": 345
   },
   {
    "group_label": "Chubang Premium Oyster Sauce",
@@ -6278,7 +6252,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-28",
    "note": "Chinese label printed at bottom of page 2; English name and price on page 3",
-   "group_id": 347
+   "group_id": 346
   },
   {
    "group_label": "Classico Pasta Sauce",
@@ -6291,7 +6265,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 348
+   "group_id": 347
   },
   {
    "group_label": "Datu Puti Value Pack Soy Sauce & Vinegar",
@@ -6304,7 +6278,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用",
-   "group_id": 349
+   "group_id": 348
   },
   {
    "group_label": "Golden Buffalo Pure Sesame Paste",
@@ -6317,7 +6291,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "369g",
-   "group_id": 350
+   "group_id": 349
   },
   {
    "group_label": "Haidilao Hot Pot Dipping Sauce (Original/Spicy)",
@@ -6330,7 +6304,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "360g",
-   "group_id": 351
+   "group_id": 350
   },
   {
    "group_label": "Hellmann's Mayonnaise",
@@ -6343,7 +6317,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 352
+   "group_id": 351
   },
   {
    "group_label": "Hot Pepper Paste / Soybean Paste",
@@ -6356,7 +6330,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "500g / 480g",
-   "group_id": 353
+   "group_id": 352
   },
   {
    "group_label": "Hummus",
@@ -6369,7 +6343,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 354
+   "group_id": 353
   },
   {
    "group_label": "Huy Fong Sriracha Chili Sauce 714ML",
@@ -6382,7 +6356,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用",
-   "group_id": 355
+   "group_id": 354
   },
   {
    "group_label": "Jif Peanut Butter",
@@ -6395,7 +6369,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "1 kg or 500g",
-   "group_id": 356
+   "group_id": 355
   },
   {
    "group_label": "KENKO SESAME DRESSING 500ml",
@@ -6408,7 +6382,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 357
+   "group_id": 356
   },
   {
    "group_label": "Knorr Turkey Gravy Mix",
@@ -6421,7 +6395,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "30g or 26g",
-   "group_id": 358
+   "group_id": 357
   },
   {
    "group_label": "Kraft Miracle Whip",
@@ -6434,7 +6408,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 359
+   "group_id": 358
   },
   {
    "group_label": "Kraft Peanut Butter",
@@ -6447,7 +6421,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "1 kg or 725g",
-   "group_id": 360
+   "group_id": 359
   },
   {
    "group_label": "Lee Kum Kee Less Sodium Soy Sauce",
@@ -6460,7 +6434,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "500ml",
-   "group_id": 361
+   "group_id": 360
   },
   {
    "group_label": "Lee Kum Kee Oyster Sauce Premium (Glass)",
@@ -6473,7 +6447,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Richmond only 列治文分店限定",
-   "group_id": 362
+   "group_id": 361
   },
   {
    "group_label": "Maggi Seasoning Soy Sauce Red Cap",
@@ -6486,7 +6460,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "800mL",
-   "group_id": 363
+   "group_id": 362
   },
   {
    "group_label": "McCormick Gourmet Dry Cooking Sauce",
@@ -6499,7 +6473,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 364
+   "group_id": 363
   },
   {
    "group_label": "Pasta Sauces",
@@ -6512,7 +6486,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 365
+   "group_id": 364
   },
   {
    "group_label": "Peanut Butter",
@@ -6525,7 +6499,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 366
+   "group_id": 365
   },
   {
    "group_label": "S&W Spaghetti Sauce (Sweet/Filipino Style)",
@@ -6538,7 +6512,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "1kg; Alberta stores only banner",
-   "group_id": 367
+   "group_id": 366
   },
   {
    "group_label": "Shirakiku Mayonnaise",
@@ -6551,7 +6525,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "1kg",
-   "group_id": 368
+   "group_id": 367
   },
   {
    "group_label": "Smucker's Jam",
@@ -6564,7 +6538,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 369
+   "group_id": 368
   },
   {
    "group_label": "Squid Brand Fish Sauce",
@@ -6577,7 +6551,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "725ml; Alberta stores only banner",
-   "group_id": 370
+   "group_id": 369
   },
   {
    "group_label": "Squid Fish Sauce Glass 725ML",
@@ -6590,7 +6564,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用",
-   "group_id": 371
+   "group_id": 370
   },
   {
    "group_label": "Ssamjang",
@@ -6603,7 +6577,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "450g | reclassified per audit r22",
-   "group_id": 372
+   "group_id": 371
   },
   {
    "group_label": "TONG FA XIANG SESAME PASTE",
@@ -6616,7 +6590,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 373
+   "group_id": 372
   },
   {
    "group_label": "Tostitos Salsa",
@@ -6629,7 +6603,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 374
+   "group_id": 373
   },
   {
    "group_label": "Traditional Soy Sauce",
@@ -6642,7 +6616,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "930ml",
-   "group_id": 375
+   "group_id": 374
   },
   {
    "group_label": "Tuna Extract",
@@ -6655,7 +6629,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "300ml | reclassified per audit r22",
-   "group_id": 376
+   "group_id": 375
   },
   {
    "group_label": "UFC Banana Sauce Regular/Spicy",
@@ -6668,7 +6642,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用",
-   "group_id": 377
+   "group_id": 376
   },
   {
    "group_label": "UFC Sweet Filipino Style Spaghetti Sauce",
@@ -6681,7 +6655,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 378
+   "group_id": 377
   },
   {
    "group_label": "Western Family Cranberry Sauce or Jelly",
@@ -6694,7 +6668,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 379
+   "group_id": 378
   },
   {
    "group_label": "Western Family Dip",
@@ -6707,7 +6681,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "350g, 225g",
-   "group_id": 380
+   "group_id": 379
   },
   {
    "group_label": "Western Family Dip",
@@ -6720,7 +6694,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 380
+   "group_id": 379
   },
   {
    "group_label": "Western Family Pickles",
@@ -6733,7 +6707,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 381
+   "group_id": 380
   },
   {
    "group_label": "Western Family Pickles",
@@ -6746,7 +6720,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 381
+   "group_id": 380
   },
   {
    "group_label": "Western Family Seafood Sauce",
@@ -6759,7 +6733,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 382
+   "group_id": 381
   },
   {
    "group_label": "Better Than Bouillon",
@@ -6772,7 +6746,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "227g",
-   "group_id": 383
+   "group_id": 382
   },
   {
    "group_label": "Fried Onion",
@@ -6785,7 +6759,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "400g; Alberta stores only banner | reclassified per audit r22",
-   "group_id": 384
+   "group_id": 383
   },
   {
    "group_label": "Golden 8 Veggie Mushroom Seasoning",
@@ -6798,7 +6772,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Vancouver stores only 優惠只限溫哥華所有店舖",
-   "group_id": 385
+   "group_id": 384
   },
   {
    "group_label": "Herbs",
@@ -6811,7 +6785,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "20g",
-   "group_id": 386
+   "group_id": 385
   },
   {
    "group_label": "Herbs",
@@ -6824,7 +6798,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 386
+   "group_id": 385
   },
   {
    "group_label": "Knorr Chicken Broth Mix",
@@ -6837,7 +6811,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "1kg",
-   "group_id": 387
+   "group_id": 386
   },
   {
    "group_label": "Knorr Concentrated Bouillon",
@@ -6850,7 +6824,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 388
+   "group_id": 387
   },
   {
    "group_label": "Miyasaka Awase Miso",
@@ -6863,7 +6837,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "500g",
-   "group_id": 389
+   "group_id": 388
   },
   {
    "group_label": "ZHY CRAWFISH/DUCK STEW SEASONING MIX",
@@ -6876,7 +6850,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 390
+   "group_id": 389
   },
   {
    "group_label": "Bamboo Tree Fine Rice Vermicelli/Bánh PhỞ",
@@ -6889,7 +6863,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Vancouver stores only 優惠只限溫哥華所有店舖",
-   "group_id": 391
+   "group_id": 390
   },
   {
    "group_label": "BUFFALO CHICKEN MAC & CHEESE",
@@ -6902,7 +6876,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 392
+   "group_id": 391
   },
   {
    "group_label": "Bulacan Pancit Canton",
@@ -6915,7 +6889,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用",
-   "group_id": 393
+   "group_id": 392
   },
   {
    "group_label": "Carmencita Paella Kit",
@@ -6928,7 +6902,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "265g",
-   "group_id": 394
+   "group_id": 393
   },
   {
    "group_label": "Double Ram Australia Calrose Rice",
@@ -6941,7 +6915,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "5kg",
-   "group_id": 395
+   "group_id": 394
   },
   {
    "group_label": "Evergreen Rice Vermicelli Assorted",
@@ -6954,7 +6928,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用",
-   "group_id": 396
+   "group_id": 395
   },
   {
    "group_label": "Fragrant Rice",
@@ -6967,7 +6941,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "20lb",
-   "group_id": 397
+   "group_id": 396
   },
   {
    "group_label": "Fragrant Rice",
@@ -6980,7 +6954,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "8kg",
-   "group_id": 397
+   "group_id": 396
   },
   {
    "group_label": "Fragrant Rice",
@@ -6993,7 +6967,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Vancouver stores only 優惠只限溫哥華所有店舖",
-   "group_id": 397
+   "group_id": 396
   },
   {
    "group_label": "Gontane Noodles",
@@ -7006,7 +6980,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "2 for $6.00; 458g",
-   "group_id": 398
+   "group_id": 397
   },
   {
    "group_label": "HaoHuanLuo Spicy Rice Noodles Original",
@@ -7019,7 +6993,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "2 for 7.00; 400g",
-   "group_id": 399
+   "group_id": 398
   },
   {
    "group_label": "HKY'S RICE SERIES",
@@ -7032,7 +7006,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 400
+   "group_id": 399
   },
   {
    "group_label": "Hon's Chow Mein Noodles",
@@ -7045,7 +7019,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "454g",
-   "group_id": 401
+   "group_id": 400
   },
   {
    "group_label": "Indomie Instant Noodles (Spk)",
@@ -7058,6 +7032,19 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "2/$6.50 (or 3.49/ea), 65g x 5",
+   "group_id": 401
+  },
+  {
+   "group_label": "Instant Ramen",
+   "group_label_zh": "泡麵",
+   "category": "Grains, Rice & Pasta",
+   "member_name": "Nongshim Noodle-Shrimp 5x120g",
+   "member_zh": "Nongshim麵-鮮蝦",
+   "store": "New Pacific 東昇超市",
+   "price": 2.99,
+   "unit": "each",
+   "valid_period": "2026-12-24 to 2026-12-28",
+   "note": "reclassified per audit r22",
    "group_id": 402
   },
   {
@@ -7071,7 +7058,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "Mix & Match 3 for $10.00; 120g x 8 / 100g x 4 | reclassified per audit r22",
-   "group_id": 403
+   "group_id": 402
   },
   {
    "group_label": "J-Basket Fz Japanese-Style Sanuki Udon",
@@ -7084,7 +7071,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Richmond only 列治文分店限定",
-   "group_id": 404
+   "group_id": 403
   },
   {
    "group_label": "Knorr Sidekicks",
@@ -7097,7 +7084,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "136g or 40g",
-   "group_id": 405
+   "group_id": 404
   },
   {
    "group_label": "Kyong Gi Rice",
@@ -7110,7 +7097,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "12 x 3 lb; Limit 2",
-   "group_id": 406
+   "group_id": 405
   },
   {
    "group_label": "Kyong Gi Rice Everyday",
@@ -7123,7 +7110,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "40 lb bag; Limit 2",
-   "group_id": 407
+   "group_id": 406
   },
   {
    "group_label": "Liviva Keto Fettuccine",
@@ -7136,7 +7123,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "223g",
-   "group_id": 408
+   "group_id": 407
   },
   {
    "group_label": "LTC SWEET POTATO VERMICELLI",
@@ -7149,7 +7136,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 409
+   "group_id": 408
   },
   {
    "group_label": "Master Kong Instant Noodle",
@@ -7162,7 +7149,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "2/$8 (or 4.99/ea), 98g x 5+117g x 5",
-   "group_id": 410
+   "group_id": 409
   },
   {
    "group_label": "Nissin Bowl Noodles Sesame Oil Flavour",
@@ -7175,7 +7162,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "110g",
-   "group_id": 411
+   "group_id": 410
   },
   {
    "group_label": "Ottogi Cheese Ramen 4 Pack",
@@ -7188,7 +7175,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "4X111g",
-   "group_id": 412
+   "group_id": 411
   },
   {
    "group_label": "Potato Starch Noodles",
@@ -7201,7 +7188,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "1.3 lb",
-   "group_id": 413
+   "group_id": 412
   },
   {
    "group_label": "Qiaofu Dayuan Wuchang Rice",
@@ -7214,7 +7201,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-28",
    "note": "",
-   "group_id": 414
+   "group_id": 413
   },
   {
    "group_label": "Sato Menke Kiri Mochi",
@@ -7227,7 +7214,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-28",
    "note": "",
-   "group_id": 415
+   "group_id": 414
   },
   {
    "group_label": "Square Rice / Sushi Rice",
@@ -7240,7 +7227,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "40lb",
-   "group_id": 416
+   "group_id": 415
   },
   {
    "group_label": "Square Rice / Sushi Rice",
@@ -7253,7 +7240,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "2.2kg",
-   "group_id": 416
+   "group_id": 415
   },
   {
    "group_label": "Sun Shine Rice Vermicelli",
@@ -7266,7 +7253,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Richmond only 列治文分店限定",
-   "group_id": 417
+   "group_id": 416
   },
   {
    "group_label": "Sweet Rice (Raw Bag)",
@@ -7279,7 +7266,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用 | reclassified per audit r22",
-   "group_id": 418
+   "group_id": 417
   },
   {
    "group_label": "Taian FZ Sanuki Udon",
@@ -7292,7 +7279,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Vancouver stores only 優惠只限溫哥華所有店舖",
-   "group_id": 419
+   "group_id": 418
   },
   {
    "group_label": "Trudel Udon Noodle",
@@ -7305,7 +7292,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "2/$5.88 (or 3.38/ea), 800g",
-   "group_id": 420
+   "group_id": 419
   },
   {
    "group_label": "Vifon Instant Rice Noodle (Beef/Chicken)",
@@ -7318,7 +7305,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "65g x 5; Alberta stores only banner",
-   "group_id": 421
+   "group_id": 420
   },
   {
    "group_label": "WINGS CHINESE STYLE NOODLES",
@@ -7331,7 +7318,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 422
+   "group_id": 421
   },
   {
    "group_label": "Appetizers",
@@ -7344,7 +7331,7 @@
    "unit": "each",
    "valid_period": "2026-11-13 to 2026-12-26",
    "note": "/400g; T&T Kitchen Winter Joy; 11/13-12/26; BC & Alberta stores only (except Surrey store)",
-   "group_id": 423
+   "group_id": 422
   },
   {
    "group_label": "BBQ 2 Items ( BBQ Pork + Soy Sauce Chicken Half)",
@@ -7357,7 +7344,7 @@
    "unit": "each",
    "valid_period": "2026-11-13 to 2026-12-26",
    "note": "/Ea; +蜜汁叉燒1磅 +豉油雞半隻; T&T Kitchen Winter Joy; 11/13-12/26; BC & Alberta stores only (except Surrey store)",
-   "group_id": 424
+   "group_id": 423
   },
   {
    "group_label": "BBQ Duck",
@@ -7370,7 +7357,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "reclassified per audit r22",
-   "group_id": 425
+   "group_id": 424
   },
   {
    "group_label": "BBQ Duck",
@@ -7383,7 +7370,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-28",
    "note": "reclassified per audit r22",
-   "group_id": 425
+   "group_id": 424
   },
   {
    "group_label": "Braised Beef Ribs",
@@ -7396,7 +7383,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 426
+   "group_id": 425
   },
   {
    "group_label": "BRAISED SPICY DUCK TONGUE",
@@ -7409,7 +7396,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "經理特價 MANAGE SPECIAL",
-   "group_id": 427
+   "group_id": 426
   },
   {
    "group_label": "BRAISED SPICY DUCK WINGS",
@@ -7422,7 +7409,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "經理特價 MANAGE SPECIAL",
-   "group_id": 428
+   "group_id": 427
   },
   {
    "group_label": "BRAISED SPICY PORK EARS",
@@ -7435,7 +7422,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "廠總價 BLOWOUT PRICE",
-   "group_id": 429
+   "group_id": 428
   },
   {
    "group_label": "Cajun Style Pork Ribs",
@@ -7448,7 +7435,7 @@
    "unit": "/lb",
    "valid_period": "2026-11-13 to 2026-12-26",
    "note": "/Lb; T&T Kitchen Winter Joy; 11/13-12/26; BC & Alberta stores only (except Surrey store)",
-   "group_id": 430
+   "group_id": 429
   },
   {
    "group_label": "char siu (bbq pork)",
@@ -7461,7 +7448,7 @@
    "unit": "lb",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 431
+   "group_id": 430
   },
   {
    "group_label": "char siu (bbq pork)",
@@ -7474,7 +7461,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-24 to 2026-12-28",
    "note": "",
-   "group_id": 431
+   "group_id": 430
   },
   {
    "group_label": "Chef Shuo Beef/Lamb Offal Soup",
@@ -7487,7 +7474,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "454g",
-   "group_id": 432
+   "group_id": 431
   },
   {
    "group_label": "Chicken Legs",
@@ -7500,7 +7487,7 @@
    "unit": "/lb",
    "valid_period": "2026-11-13 to 2026-12-26",
    "note": "/Lb; T&T Kitchen Winter Joy; 11/13-12/26; BC & Alberta stores only (except Surrey store)",
-   "group_id": 433
+   "group_id": 432
   },
   {
    "group_label": "Chicken Wings",
@@ -7513,7 +7500,7 @@
    "unit": "/lb",
    "valid_period": "2026-11-13 to 2026-12-26",
    "note": "/Lb; T&T Kitchen Winter Joy; 11/13-12/26; BC & Alberta stores only (except Surrey store)",
-   "group_id": 434
+   "group_id": 433
   },
   {
    "group_label": "Cooked Chicken",
@@ -7526,6 +7513,19 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-28",
    "note": "reclassified per audit r22",
+   "group_id": 434
+  },
+  {
+   "group_label": "Creamy Garlic Lobster Noodles",
+   "group_label_zh": "蒜香龍蝦伊麵",
+   "category": "Chinese BBQ, Bao & Deli",
+   "member_name": "Creamy Garlic Lobster Noodles",
+   "member_zh": "蒜香龍蝦伊麵",
+   "store": "T&T 大統華",
+   "price": 38.99,
+   "unit": "each",
+   "valid_period": "2026-11-13 to 2026-12-26",
+   "note": "1300g; NEW 新商品; T&T Kitchen Winter Joy; 11/13-12/26; BC & Alberta stores only (except Surrey store)",
    "group_id": 435
   },
   {
@@ -7721,6 +7721,19 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "/each; Alberta stores only banner | reclassified per audit r22",
+   "group_id": 449
+  },
+  {
+   "group_label": "Roasted Chicken",
+   "group_label_zh": "燒雞",
+   "category": "Chinese BBQ, Bao & Deli",
+   "member_name": "Roasted Pappa Chicken Lemongrass",
+   "member_zh": "香茅趴趴烤雞",
+   "store": "T&T 大統華",
+   "price": 15.0,
+   "unit": "each",
+   "valid_period": "2026-12-25 to 2026-12-31",
+   "note": "/each; Except Summit Store 該店除外 | reclassified per audit r22",
    "group_id": 449
   },
   {
@@ -8114,6 +8127,19 @@
    "group_id": 477
   },
   {
+   "group_label": "Prepared Entrée",
+   "group_label_zh": "冷藏即食主菜",
+   "category": "Prepared Meals & Sides",
+   "member_name": "Olymel EntrÃ©e",
+   "member_zh": "Olymel 燒雞",
+   "store": "Save-On-Foods",
+   "price": 9.99,
+   "unit": "ea",
+   "valid_period": "2026-12-17 to 2026-12-26",
+   "note": "400g | reclassified per audit r22",
+   "group_id": 478
+  },
+  {
    "group_label": "Puff & Fruit Tart Party Tray",
    "group_label_zh": "節慶泡芙果塔拼盤",
    "category": "Prepared Meals & Sides",
@@ -8124,19 +8150,6 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "2/$36.95 (or 18.95/box), 500g",
-   "group_id": 478
-  },
-  {
-   "group_label": "Sandwiches",
-   "group_label_zh": "節慶三明治派對拼盤",
-   "category": "Prepared Meals & Sides",
-   "member_name": "Holiday Sandwich Party Tray",
-   "member_zh": "節慶三明治派對拼盤",
-   "store": "T&T 大統華",
-   "price": 22.99,
-   "unit": "each",
-   "valid_period": "2026-12-01 to 2026-12-25",
-   "note": "700g; NEW 新商品; T&T Bakery Winter Joy; 12/1-12/25; BC & Alberta stores only",
    "group_id": 479
   },
   {
@@ -8322,32 +8335,6 @@
    "group_id": 493
   },
   {
-   "group_label": "Banana Chocolate Caramel Mousse Cake",
-   "group_label_zh": "香蕉巧克力焦糖蛋糕",
-   "category": "Bakery & Bread",
-   "member_name": "Banana Chocolate Caramel Mousse Cake",
-   "member_zh": "香蕉巧克力焦糖蛋糕",
-   "store": "T&T 大統華",
-   "price": 45.0,
-   "unit": "each",
-   "valid_period": "2026-12-01 to 2026-12-25",
-   "note": "1000g; NEW 新商品; T&T Bakery Winter Joy; 12/1-12/25; BC & Alberta stores only",
-   "group_id": 494
-  },
-  {
-   "group_label": "Basque Cheesecake 4in",
-   "group_label_zh": "巴斯克蛋糕4寸",
-   "category": "Bakery & Bread",
-   "member_name": "4in Basque Cheesecake (Ube/Thai Tea)",
-   "member_zh": "4寸巴斯克蛋糕(紫薯/泰茶)",
-   "store": "T&T 大統華",
-   "price": 6.99,
-   "unit": "each",
-   "valid_period": "2026-12-01 to 2026-12-25",
-   "note": "250g; NEW 新商品; T&T Bakery Winter Joy; 12/1-12/25; BC & Alberta stores only",
-   "group_id": 495
-  },
-  {
    "group_label": "Buenas Tipas Hopia (Mung Bean/Ube)",
    "group_label_zh": "",
    "category": "Bakery & Bread",
@@ -8358,7 +8345,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "10 x 120g; Alberta stores only banner",
-   "group_id": 496
+   "group_id": 494
   },
   {
    "group_label": "Buns",
@@ -8371,7 +8358,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "590g",
-   "group_id": 497
+   "group_id": 495
   },
   {
    "group_label": "Cakes",
@@ -8384,7 +8371,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "1.36 kg",
-   "group_id": 498
+   "group_id": 496
   },
   {
    "group_label": "CHESTNUT CREAM SWISS ROLL",
@@ -8397,7 +8384,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 499
+   "group_id": 497
   },
   {
    "group_label": "Christmas Cake",
@@ -8410,7 +8397,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "reclassified per audit r22",
-   "group_id": 500
+   "group_id": 498
   },
   {
    "group_label": "Christmas Cake",
@@ -8423,7 +8410,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "reclassified per audit r22",
-   "group_id": 500
+   "group_id": 498
   },
   {
    "group_label": "Christmas Cake",
@@ -8436,7 +8423,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "reclassified per audit r22",
-   "group_id": 500
+   "group_id": 498
   },
   {
    "group_label": "Cinnamon Buns",
@@ -8449,20 +8436,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 501
-  },
-  {
-   "group_label": "Coconut Purple Rice Mochi Bread",
-   "group_label_zh": "椰香紫米麻糬小麥包",
-   "category": "Bakery & Bread",
-   "member_name": "Coconut Purple Rice Mochi Bread",
-   "member_zh": "椰香紫米麻糬小麥包",
-   "store": "T&T 大統華",
-   "price": 5.99,
-   "unit": "each",
-   "valid_period": "2026-12-01 to 2026-12-25",
-   "note": "350g; NEW 新商品; T&T Bakery Winter Joy; 12/1-12/25; BC & Alberta stores only",
-   "group_id": 502
+   "group_id": 499
   },
   {
    "group_label": "Colombin French Pie Cookie Selection",
@@ -8475,7 +8449,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "129g",
-   "group_id": 503
+   "group_id": 500
   },
   {
    "group_label": "Country Harvest Bread",
@@ -8488,7 +8462,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "600g",
-   "group_id": 504
+   "group_id": 501
   },
   {
    "group_label": "DELUXE CROISSANT & WRAP PLATTER",
@@ -8501,7 +8475,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 505
+   "group_id": 502
   },
   {
    "group_label": "DESSERT SQUARE TRAY",
@@ -8514,7 +8488,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 506
+   "group_id": 503
   },
   {
    "group_label": "Dijon Egg Yolk Bun",
@@ -8527,7 +8501,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "380g",
-   "group_id": 507
+   "group_id": 504
   },
   {
    "group_label": "Dinner Buns",
@@ -8540,7 +8514,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 508
+   "group_id": 505
   },
   {
    "group_label": "dinner rolls/crustini buns",
@@ -8553,7 +8527,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 509
+   "group_id": 506
   },
   {
    "group_label": "dinner rolls/crustini buns",
@@ -8566,7 +8540,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 509
+   "group_id": 506
   },
   {
    "group_label": "dinner rolls/crustini buns",
@@ -8579,7 +8553,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 509
+   "group_id": 506
   },
   {
    "group_label": "Durian Pastry",
@@ -8592,7 +8566,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "/box, 30g x 6 | reclassified per audit r22",
-   "group_id": 510
+   "group_id": 507
   },
   {
    "group_label": "English Muffins",
@@ -8605,7 +8579,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "360 g",
-   "group_id": 511
+   "group_id": 508
   },
   {
    "group_label": "English Muffins",
@@ -8618,7 +8592,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 511
+   "group_id": 508
   },
   {
    "group_label": "Everything Bagels",
@@ -8631,7 +8605,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 512
+   "group_id": 509
   },
   {
    "group_label": "Furlani Garlic Toast Parmesan/Texas",
@@ -8644,7 +8618,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Vancouver stores only 優惠只限溫哥華所有店舖",
-   "group_id": 513
+   "group_id": 510
   },
   {
    "group_label": "Garlic Baguette",
@@ -8657,7 +8631,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 514
+   "group_id": 511
   },
   {
    "group_label": "Goldilocks Cheese Loaf 8\"",
@@ -8670,7 +8644,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Vancouver stores only 優惠只限溫哥華所有店舖",
-   "group_id": 515
+   "group_id": 512
   },
   {
    "group_label": "Kimberley's Frosted Cookies or Cupcakes",
@@ -8683,7 +8657,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "284g or 383g",
-   "group_id": 516
+   "group_id": 513
   },
   {
    "group_label": "Kitagawa Glazed Mochi Donut (Matcha/Chocolate)",
@@ -8696,20 +8670,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "336g/ 400g",
-   "group_id": 517
-  },
-  {
-   "group_label": "Mango Mousse Cake",
-   "group_label_zh": "冰雪麋鹿芒果慕斯蛋糕",
-   "category": "Bakery & Bread",
-   "member_name": "Mango Mousse Cake",
-   "member_zh": "冰雪麋鹿芒果慕斯蛋糕",
-   "store": "T&T 大統華",
-   "price": 45.0,
-   "unit": "each",
-   "valid_period": "2026-12-01 to 2026-12-25",
-   "note": "750g; T&T Bakery Winter Joy; 12/1-12/25; BC & Alberta stores only",
-   "group_id": 518
+   "group_id": 514
   },
   {
    "group_label": "Mango Pudding & Chestnut Cartoon cake",
@@ -8722,7 +8683,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "regular $34.99",
-   "group_id": 519
+   "group_id": 515
   },
   {
    "group_label": "Mango Pudding & Chestnut Cartoon cake",
@@ -8735,7 +8696,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 519
+   "group_id": 515
   },
   {
    "group_label": "Mango Pudding & Chestnut Cartoon cake",
@@ -8748,20 +8709,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "regular $34.99",
-   "group_id": 519
-  },
-  {
-   "group_label": "Matcha Cream Cake",
-   "group_label_zh": "抹茶雪山蛋糕",
-   "category": "Bakery & Bread",
-   "member_name": "Matcha Cream Cake",
-   "member_zh": "抹茶雪山蛋糕",
-   "store": "T&T 大統華",
-   "price": 22.99,
-   "unit": "each",
-   "valid_period": "2026-12-01 to 2026-12-25",
-   "note": "410g; T&T Bakery Winter Joy; 12/1-12/25; BC & Alberta stores only",
-   "group_id": 520
+   "group_id": 515
   },
   {
    "group_label": "Mei Yee Swiss Roll Assorted",
@@ -8774,7 +8722,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Richmond only 列治文分店限定",
-   "group_id": 521
+   "group_id": 516
   },
   {
    "group_label": "Mousse Cakes",
@@ -8787,7 +8735,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "590g or 650g",
-   "group_id": 522
+   "group_id": 517
   },
   {
    "group_label": "Muffins",
@@ -8800,7 +8748,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "540g",
-   "group_id": 523
+   "group_id": 518
   },
   {
    "group_label": "pandesal (sweet bun)",
@@ -8813,7 +8761,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用",
-   "group_id": 524
+   "group_id": 519
   },
   {
    "group_label": "pandesal (sweet bun)",
@@ -8826,7 +8774,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "/pack; Alberta stores only banner",
-   "group_id": 524
+   "group_id": 519
   },
   {
    "group_label": "Portuguese Egg Tart",
@@ -8839,7 +8787,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "/box, 490g",
-   "group_id": 525
+   "group_id": 520
   },
   {
    "group_label": "Pumpkin Pie",
@@ -8852,7 +8800,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 526
+   "group_id": 521
   },
   {
    "group_label": "Pumpkin Pie",
@@ -8865,7 +8813,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "750g",
-   "group_id": 526
+   "group_id": 521
   },
   {
    "group_label": "Raisin Bread",
@@ -8878,20 +8826,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "450g",
-   "group_id": 527
-  },
-  {
-   "group_label": "Santa Fruit Cake",
-   "group_label_zh": "聖誕老人水果蛋糕",
-   "category": "Bakery & Bread",
-   "member_name": "Santa Fruit Cake",
-   "member_zh": "聖誕老人水果蛋糕",
-   "store": "T&T 大統華",
-   "price": 30.0,
-   "unit": "each",
-   "valid_period": "2026-12-01 to 2026-12-25",
-   "note": "750g; T&T Bakery Winter Joy; 12/1-12/25; BC & Alberta stores only",
-   "group_id": 528
+   "group_id": 522
   },
   {
    "group_label": "Scones",
@@ -8904,7 +8839,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 529
+   "group_id": 523
   },
   {
    "group_label": "Strawberry Cream Roll",
@@ -8917,7 +8852,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "/box, 400g | reclassified per audit r22",
-   "group_id": 530
+   "group_id": 524
   },
   {
    "group_label": "Sundar by Western Family Mini Naan Bites",
@@ -8930,7 +8865,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "450g",
-   "group_id": 531
+   "group_id": 525
   },
   {
    "group_label": "Swirl Cube XL",
@@ -8943,7 +8878,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 532
+   "group_id": 526
   },
   {
    "group_label": "TARO PASTRY",
@@ -8956,7 +8891,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 533
+   "group_id": 527
   },
   {
    "group_label": "taro/red bean/walnut buns",
@@ -8969,7 +8904,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "94g",
-   "group_id": 534
+   "group_id": 528
   },
   {
    "group_label": "taro/red bean/walnut buns",
@@ -8982,7 +8917,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "2/$7 (or 3.75/pack), 300g",
-   "group_id": 534
+   "group_id": 528
   },
   {
    "group_label": "taro/red bean/walnut buns",
@@ -8995,46 +8930,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "700g",
-   "group_id": 534
-  },
-  {
-   "group_label": "Thai Milk Tea Mousse Cake",
-   "group_label_zh": "泰國奶茶慕斯蛋糕",
-   "category": "Bakery & Bread",
-   "member_name": "Thai Milk Tea Mousse Cake",
-   "member_zh": "泰式奶茶慕斯蛋糕",
-   "store": "T&T 大統華",
-   "price": 45.0,
-   "unit": "each",
-   "valid_period": "2026-12-01 to 2026-12-25",
-   "note": "950g; NEW 新商品; T&T Bakery Winter Joy; 12/1-12/25; BC & Alberta stores only",
-   "group_id": 535
-  },
-  {
-   "group_label": "Ube Basque Cheesecake (8in)",
-   "group_label_zh": "紫薯巴斯克蛋糕(8寸)",
-   "category": "Bakery & Bread",
-   "member_name": "8in Ube Basque Cheesecake",
-   "member_zh": "8寸紫薯巴斯克蛋糕",
-   "store": "T&T 大統華",
-   "price": 55.0,
-   "unit": "each",
-   "valid_period": "2026-12-01 to 2026-12-25",
-   "note": "1200g; NEW 新商品; T&T Bakery Winter Joy; 12/1-12/25; BC & Alberta stores only",
-   "group_id": 536
-  },
-  {
-   "group_label": "Ube Mini Puff Pastry",
-   "group_label_zh": "紫薯一口酥",
-   "category": "Bakery & Bread",
-   "member_name": "Ube Mini Puff Pastry",
-   "member_zh": "紫薯一口酥",
-   "store": "T&T 大統華",
-   "price": 5.99,
-   "unit": "each",
-   "valid_period": "2026-12-01 to 2026-12-25",
-   "note": "20g x 8; NEW 新商品; T&T Bakery Winter Joy; 12/1-12/25; BC & Alberta stores only",
-   "group_id": 537
+   "group_id": 528
   },
   {
    "group_label": "WISSDOO TOAST BREAD SERIES",
@@ -9047,7 +8943,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 538
+   "group_id": 529
   },
   {
    "group_label": "Yashiang Tea Sponge Cake",
@@ -9060,7 +8956,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "2/$6.95 (or 3.65/each), 200g",
-   "group_id": 539
+   "group_id": 530
   },
   {
    "group_label": "Ben & Jerry's Ice Cream",
@@ -9073,7 +8969,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 540
+   "group_id": 531
   },
   {
    "group_label": "Breyers Creamery Style Ice Cream",
@@ -9086,7 +8982,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "1.41L",
-   "group_id": 541
+   "group_id": 532
   },
   {
    "group_label": "Breyers Creamery Style Ice Cream",
@@ -9099,7 +8995,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 541
+   "group_id": 532
   },
   {
    "group_label": "Frozen Desserts",
@@ -9112,7 +9008,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 542
+   "group_id": 533
   },
   {
    "group_label": "Fruit Pies",
@@ -9125,7 +9021,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "1.04 kg",
-   "group_id": 543
+   "group_id": 534
   },
   {
    "group_label": "Grazy Non-Dairy Dessert",
@@ -9138,7 +9034,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 544
+   "group_id": 535
   },
   {
    "group_label": "Ice Cream Taiyaki (Original / Matcha)",
@@ -9151,7 +9047,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "80ml x 5",
-   "group_id": 545
+   "group_id": 536
   },
   {
    "group_label": "Mengniu Ice Bar (Green Bean/Crispy Chocolate)",
@@ -9164,7 +9060,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "70g x 5/ 70g x 8",
-   "group_id": 546
+   "group_id": 537
   },
   {
    "group_label": "San Miguel Gold Label Ice Cream Assorted 1.5L",
@@ -9177,7 +9073,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用",
-   "group_id": 547
+   "group_id": 538
   },
   {
    "group_label": "Sara's Green Tea Ice Cream Cake",
@@ -9190,7 +9086,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "1.4L",
-   "group_id": 548
+   "group_id": 539
   },
   {
    "group_label": "Shirakiku Matcha Ice Cream",
@@ -9203,7 +9099,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "1L",
-   "group_id": 549
+   "group_id": 540
   },
   {
    "group_label": "Sorbetero Frozen Dairy Dessert (Mango/Purple Yam/Coconut)",
@@ -9216,7 +9112,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "1.4L; Alberta stores only banner",
-   "group_id": 550
+   "group_id": 541
   },
   {
    "group_label": "Western Family Signature Ice Cream",
@@ -9229,7 +9125,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 551
+   "group_id": 542
   },
   {
    "group_label": "Binggrae Flavoured Milk Drink",
@@ -9242,7 +9138,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "200ml x 6",
-   "group_id": 552
+   "group_id": 543
   },
   {
    "group_label": "Carnation Thick Cream 170ML",
@@ -9255,7 +9151,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Vancouver stores only 優惠只限溫哥華所有店舖",
-   "group_id": 553
+   "group_id": 544
   },
   {
    "group_label": "Earth's Own Oat Nog",
@@ -9268,7 +9164,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "946ml",
-   "group_id": 554
+   "group_id": 545
   },
   {
    "group_label": "Earth's Own Oat Nog",
@@ -9281,7 +9177,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 554
+   "group_id": 545
   },
   {
    "group_label": "Mlikus Milk Drink",
@@ -9294,7 +9190,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "36ml x 8 | reclassified per audit r22",
-   "group_id": 555
+   "group_id": 546
   },
   {
    "group_label": "Silk Beverage",
@@ -9307,7 +9203,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 556
+   "group_id": 547
   },
   {
    "group_label": "Silk Oat Barista",
@@ -9320,7 +9216,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 557
+   "group_id": 548
   },
   {
    "group_label": "SUNRISE SOYA BEVERAGE SERIES 3.95L",
@@ -9333,7 +9229,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 558
+   "group_id": 549
   },
   {
    "group_label": "Superior Unsweetened Soy Drink",
@@ -9346,7 +9242,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "1.89L",
-   "group_id": 559
+   "group_id": 550
   },
   {
    "group_label": "TT MILK BEVERAGE SERIES",
@@ -9359,7 +9255,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 560
+   "group_id": 551
   },
   {
    "group_label": "Western Family Real Whipped Cream",
@@ -9372,7 +9268,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "225g",
-   "group_id": 561
+   "group_id": 552
   },
   {
    "group_label": "Alexis de Portneuf Brise du Matin Cheese or Camembert",
@@ -9385,7 +9281,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "300g",
-   "group_id": 562
+   "group_id": 553
   },
   {
    "group_label": "Babybel Cheese or Plant-Based",
@@ -9398,7 +9294,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "120g",
-   "group_id": 563
+   "group_id": 554
   },
   {
    "group_label": "Balderson Cheddar Cheese",
@@ -9411,7 +9307,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "280g, 250g or 280g",
-   "group_id": 564
+   "group_id": 555
   },
   {
    "group_label": "Balderson Cheddar Cheese",
@@ -9424,7 +9320,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 564
+   "group_id": 555
   },
   {
    "group_label": "Balderson Cheddar Cheese",
@@ -9437,7 +9333,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 564
+   "group_id": 555
   },
   {
    "group_label": "Boursin Cheese",
@@ -9450,7 +9346,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "150g",
-   "group_id": 565
+   "group_id": 556
   },
   {
    "group_label": "Butter",
@@ -9463,7 +9359,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "454g, 1 kg, 350g",
-   "group_id": 566
+   "group_id": 557
   },
   {
    "group_label": "Castello Blue Cheese",
@@ -9476,7 +9372,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 567
+   "group_id": 558
   },
   {
    "group_label": "Castello Tickler Cheddar Cheese",
@@ -9489,7 +9385,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "Avg. 400g",
-   "group_id": 568
+   "group_id": 559
   },
   {
    "group_label": "Cheddar Cheese",
@@ -9502,7 +9398,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "150g",
-   "group_id": 569
+   "group_id": 560
   },
   {
    "group_label": "Cheese",
@@ -9515,7 +9411,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 570
+   "group_id": 561
   },
   {
    "group_label": "Cheese Fondue",
@@ -9528,7 +9424,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "450g",
-   "group_id": 571
+   "group_id": 562
   },
   {
    "group_label": "Cracker Barrel Cheese",
@@ -9541,7 +9437,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "600g, 180g or 200g",
-   "group_id": 572
+   "group_id": 563
   },
   {
    "group_label": "Cream Cheese & Dips",
@@ -9554,7 +9450,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 573
+   "group_id": 564
   },
   {
    "group_label": "Cream Cheese & Dips",
@@ -9567,7 +9463,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "227g",
-   "group_id": 573
+   "group_id": 564
   },
   {
    "group_label": "Dutch Edam Ball",
@@ -9580,7 +9476,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 574
+   "group_id": 565
   },
   {
    "group_label": "El Pastor Cow Cheese Log",
@@ -9593,7 +9489,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "210g",
-   "group_id": 575
+   "group_id": 566
   },
   {
    "group_label": "El Pastor Cow Cheese Pearls",
@@ -9606,7 +9502,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "210g",
-   "group_id": 576
+   "group_id": 567
   },
   {
    "group_label": "Gouda Cheese",
@@ -9619,7 +9515,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 577
+   "group_id": 568
   },
   {
    "group_label": "Gruyère Cheese",
@@ -9632,7 +9528,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 578
+   "group_id": 569
   },
   {
    "group_label": "Nuts for Cheese Dip",
@@ -9645,7 +9541,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "226g",
-   "group_id": 579
+   "group_id": 570
   },
   {
    "group_label": "San Miguel Magnolia Cheezee",
@@ -9658,7 +9554,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用",
-   "group_id": 580
+   "group_id": 571
   },
   {
    "group_label": "Saputo Mozzarellissima",
@@ -9671,7 +9567,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Vancouver stores only 優惠只限溫哥華所有店舖",
-   "group_id": 581
+   "group_id": 572
   },
   {
    "group_label": "The Laughing Cow Cheese",
@@ -9684,7 +9580,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "140g, 133g or 140g",
-   "group_id": 582
+   "group_id": 573
   },
   {
    "group_label": "The Laughing Cow Cheese",
@@ -9697,7 +9593,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 582
+   "group_id": 573
   },
   {
    "group_label": "Western Family Cream Cheese",
@@ -9710,7 +9606,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "227g or 250g",
-   "group_id": 583
+   "group_id": 574
   },
   {
    "group_label": "Western Family Feta Cheese",
@@ -9723,7 +9619,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "200g",
-   "group_id": 584
+   "group_id": 575
   },
   {
    "group_label": "Western Family Ricotta Cheese",
@@ -9736,7 +9632,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "500g",
-   "group_id": 585
+   "group_id": 576
   },
   {
    "group_label": "Coconut Yogurt",
@@ -9749,7 +9645,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "4 x 100g",
-   "group_id": 586
+   "group_id": 577
   },
   {
    "group_label": "Danone Oîkos Greek Yogurt",
@@ -9762,7 +9658,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "650g or 750g",
-   "group_id": 587
+   "group_id": 578
   },
   {
    "group_label": "12 Grain Mix",
@@ -9775,7 +9671,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "1.35kg",
-   "group_id": 588
+   "group_id": 579
   },
   {
    "group_label": "Goldroast Nutritious Cereal",
@@ -9788,7 +9684,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "600g",
-   "group_id": 589
+   "group_id": 580
   },
   {
    "group_label": "HEROYAL AUSTRALIAN PURE OATMEAL",
@@ -9801,7 +9697,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 590
+   "group_id": 581
   },
   {
    "group_label": "HEROYAL ORGANIC PURE OATMEAL",
@@ -9814,7 +9710,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 591
+   "group_id": 582
   },
   {
    "group_label": "Instant Cereal",
@@ -9827,7 +9723,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "1200g; Alberta stores only banner | reclassified per audit r22",
-   "group_id": 592
+   "group_id": 583
   },
   {
    "group_label": "Kellogg's Cereal",
@@ -9840,7 +9736,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "600g or 650g",
-   "group_id": 593
+   "group_id": 584
   },
   {
    "group_label": "Lotus Root Powder",
@@ -9853,7 +9749,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-28",
    "note": "reclassified per audit r22",
-   "group_id": 594
+   "group_id": 585
   },
   {
    "group_label": "Oatmeal",
@@ -9866,7 +9762,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "300g",
-   "group_id": 595
+   "group_id": 586
   },
   {
    "group_label": "Post Shreddies Cereal",
@@ -9879,7 +9775,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "635g / 600g",
-   "group_id": 596
+   "group_id": 587
   },
   {
    "group_label": "Quaker High Protein Oatmeal",
@@ -9892,7 +9788,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "228g",
-   "group_id": 597
+   "group_id": 588
   },
   {
    "group_label": "Rolled Oats",
@@ -9905,7 +9801,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "1 kg",
-   "group_id": 598
+   "group_id": 589
   },
   {
    "group_label": "Terra Granola",
@@ -9918,7 +9814,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 599
+   "group_id": 590
   },
   {
    "group_label": "Western Family Granola",
@@ -9931,7 +9827,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "600g",
-   "group_id": 600
+   "group_id": 591
   },
   {
    "group_label": "Ace Crackers",
@@ -9944,7 +9840,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "304g",
-   "group_id": 601
+   "group_id": 592
   },
   {
    "group_label": "Assorted Seaweed Crackers",
@@ -9957,7 +9853,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "1kg",
-   "group_id": 602
+   "group_id": 593
   },
   {
    "group_label": "Cheetos Snacks",
@@ -9970,7 +9866,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "205g or 285g",
-   "group_id": 603
+   "group_id": 594
   },
   {
    "group_label": "Christie Crackers",
@@ -9983,7 +9879,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 604
+   "group_id": 595
   },
   {
    "group_label": "Christie Crackers",
@@ -9996,7 +9892,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 604
+   "group_id": 595
   },
   {
    "group_label": "Christie Crackers",
@@ -10009,7 +9905,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "2 for 5.00; 180g",
-   "group_id": 604
+   "group_id": 595
   },
   {
    "group_label": "Codfish Skin Snack",
@@ -10022,7 +9918,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "500g | reclassified per audit r22",
-   "group_id": 605
+   "group_id": 596
   },
   {
    "group_label": "Hardbite Potato Chips",
@@ -10035,7 +9931,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "150g",
-   "group_id": 606
+   "group_id": 597
   },
   {
    "group_label": "Honey Butter Chips",
@@ -10048,7 +9944,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "60g",
-   "group_id": 607
+   "group_id": 598
   },
   {
    "group_label": "HY PRAWN CRACKERS SERIES",
@@ -10061,7 +9957,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 608
+   "group_id": 599
   },
   {
    "group_label": "Kameda Seika Crispy Rice Crackers Potapota Yaki",
@@ -10074,7 +9970,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "100g",
-   "group_id": 609
+   "group_id": 600
   },
   {
    "group_label": "KangCheng Shallot Cookies",
@@ -10087,7 +9983,20 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "100g",
-   "group_id": 610
+   "group_id": 601
+  },
+  {
+   "group_label": "Konjac Snack (Spicy)",
+   "group_label_zh": "魔芋爽",
+   "category": "Savory Snacks",
+   "member_name": "WEILONG KONJAC SNACK/SEAWEED SNACK 360g",
+   "member_zh": "衛龍魔芋爽/風吃海帶",
+   "store": "Foody World 豐泰",
+   "price": 5.48,
+   "unit": "each",
+   "valid_period": "2026-12-25 to 2026-12-31",
+   "note": "reclassified per audit r22",
+   "group_id": 602
   },
   {
    "group_label": "Lay's Potato Chips",
@@ -10100,7 +10009,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "220g or 235g",
-   "group_id": 611
+   "group_id": 603
   },
   {
    "group_label": "M.Y. San Sky Flakes Crackers",
@@ -10113,7 +10022,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "600g",
-   "group_id": 612
+   "group_id": 604
   },
   {
    "group_label": "M.Y. San Sky Flakes Crackers",
@@ -10126,7 +10035,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Richmond only 列治文分店限定",
-   "group_id": 612
+   "group_id": 604
   },
   {
    "group_label": "Miss Vickie's Potato Chips",
@@ -10139,7 +10048,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "200g",
-   "group_id": 613
+   "group_id": 605
   },
   {
    "group_label": "Nut Mix",
@@ -10152,7 +10061,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 614
+   "group_id": 606
   },
   {
    "group_label": "old dutch potato chips",
@@ -10165,7 +10074,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "2 for 7.50; 235g",
-   "group_id": 615
+   "group_id": 607
   },
   {
    "group_label": "old dutch potato chips",
@@ -10178,7 +10087,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "150g-255g or 200g",
-   "group_id": 615
+   "group_id": 607
   },
   {
    "group_label": "old dutch potato chips",
@@ -10191,7 +10100,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "(235g) or Ridges (200g)",
-   "group_id": 615
+   "group_id": 607
   },
   {
    "group_label": "One One Rice Cracker (Cheese Corn/Sweet)",
@@ -10204,7 +10113,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "2/$4.98 (or 2.87/ea), 160g/ 219g; Alberta stores only banner",
-   "group_id": 616
+   "group_id": 608
   },
   {
    "group_label": "Orion Turtle Chips Korean Chicken",
@@ -10217,7 +10126,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "2 for 7.00; 160g",
-   "group_id": 617
+   "group_id": 609
   },
   {
    "group_label": "Potato Cracker",
@@ -10230,7 +10139,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "2/$6.98 (or 3.99/ea), 318g | reclassified per audit r22",
-   "group_id": 618
+   "group_id": 610
   },
   {
    "group_label": "Potato Stick",
@@ -10243,7 +10152,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "72g | reclassified per audit r22",
-   "group_id": 619
+   "group_id": 611
   },
   {
    "group_label": "Que Pasa Rolled Tortilla Chips",
@@ -10256,7 +10165,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "250g",
-   "group_id": 620
+   "group_id": 612
   },
   {
    "group_label": "Rice Cracker",
@@ -10269,7 +10178,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "reclassified per audit r22",
-   "group_id": 621
+   "group_id": 613
   },
   {
    "group_label": "Roasted Laver (20% Regular / Parade)",
@@ -10282,7 +10191,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "4g x 12 / 8g x 12",
-   "group_id": 622
+   "group_id": 614
   },
   {
    "group_label": "Roasted Laver Paras",
@@ -10295,7 +10204,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "50g",
-   "group_id": 623
+   "group_id": 615
   },
   {
    "group_label": "Shrimp Crackers / Honey Twist / Snow Crab (Family Size)",
@@ -10308,7 +10217,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "400g / 258g / 200g",
-   "group_id": 624
+   "group_id": 616
   },
   {
    "group_label": "Six Fortune DIY Popcorn Chicken Combo Powder",
@@ -10321,7 +10230,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "150g; My Offers first 4 at 4.49",
-   "group_id": 625
+   "group_id": 617
   },
   {
    "group_label": "SkyFlakes Crackers",
@@ -10334,7 +10243,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "600g",
-   "group_id": 626
+   "group_id": 618
   },
   {
    "group_label": "Soda Biscuits",
@@ -10347,7 +10256,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "156g | reclassified per audit r22",
-   "group_id": 627
+   "group_id": 619
   },
   {
    "group_label": "Soo Five Spices Beef Jerky",
@@ -10360,7 +10269,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "284g",
-   "group_id": 628
+   "group_id": 620
   },
   {
    "group_label": "Spicy Peanut",
@@ -10373,7 +10282,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "/box, 320g",
-   "group_id": 629
+   "group_id": 621
   },
   {
    "group_label": "Squid Strips",
@@ -10386,7 +10295,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "180g | reclassified per audit r22",
-   "group_id": 630
+   "group_id": 622
   },
   {
    "group_label": "Stove Top Stuffing",
@@ -10399,7 +10308,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "120g",
-   "group_id": 631
+   "group_id": 623
   },
   {
    "group_label": "SYY YAM CHIP SERIES",
@@ -10412,7 +10321,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 632
+   "group_id": 624
   },
   {
    "group_label": "T&T Organic Roasted Seaweed",
@@ -10425,7 +10334,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "5g x 12",
-   "group_id": 633
+   "group_id": 625
   },
   {
    "group_label": "Tortilla Chips",
@@ -10438,7 +10347,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 634
+   "group_id": 626
   },
   {
    "group_label": "Tri-Color Rice Cracker",
@@ -10451,7 +10360,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "170g",
-   "group_id": 635
+   "group_id": 627
   },
   {
    "group_label": "Western Family Popcorn",
@@ -10464,7 +10373,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "270g",
-   "group_id": 636
+   "group_id": 628
   },
   {
    "group_label": "Western Family Popcorn",
@@ -10477,7 +10386,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 636
+   "group_id": 628
   },
   {
    "group_label": "YYW SPRING ONION CRACKER",
@@ -10490,7 +10399,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "2/$4.48",
-   "group_id": 637
+   "group_id": 629
   },
   {
    "group_label": "Almond Cake",
@@ -10503,7 +10412,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "reclassified per audit r22",
-   "group_id": 638
+   "group_id": 630
   },
   {
    "group_label": "Beli-Wa Classic / Cocoa",
@@ -10516,7 +10425,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "12 pcs; 408g",
-   "group_id": 639
+   "group_id": 631
   },
   {
    "group_label": "Chocolate Boxes",
@@ -10529,7 +10438,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "245g",
-   "group_id": 640
+   "group_id": 632
   },
   {
    "group_label": "Christie Cookies",
@@ -10542,7 +10451,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 641
+   "group_id": 633
   },
   {
    "group_label": "Christie Oreo Cookies Assorted",
@@ -10555,7 +10464,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Vancouver stores only 優惠只限溫哥華所有店舖",
-   "group_id": 642
+   "group_id": 634
   },
   {
    "group_label": "Couque D'asse (Chocolate)",
@@ -10568,7 +10477,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "202g",
-   "group_id": 643
+   "group_id": 635
   },
   {
    "group_label": "Couque D'asse (White / Coffee)",
@@ -10581,7 +10490,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "299g",
-   "group_id": 644
+   "group_id": 636
   },
   {
    "group_label": "Dailifuku Mochi (Assorted)",
@@ -10594,7 +10503,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "Mix & Match 3 for $5.00; 110g; strawberry/kiwi/grape/mango/peach",
-   "group_id": 645
+   "group_id": 637
   },
   {
    "group_label": "Dao Xiang Cun Sesame Crispy Cookie",
@@ -10607,7 +10516,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-28",
    "note": "",
-   "group_id": 646
+   "group_id": 638
   },
   {
    "group_label": "Hershey's Christmas Kisses",
@@ -10620,7 +10529,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 647
+   "group_id": 639
   },
   {
    "group_label": "Honeyroy Agwedd",
@@ -10633,7 +10542,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "Holiday gift; FREE GIFT included",
-   "group_id": 648
+   "group_id": 640
   },
   {
    "group_label": "Khong Guan Assorted Biscuits Rose Tin",
@@ -10646,20 +10555,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用",
-   "group_id": 649
-  },
-  {
-   "group_label": "Konjac Dessert",
-   "group_label_zh": "蒟蒻果凍",
-   "category": "Sweet Snacks & Candy",
-   "member_name": "WEILONG KONJAC SNACK/SEAWEED SNACK 360g",
-   "member_zh": "衛龍魔芋爽/風吃海帶",
-   "store": "Foody World 豐泰",
-   "price": 5.48,
-   "unit": "each",
-   "valid_period": "2026-12-25 to 2026-12-31",
-   "note": "reclassified per audit r22",
-   "group_id": 650
+   "group_id": 641
   },
   {
    "group_label": "Konjac Dessert",
@@ -10672,7 +10568,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "350g | reclassified per audit r22",
-   "group_id": 650
+   "group_id": 642
   },
   {
    "group_label": "Kozy Shack Pudding",
@@ -10685,7 +10581,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "624g",
-   "group_id": 651
+   "group_id": 643
   },
   {
    "group_label": "Lava Pistachio Mochi Puff",
@@ -10698,7 +10594,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "2/$9.90 (or $6/box), 110g x 2",
-   "group_id": 652
+   "group_id": 644
   },
   {
    "group_label": "Lindt Lindor Chocolate Balls",
@@ -10711,7 +10607,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 653
+   "group_id": 645
   },
   {
    "group_label": "LOTTE FILLED COOKIES",
@@ -10724,7 +10620,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 654
+   "group_id": 646
   },
   {
    "group_label": "Lotte Pepero Strawberry",
@@ -10737,7 +10633,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "4 for 6.00; 32g",
-   "group_id": 655
+   "group_id": 647
   },
   {
    "group_label": "Lotte Peppero Big Pack (Almond) White Chocolate",
@@ -10750,7 +10646,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "256g",
-   "group_id": 656
+   "group_id": 648
   },
   {
    "group_label": "Milk Chocolate Covered Almonds",
@@ -10763,7 +10659,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 657
+   "group_id": 649
   },
   {
    "group_label": "Nakayama Sweet Marron",
@@ -10776,7 +10672,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "282g",
-   "group_id": 658
+   "group_id": 650
   },
   {
    "group_label": "Oreo Holiday Cookie Kit",
@@ -10789,7 +10685,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 659
+   "group_id": 651
   },
   {
    "group_label": "Ox Tongue Cookies (Peppercorn)",
@@ -10802,7 +10698,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "6X50g",
-   "group_id": 660
+   "group_id": 652
   },
   {
    "group_label": "Rice Cake Sweets",
@@ -10815,7 +10711,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "50g x 10 / 40g x 5 | reclassified per audit r22",
-   "group_id": 661
+   "group_id": 653
   },
   {
    "group_label": "Ritter Sport Assorted Flavors",
@@ -10828,7 +10724,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Vancouver stores only 優惠只限溫哥華所有店舖",
-   "group_id": 662
+   "group_id": 654
   },
   {
    "group_label": "Sandwich Cookies",
@@ -10841,7 +10737,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "289g | reclassified per audit r22",
-   "group_id": 663
+   "group_id": 655
   },
   {
    "group_label": "Sanritsu Figaro Cookies & Pies",
@@ -10854,7 +10750,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "152g",
-   "group_id": 664
+   "group_id": 656
   },
   {
    "group_label": "Sanritsu Figaro Cookies & Pies",
@@ -10867,7 +10763,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "241g",
-   "group_id": 664
+   "group_id": 656
   },
   {
    "group_label": "SEIKI ICHIGO MOCHI SERIES",
@@ -10880,7 +10776,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 665
+   "group_id": 657
   },
   {
    "group_label": "Shortbread Cookies",
@@ -10893,7 +10789,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "330g",
-   "group_id": 666
+   "group_id": 658
   },
   {
    "group_label": "Smart Sweets Candy",
@@ -10906,7 +10802,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "50g",
-   "group_id": 667
+   "group_id": 659
   },
   {
    "group_label": "Snack Pie (Strawberry)",
@@ -10919,7 +10815,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "216g | reclassified per audit r22",
-   "group_id": 668
+   "group_id": 660
   },
   {
    "group_label": "Thrive Gum or Lozenges",
@@ -10932,7 +10828,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 669
+   "group_id": 661
   },
   {
    "group_label": "Tivoli Akai Bohshi Cookie Pink",
@@ -10945,7 +10841,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "266g",
-   "group_id": 670
+   "group_id": 662
   },
   {
    "group_label": "Wakaoseika Golden Premium Cheese Langue De Chat",
@@ -10958,7 +10854,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "70g",
-   "group_id": 671
+   "group_id": 663
   },
   {
    "group_label": "Wakaoseika Premium Sweets Assortment",
@@ -10971,7 +10867,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "136g",
-   "group_id": 672
+   "group_id": 664
   },
   {
    "group_label": "Want Want Yogurt Ball Cake (Share Pack)",
@@ -10984,7 +10880,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "390g",
-   "group_id": 673
+   "group_id": 665
   },
   {
    "group_label": "Western Family Gingerbread Fudge",
@@ -10997,7 +10893,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "150g",
-   "group_id": 674
+   "group_id": 666
   },
   {
    "group_label": "Western Family Milk Chocolate CrÃªpes",
@@ -11010,7 +10906,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 675
+   "group_id": 667
   },
   {
    "group_label": "Western Family Shortbread Cookies",
@@ -11023,7 +10919,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 676
+   "group_id": 668
   },
   {
    "group_label": "Western Family Shortbread Cookies",
@@ -11036,7 +10932,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "170g or 200g",
-   "group_id": 676
+   "group_id": 668
   },
   {
    "group_label": "Western Family Swiss Chocolate Bar",
@@ -11049,7 +10945,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "100g",
-   "group_id": 677
+   "group_id": 669
   },
   {
    "group_label": "XGXW SUGAR FREE BISCUIT SERIES",
@@ -11062,33 +10958,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
-   "group_id": 678
-  },
-  {
-   "group_label": "Angel All Purpose Creamer",
-   "group_label_zh": "Angel 多用造忌廉",
-   "category": "Hot Drink Infusions & Mixes",
-   "member_name": "Angel All Purpose Creamer",
-   "member_zh": "",
-   "store": "T&T 大統華",
-   "price": 2.99,
-   "unit": "each",
-   "valid_period": "2026-12-25 to 2026-12-31",
-   "note": "2/$5.98 (or 3.35/ea), 370ml; Alberta stores only banner",
-   "group_id": 679
-  },
-  {
-   "group_label": "Angel All Purpose Creamer",
-   "group_label_zh": "Angel 多用造忌廉",
-   "category": "Hot Drink Infusions & Mixes",
-   "member_name": "Angel All Purpose Creamer 370ML",
-   "member_zh": "Angel 多用造忌廉",
-   "store": "88 Supermarket",
-   "price": 2.48,
-   "unit": "each",
-   "valid_period": "2026-12-25 to 2026-12-31",
-   "note": "Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用",
-   "group_id": 679
+   "group_id": 670
   },
   {
    "group_label": "Coffee",
@@ -11101,7 +10971,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "864g or 900g",
-   "group_id": 680
+   "group_id": 671
   },
   {
    "group_label": "Coffee Pods",
@@ -11114,7 +10984,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 681
+   "group_id": 672
   },
   {
    "group_label": "Folgers Classic Roast",
@@ -11127,7 +10997,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "322g or 12's",
-   "group_id": 682
+   "group_id": 673
   },
   {
    "group_label": "International Delight Coffee Enhancer",
@@ -11140,7 +11010,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 683
+   "group_id": 674
   },
   {
    "group_label": "Job's Tears Tea (Almond & Walnut)",
@@ -11153,7 +11023,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "20g x 50",
-   "group_id": 684
+   "group_id": 675
   },
   {
    "group_label": "Kicking Horse Ground Coffee",
@@ -11166,7 +11036,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 685
+   "group_id": 676
   },
   {
    "group_label": "Kicking Horse Ground Coffee",
@@ -11179,7 +11049,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "708g, 284g",
-   "group_id": 685
+   "group_id": 676
   },
   {
    "group_label": "Kicking Horse Organic Coffee",
@@ -11192,7 +11062,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "454g",
-   "group_id": 686
+   "group_id": 677
   },
   {
    "group_label": "Kicking Horse Whole Bean Coffee",
@@ -11205,7 +11075,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "850g",
-   "group_id": 687
+   "group_id": 678
   },
   {
    "group_label": "Matcha Cold Brew Tea",
@@ -11218,7 +11088,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "21g | reclassified per audit r22",
-   "group_id": 688
+   "group_id": 679
   },
   {
    "group_label": "Nescafe Instant Coffee",
@@ -11231,7 +11101,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Richmond only 列治文分店限定",
-   "group_id": 689
+   "group_id": 680
   },
   {
    "group_label": "Nescafe Instant Coffee",
@@ -11244,7 +11114,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Vancouver stores only 優惠只限溫哥華所有店舖",
-   "group_id": 689
+   "group_id": 680
   },
   {
    "group_label": "Old Town White Coffee",
@@ -11257,7 +11127,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "375g-570g",
-   "group_id": 690
+   "group_id": 681
   },
   {
    "group_label": "Ong Bau Salted Coffee",
@@ -11270,7 +11140,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Vancouver stores only 優惠只限溫哥華所有店舖",
-   "group_id": 691
+   "group_id": 682
   },
   {
    "group_label": "Ong Bau Salted Instant Coffee",
@@ -11283,7 +11153,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "220g; Alberta stores only banner",
-   "group_id": 692
+   "group_id": 683
   },
   {
    "group_label": "Only Goodness Tea",
@@ -11296,7 +11166,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 693
+   "group_id": 684
   },
   {
    "group_label": "Starbucks Coffee",
@@ -11309,7 +11179,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "240g or 10s",
-   "group_id": 694
+   "group_id": 685
   },
   {
    "group_label": "Tim Hortons Coffee",
@@ -11322,7 +11192,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "825g or 875g",
-   "group_id": 695
+   "group_id": 686
   },
   {
    "group_label": "Tim Hortons Coffee",
@@ -11335,7 +11205,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 695
+   "group_id": 686
   },
   {
    "group_label": "Tim Hortons Coffee",
@@ -11348,7 +11218,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "300g or 12's, Ground (875g) or Pods (30's)",
-   "group_id": 695
+   "group_id": 686
   },
   {
    "group_label": "Tim Hortons French Vanilla Cappucino",
@@ -11361,7 +11231,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "454g",
-   "group_id": 696
+   "group_id": 687
   },
   {
    "group_label": "Tim Hortons Hot Chocolate",
@@ -11374,7 +11244,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "500g",
-   "group_id": 697
+   "group_id": 688
   },
   {
    "group_label": "Western Family Candy Cane Hot Chocolate Mix",
@@ -11387,7 +11257,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 698
+   "group_id": 689
   },
   {
    "group_label": "Bird's Nest Drink",
@@ -11400,7 +11270,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "68ml x 6 | reclassified per audit r22",
-   "group_id": 699
+   "group_id": 690
   },
   {
    "group_label": "Bottled Coffee Drink",
@@ -11413,7 +11283,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "828 g | reclassified per audit r22",
-   "group_id": 700
+   "group_id": 691
   },
   {
    "group_label": "Bottled Tea",
@@ -11426,7 +11296,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "per case 500mlx15 | reclassified per audit r22",
-   "group_id": 701
+   "group_id": 692
   },
   {
    "group_label": "Coca-Cola Beverages",
@@ -11439,7 +11309,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "12X355mL; Buy 2 or More",
-   "group_id": 702
+   "group_id": 693
   },
   {
    "group_label": "Coca-Cola Beverages",
@@ -11452,7 +11322,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 702
+   "group_id": 693
   },
   {
    "group_label": "Coca-Cola Beverages",
@@ -11465,7 +11335,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 702
+   "group_id": 693
   },
   {
    "group_label": "Coca-Cola Beverages",
@@ -11478,7 +11348,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 702
+   "group_id": 693
   },
   {
    "group_label": "Coca-Cola Beverages",
@@ -11491,7 +11361,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 702
+   "group_id": 693
   },
   {
    "group_label": "Coca-Cola Beverages",
@@ -11504,7 +11374,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "2/$4.98 (or 2.87/ea), 300ml",
-   "group_id": 702
+   "group_id": 693
   },
   {
    "group_label": "Coconut Milk Tea",
@@ -11517,7 +11387,7 @@
    "unit": "each",
    "valid_period": "2026-11-13 to 2026-12-26",
    "note": "/90ml; NEW 新商品; T&T Kitchen Winter Joy; 11/13-12/26; BC & Alberta stores only (except Surrey store)",
-   "group_id": 703
+   "group_id": 694
   },
   {
    "group_label": "Coconut Tree Coconut Drink",
@@ -11530,7 +11400,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "2/$8.88 (or 6.08/ea), 1.25L",
-   "group_id": 704
+   "group_id": 695
   },
   {
    "group_label": "Cranberry Juice",
@@ -11543,7 +11413,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 705
+   "group_id": 696
   },
   {
    "group_label": "Fuze Iced Tea",
@@ -11556,7 +11426,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 706
+   "group_id": 697
   },
   {
    "group_label": "Genki Forest Sparkling Water - 5 Varieties",
@@ -11569,7 +11439,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-28",
    "note": "per case (箱)",
-   "group_id": 707
+   "group_id": 698
   },
   {
    "group_label": "Honeymoon Dessert Mango Pomelo Sago Drink",
@@ -11582,7 +11452,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-28",
    "note": "per box (BOX)",
-   "group_id": 708
+   "group_id": 699
   },
   {
    "group_label": "Itoen Green Tea/Unsweetened Jasmine Green Tea",
@@ -11595,7 +11465,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "2L",
-   "group_id": 709
+   "group_id": 700
   },
   {
    "group_label": "Korean Red Ginseng Extract",
@@ -11608,7 +11478,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "240g; Coquitlam Store Only; FREE GIFT",
-   "group_id": 710
+   "group_id": 701
   },
   {
    "group_label": "Korean Red Ginseng Gold Extract (6-Year)",
@@ -11621,7 +11491,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "Coquitlam Store Only; holiday gift",
-   "group_id": 711
+   "group_id": 702
   },
   {
    "group_label": "Korean Rice Punch",
@@ -11634,7 +11504,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "1.5L | reclassified per audit r22",
-   "group_id": 712
+   "group_id": 703
   },
   {
    "group_label": "Master Kong Green Tea Drink Honey Jasmine Flavour",
@@ -11647,7 +11517,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "2L; My Offers first 3 at 2.69",
-   "group_id": 713
+   "group_id": 704
   },
   {
    "group_label": "Minute Maid Juice",
@@ -11660,7 +11530,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 714
+   "group_id": 705
   },
   {
    "group_label": "Minute Maid Juice",
@@ -11673,7 +11543,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 714
+   "group_id": 705
   },
   {
    "group_label": "Ocean Spray Cranberry Cocktail",
@@ -11686,7 +11556,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 715
+   "group_id": 706
   },
   {
    "group_label": "Orange Juice",
@@ -11699,7 +11569,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 716
+   "group_id": 707
   },
   {
    "group_label": "Pepsi Soft Drink",
@@ -11712,7 +11582,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 717
+   "group_id": 708
   },
   {
    "group_label": "San Pellegrino Ciao! Sparkling Beverages or Natural",
@@ -11725,7 +11595,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 718
+   "group_id": 709
   },
   {
    "group_label": "Simply Beverage",
@@ -11738,7 +11608,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 719
+   "group_id": 710
   },
   {
    "group_label": "Simply Cranberry Cocktail",
@@ -11751,7 +11621,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 720
+   "group_id": 711
   },
   {
    "group_label": "Simply Orange Juice",
@@ -11764,7 +11634,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 721
+   "group_id": 712
   },
   {
    "group_label": "Sparkling Waters",
@@ -11777,7 +11647,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 722
+   "group_id": 713
   },
   {
    "group_label": "Spring Water",
@@ -11790,7 +11660,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 723
+   "group_id": 714
   },
   {
    "group_label": "WAHAHA VITAMIN A&D CALCIUM MILK BEVERAGE 240ml x24",
@@ -11803,7 +11673,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "2/$5.00",
-   "group_id": 724
+   "group_id": 715
   },
   {
    "group_label": "Western Family Sparkling Apple Juice",
@@ -11816,7 +11686,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 725
+   "group_id": 716
   },
   {
    "group_label": "Western Family Spiced Apple Cider",
@@ -11829,7 +11699,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 726
+   "group_id": 717
   },
   {
    "group_label": "Western Family Spring Water",
@@ -11842,7 +11712,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 727
+   "group_id": 718
   },
   {
    "group_label": "Loxton De-Alcoholized Wine",
@@ -11855,7 +11725,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 728
+   "group_id": 719
   },
   {
    "group_label": "Non-Alcoholic Beers",
@@ -11868,7 +11738,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 729
+   "group_id": 720
   },
   {
    "group_label": "Niuriss Infant Formula Powder",
@@ -11881,7 +11751,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 730
+   "group_id": 721
   },
   {
    "group_label": "Once Upon a Farm Baby Food Puree",
@@ -11894,7 +11764,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 731
+   "group_id": 722
   },
   {
    "group_label": "Bacon",
@@ -11907,7 +11777,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "375g",
-   "group_id": 732
+   "group_id": 723
   },
   {
    "group_label": "Bacon",
@@ -11920,7 +11790,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "500g",
-   "group_id": 732
+   "group_id": 723
   },
   {
    "group_label": "Cured/Cooked Ham",
@@ -11933,7 +11803,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 733
+   "group_id": 724
   },
   {
    "group_label": "Cured/Cooked Ham",
@@ -11946,7 +11816,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "650g",
-   "group_id": 733
+   "group_id": 724
   },
   {
    "group_label": "Cured/Cooked Ham",
@@ -11959,7 +11829,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 733
+   "group_id": 724
   },
   {
    "group_label": "Cured/Cooked Ham",
@@ -11972,7 +11842,7 @@
    "unit": "/lb",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "6.59/kg",
-   "group_id": 733
+   "group_id": 724
   },
   {
    "group_label": "European Cocktail Wieners",
@@ -11985,7 +11855,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "375g",
-   "group_id": 734
+   "group_id": 725
   },
   {
    "group_label": "Garlic Sausage",
@@ -11998,7 +11868,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 735
+   "group_id": 726
   },
   {
    "group_label": "Garlic Sausage",
@@ -12011,7 +11881,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 735
+   "group_id": 726
   },
   {
    "group_label": "Garlic Sausage",
@@ -12024,7 +11894,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "250g",
-   "group_id": 735
+   "group_id": 726
   },
   {
    "group_label": "Hereford Vienna Sausage",
@@ -12037,7 +11907,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Vancouver stores only 優惠只限溫哥華所有店舖",
-   "group_id": 736
+   "group_id": 727
   },
   {
    "group_label": "Johnsonville Sausages",
@@ -12050,7 +11920,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "375g or 500g",
-   "group_id": 737
+   "group_id": 728
   },
   {
    "group_label": "Kabanos Sausage",
@@ -12063,7 +11933,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 738
+   "group_id": 729
   },
   {
    "group_label": "Korean Sausage",
@@ -12076,7 +11946,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "Holiday gift set | reclassified per audit r22",
-   "group_id": 739
+   "group_id": 730
   },
   {
    "group_label": "Lunch Meat",
@@ -12089,20 +11959,7 @@
    "unit": "each",
    "valid_period": "2026-12-24 to 2026-12-30",
    "note": "340g; Downtown/Richmond stores ONLY",
-   "group_id": 740
-  },
-  {
-   "group_label": "Olymel EntrÃ©e",
-   "group_label_zh": "Olymel 燒雞",
-   "category": "Deli & Sausages",
-   "member_name": "Olymel EntrÃ©e",
-   "member_zh": "Olymel 燒雞",
-   "store": "Save-On-Foods",
-   "price": 9.99,
-   "unit": "ea",
-   "valid_period": "2026-12-17 to 2026-12-26",
-   "note": "400g",
-   "group_id": 741
+   "group_id": 731
   },
   {
    "group_label": "Prosciutto",
@@ -12115,7 +11972,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 742
+   "group_id": 732
   },
   {
    "group_label": "Sausage Rings",
@@ -12128,7 +11985,7 @@
    "unit": "ea",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 743
+   "group_id": 733
   },
   {
    "group_label": "Siwin Sweet Longanisa",
@@ -12141,7 +11998,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "2/$8.97 (or 5.27/ea), 375g; Alberta stores only banner",
-   "group_id": 744
+   "group_id": 734
   },
   {
    "group_label": "Taiwan Way FZ Taiwanese Pork Sausage Original/Garlic",
@@ -12154,7 +12011,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Richmond only 列治文分店限定",
-   "group_id": 745
+   "group_id": 735
   },
   {
    "group_label": "Vienna Montreal Style Smoked Beef",
@@ -12167,7 +12024,7 @@
    "unit": "/100g",
    "valid_period": "2026-12-17 to 2026-12-26",
    "note": "",
-   "group_id": 746
+   "group_id": 736
   },
   {
    "group_label": "Wing Wing Pork Sausage",
@@ -12180,7 +12037,7 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "375g",
-   "group_id": 747
+   "group_id": 737
   },
   {
    "group_label": "Wing Wing Pork Sausage",
@@ -12193,14 +12050,14 @@
    "unit": "each",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "Richmond only 列治文分店限定",
-   "group_id": 747
+   "group_id": 737
   }
  ],
- "groups": 747,
+ "groups": 737,
  "stores": 8,
  "uncategorized_groups": 0,
  "grocery_fallback_groups": 0,
- "members_without_zh": 136,
+ "members_without_zh": 135,
  "standing_notes": [
   "Same name+store appearing twice within one group = two real flyer lines at different prices (e.g. size variants), not a duplicate error.",
   "OR-combo promo lines live ONLY in their primary group; brand = first OR segment (user ruling). Never cross-list them into rival brand groups.",

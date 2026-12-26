@@ -3,8 +3,8 @@
 1,Apples,蘋果,Fresh Fruits,Envy Apple,,H-Mart 韓亞龍,1.98,/lb,2026-12-24 to 2026-12-30,Product of Washington
 1,Apples,蘋果,Fresh Fruits,Envy Apples,愛妃蘋果,PriceSmart 佳廉,2.49,lb,2026-12-17 to 2026-12-26,
 1,Apples,蘋果,Fresh Fruits,Icing Sugar Heart Apple,冰糖心蘋果,T&T 大統華,28.88,each,2026-12-25 to 2026-12-31,/box | reclassified per audit r22
-2,ARGENTINE CHERRIES,阿根延車厘子,Fresh Fruits,ARGENTINE CHERRIES,阿根延車厘子,Foody World 豐泰,9.66,/lb,2026-12-25 to 2026-12-31,"空運 by air, 特大 EXTRA LARGE"
-3,Avocados,牛油果,Fresh Fruits,Avocado In Net 4'S,牛油果四個裝,88 Supermarket,2.98,each,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用
+2,Avocados,牛油果,Fresh Fruits,Avocado In Net 4'S,牛油果四個裝,88 Supermarket,2.98,each,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用
+3,Cherries,車厘子,Fresh Fruits,ARGENTINE CHERRIES,阿根延車厘子,Foody World 豐泰,9.66,/lb,2026-12-25 to 2026-12-31,"空運 by air, 特大 EXTRA LARGE"
 4,Coconut,椰青,Fresh Fruits,Young Coconut (Thailand),新鮮椰青(泰國),T&T 大統華,2.0,each,2026-12-25 to 2026-12-31,5/$10 (or 2.50/ea)
 5,Cosmic Crisp Apple,爽脆蘋果,Fresh Fruits,Cosmic Crisp Apple,宇宙爽脆蘋果,88 Supermarket,1.68,/lb,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用
 5,Cosmic Crisp Apple,爽脆蘋果,Fresh Fruits,Cosmic Crisp Apple,宇宙脆蘋果,T&T 大統華,2.28,/lb,2026-12-25 to 2026-12-31,
@@ -18,6 +18,7 @@
 9,Kiwi,奇異果,Fresh Fruits,Sijo Red Kiwi,,H-Mart 韓亞龍,9.98,each,2026-12-24 to 2026-12-30,2lb; Product of New Zealand
 10,Mandarins,柑/桔,Fresh Fruits,Halos Mandarins,Halos 柑,Save-On-Foods,4.99,ea,2026-12-17 to 2026-12-26,2 lb
 10,Mandarins,柑/桔,Fresh Fruits,Korean Jeju Mandarin,,H-Mart 韓亞龍,29.98,each,2026-12-24 to 2026-12-30,10 kg box; Product of Korea
+10,Mandarins,柑/桔,Fresh Fruits,Mandarin Oranges,金山橙,Buy-Low Foods,1.97,/lb,2026-12-17 to 2026-12-26,"China, 4.34/kg | reclassified per audit r22"
 10,Mandarins,柑/桔,Fresh Fruits,PAPA TANGERINE,春見耙耙柑,Foody World 豐泰,2.88,/lb,2026-12-25 to 2026-12-31,
 10,Mandarins,柑/桔,Fresh Fruits,Pokan Mandarin Gift Box,中國椪柑禮盒 (2kg),New Pacific 東昇超市,8.99,each,2026-12-24 to 2026-12-28,per box (BOX)
 10,Mandarins,柑/桔,Fresh Fruits,Stem & Leaf Mandarins,Stem & Leaf 柑,Save-On-Foods,4.49,/lb,2026-12-17 to 2026-12-26,9.90/kg
@@ -102,138 +103,138 @@
 49,Potatoes,薯仔,Fresh Vegetables,Butter Gold Potatoes,牛油金薯仔,Save-On-Foods,5.99,ea,2026-12-17 to 2026-12-26,5 lb
 50,Pumpkin,南瓜,Fresh Vegetables,Kabocha Squash,日本小南瓜,88 Supermarket,0.98,/lb,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
 51,Red Chili,紅辣椒,Fresh Vegetables,RED CHILI,紅色小米椒,Foody World 豐泰,1.5,each,2026-12-25 to 2026-12-31,2/$3.00 | reclassified per audit r22
-52,Roasted Papa Chicken Lemongrass,香茅趴趴烤雞,Fresh Vegetables,Roasted Pappa Chicken Lemongrass,香茅趴趴烤雞,T&T 大統華,15.0,each,2026-12-25 to 2026-12-31,/each; Except Summit Store 該店除外
-53,Shanghai Bok Choy,上海白菜,Fresh Vegetables,SHANGHAI BOK CHOY,上海白,Foody World 豐泰,1.59,/lb,2026-12-25 to 2026-12-31,
-53,Shanghai Bok Choy,上海白菜,Fresh Vegetables,Shanghai Bok Choy Sprout,上海菜苗,T&T 大統華,2.48,/lb,2026-12-25 to 2026-12-31,
-53,Shanghai Bok Choy,上海白菜,Fresh Vegetables,Shanghai Choy Mue,上海菜苗,PriceSmart 佳廉,2.69,lb,2026-12-17 to 2026-12-26,
-54,Spinach,菠菜,Fresh Vegetables,Western Family Spinach,Western Family 菠菜,Save-On-Foods,6.0,ea,2026-12-17 to 2026-12-26,300g
-55,Stem Lettuce,萵筍,Fresh Vegetables,Lettuce Stem,萵苣筍,T&T 大統華,1.98,/lb,2026-12-25 to 2026-12-31,
-56,Sweet Potatoes,甜薯,Fresh Vegetables,JAPANESE SWEET YAM,袋裝燒烤日本板栗番薯,Foody World 豐泰,1.99,/lb,2026-12-25 to 2026-12-31,bagged
-56,Sweet Potatoes,甜薯,Fresh Vegetables,Korean Sweet Potato,,H-Mart 韓亞龍,19.98,each,2026-12-24 to 2026-12-30,2.2 kg; Product of Korea
-56,Sweet Potatoes,甜薯,Fresh Vegetables,Marshmallow Sweet Potato,棉花糖蕃薯,PriceSmart 佳廉,2.69,lb,2026-12-17 to 2026-12-26,
-56,Sweet Potatoes,甜薯,Fresh Vegetables,Sweet Potatoes,榴蓮蜜薯,T&T 大統華,2.68,/lb,2026-12-25 to 2026-12-31,
-56,Sweet Potatoes,甜薯,Fresh Vegetables,Yams,番薯,Save-On-Foods,1.99,/lb,2026-12-17 to 2026-12-26,4.39/kg
-57,Tomatoes,番茄,Fresh Vegetables,Roma Tomato,羅馬番茄,88 Supermarket,2.98,/lb,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用
-58,Vegetables,Western Family 蔬菜,Fresh Vegetables,Western Family Vegetables,Western Family 蔬菜,Buy-Low Foods,1.47,ea,2026-12-17 to 2026-12-26,
-58,Vegetables,Western Family 蔬菜,Fresh Vegetables,Western Family Vegetables,Western Family 蔬菜,Buy-Low Foods,2.47,ea,2026-12-17 to 2026-12-26,"500g or 750g, 310g or 375g, 10 kg"
-58,Vegetables,Western Family 蔬菜,Fresh Vegetables,Western Family Vegetables,Western Family 蔬菜,Save-On-Foods,7.0,ea,2026-12-17 to 2026-12-26,500g
-59,Yue Choy Sum,油菜心,Fresh Vegetables,Yu Choy Junior/Gai Lan Junior,油菜苗/ 芥蘭苗,T&T 大統華,2.88,/lb,2026-12-25 to 2026-12-31,
-59,Yue Choy Sum,油菜心,Fresh Vegetables,Yue Choy Sum,油菜心,88 Supermarket,1.98,/lb,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
-60,ANT FARM DURIAN WITH SEED,ANT FARM帶核榴槤肉,Refrigerated & Frozen Produce,ANT FARM DURIAN WITH SEED 400g,ANT FARM帶核榴槤肉,Foody World 豐泰,7.88,each,2026-12-25 to 2026-12-31,
-60,ANT FARM DURIAN WITH SEED,ANT FARM帶核榴槤肉,Refrigerated & Frozen Produce,Ant Farm FZ Durian Ri6 W/Seed 400G,Ant Farm Ri6 急凍榴槤肉(有核),88 Supermarket,9.98,each,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
-60,ANT FARM DURIAN WITH SEED,ANT FARM帶核榴槤肉,Refrigerated & Frozen Produce,Seabo Ri6 Durian Pulp W/Seed 400G,海寶寶急凍有核榴槤肉,88 Supermarket,8.88,each,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
-61,Fresh Kimchi,韓國泡菜 大,Refrigerated & Frozen Produce,Fresh Kimchi,,H-Mart 韓亞龍,9.98,each,2026-12-24 to 2026-12-30,200g
-61,Fresh Kimchi,韓國泡菜 大,Refrigerated & Frozen Produce,Hankook Kimchi Large,韓國泡菜 大,PriceSmart 佳廉,14.49,ea,2026-12-17 to 2026-12-26,1580g
-61,Fresh Kimchi,韓國泡菜 大,Refrigerated & Frozen Produce,The Kimchi (Whole Cabbage),,H-Mart 韓亞龍,29.98,each,2026-12-24 to 2026-12-30,2.3kg
-62,Frozen Chestnut,急凍栗子,Refrigerated & Frozen Produce,KST FROZEN CHESTNUT 454g,靠山屯冰凍板栗,Foody World 豐泰,3.99,each,2026-12-25 to 2026-12-31,reclassified per audit r22
-63,Jaja Lobok (주아),,Refrigerated & Frozen Produce,Jaja Lobok (주아),,H-Mart 韓亞龍,22.98,each,2026-12-24 to 2026-12-30,1.1 kg box
-64,Kao Shan Tun Edamame In Pods,kao 枝豆(毛豆莢),Refrigerated & Frozen Produce,Kao Shan Tun Edamame In Pods 454G,kao 枝豆(毛豆莢),88 Supermarket,1.67,each,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用
-65,Kao Shan Tun Mixed Vegetables/Peas,kao 雜豆/青豆,Refrigerated & Frozen Produce,Kao Shan Tun Mixed Vegetables/Peas 454G,kao 雜豆/青豆,88 Supermarket,1.5,each,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用
-66,Kau Shan Tun Quick Waxy Sweet Corn Black,靠山屯速凍糯玉米(黑),Refrigerated & Frozen Produce,Kau Shan Tun Quick Waxy Sweet Corn Black 2PCS,靠山屯速凍糯玉米(黑),88 Supermarket,1.5,each,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用
-67,PSF Easy Open - Young Coconut,PSF Easy Open - Young Coconut,Refrigerated & Frozen Produce,PSF Easy Open - Young Coconut,PSF Easy Open - Young Coconut,PriceSmart 佳廉,5.0,ea,2026-12-17 to 2026-12-26,2 for 5.00; no product name text printed on tile
-68,Radish Kimchi,,Refrigerated & Frozen Produce,Radish Kimchi,,H-Mart 韓亞龍,12.98,each,2026-12-24 to 2026-12-30,
-69,T&T Soy Bean (Cooked/Edamame),大統華毛豆(毛豆仁/ 毛豆莢),Refrigerated & Frozen Produce,T&T Soy Bean (Cooked/Edamame),大統華毛豆(毛豆仁/ 毛豆莢),T&T 大統華,2.49,each,2026-12-25 to 2026-12-31,"2/$4.97 (or 2.99/ea), 454g"
-70,Vegetables,Western Family 急凍雜菜,Refrigerated & Frozen Produce,Western Family Frozen Vegetables,Western Family 急凍雜菜,Save-On-Foods,7.0,ea,2026-12-17 to 2026-12-26,
-71,Western Family Frozen Fruit,Western Family 急凍水果,Refrigerated & Frozen Produce,Western Family Frozen Fruit,Western Family 急凍水果,Buy-Low Foods,4.47,ea,2026-12-17 to 2026-12-26,600g
-72,Bean Curd Stick Pack,腐竹包,Tofu,Vancouver NF Bean Curd Stick Pack,豐業新鮮腐竹包,T&T 大統華,4.57,each,2026-12-25 to 2026-12-31,300g | reclassified per audit r22
-73,Egg Tofu,玉子豆腐,Tofu,MANDARIN EGG TOFU 245g,中華玉子豆腐,Foody World 豐泰,2.25,each,2026-12-25 to 2026-12-31,2/$4.50
-74,Frozen Bean Curd Fish Roll,急凍腐竹魚卷,Tofu,Frozen Bean Curd Fish Roll,急凍腐竹魚卷,PriceSmart 佳廉,4.99,ea,2026-12-17 to 2026-12-26,300g
-75,Seasoned Fried Tofu (Inari),硬豆腐,Tofu,Seasoned Fried Tofu (Inari),,H-Mart 韓亞龍,8.98,each,2026-12-24 to 2026-12-30,500g
-75,Seasoned Fried Tofu (Inari),硬豆腐,Tofu,Superior Tofu Fried Firm 360G,superior tofu 牌三角炸豆腐,88 Supermarket,2.88,each,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
-76,Soft Tofu,滑豆腐,Tofu,Sunrise Smooth Fresh Tofu Pack 700g,日鮮裝滑滑豆腐皇,New Pacific 東昇超市,2.99,each,2026-12-24 to 2026-12-28,
-76,Soft Tofu,滑豆腐,Tofu,Sunrise Tofu Smooth 700G,Sunrise鮮裝滑滑豆腐皇,88 Supermarket,2.58,each,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
-76,Soft Tofu,滑豆腐,Tofu,Superior Soft Tofu,superior 絹絲滑豆腐,PriceSmart 佳廉,1.39,ea,2026-12-17 to 2026-12-26,300g
-76,Soft Tofu,滑豆腐,Tofu,Superior Soft Tofu 300g,superior 絲滑豆腐,New Pacific 東昇超市,1.69,each,2026-12-24 to 2026-12-28,
-77,Sunrise Tofu Puffs Chinese,Sunrise家鄉豆腐樸,Tofu,Sunrise Tofu Puffs Chinese 160G,Sunrise家鄉豆腐樸,88 Supermarket,3.88,each,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
-78,Superior Natural Fried Bean Curd Roll,齊善響鈴卷,Tofu,Superior Natural Fried Bean Curd Roll,齊善響鈴卷,T&T 大統華,3.99,each,2026-12-25 to 2026-12-31,"2/$7.97 (or 5.27/ea), 120g"
-79,Tofu,豆腐,Tofu,Vancouver Northern Bean Curd (Original/Smoke),豐業素雞(原味/燻),T&T 大統華,2.87,each,2026-12-25 to 2026-12-31,Smoked 3.27/ea; 400g/ 350g | reclassified per audit r22
-80,Beef Back Ribs (Bone-in),牛背骨,Beef,Beef Back Ribs,,H-Mart 韓亞龍,6.48,/lb,2026-12-24 to 2026-12-30,
-81,Beef Ball,牛丸,Beef,Kim Chau Beef Ball /Bo Vien 454G,金潮越南牛肉丸,88 Supermarket,8.88,each,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定 | reclassified per audit r22
-82,Beef Fillet Bulgogi,,Beef,Beef Fillet Bulgogi,,H-Mart 韓亞龍,13.48,/lb,2026-12-24 to 2026-12-30,
-83,Beef Finger Meat (Boneless),牛肋條,Beef,Beef Finger Meat (Frozen),牛坑腩肋條肉(急凍),T&T 大統華,11.66,/lb,2026-12-25 to 2026-12-31,
-83,Beef Finger Meat (Boneless),牛肋條,Beef,Frozen Beef Finger Meat,急凍牛坑腩條,88 Supermarket,9.88,/lb,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
-84,Beef Shank (Boneless),牛腱,Beef,Beef Shank Silver Meat,金錢腱,New Pacific 東昇超市,11.99,/lb,2026-12-24 to 2026-12-28,
-84,Beef Shank (Boneless),牛腱,Beef,FRESH AAA BEEF SHANK,新鮮AAA牛腱,Foody World 豐泰,7.99,/lb,2026-12-25 to 2026-12-31,
-84,Beef Shank (Boneless),牛腱,Beef,Fresh Beef Heel Muscle,新鮮嫩牛花腱,88 Supermarket,10.88,/lb,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用
-85,Beef Tendon,牛筋,Beef,Beef Tendon,牛筋,New Pacific 東昇超市,5.99,/lb,2026-12-24 to 2026-12-28,
-85,Beef Tendon,牛筋,Beef,Beef Tendon Previously Frozen,冰鮮牛筋,88 Supermarket,6.98,/lb,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
-86,Beef Tripe,牛肚,Beef,Beef Omasum,牛柏葉,New Pacific 東昇超市,7.99,/lb,2026-12-24 to 2026-12-28,
-86,Beef Tripe,牛肚,Beef,FRESH BEEF HONEYCOMB,新鮮蜂窩金錢肚,Foody World 豐泰,6.99,/lb,2026-12-25 to 2026-12-31,
-86,Beef Tripe,牛肚,Beef,PREVIOUSLY FROZEN BEEF HUNGRY TRIPE,鮮凍毛肚,Foody World 豐泰,6.99,/lb,2026-12-25 to 2026-12-31,
-87,Boneless Short Ribs (Boneless),牛坑腩,Beef,"Beef Short Rib (Fresh, Boneless)","牛小排 牛坑腩(新鮮, 無骨)",T&T 大統華,19.97,/lb,2026-12-25 to 2026-12-31,
-88,Chuck/Blade Roast/Steak (Boneless or Bone-in),牛肩胛肉,Beef,Fresh Beef Flat Iron (Top Blade),新鮮平板牛肉,PriceSmart 佳廉,12.59,lb,2026-12-17 to 2026-12-26,
-89,Hotpot Beef,火鍋牛肉,Beef,FROZEN HOTPOT SLICED BEEF ROLL,火鍋牛肉卷,Foody World 豐泰,11.99,/lb,2026-12-25 to 2026-12-31,
-89,Hotpot Beef,火鍋牛肉,Beef,FROZEN HOTPOT SLICED KOBE BEEF ROLL,火鍋肥牛卷,Foody World 豐泰,9.99,/lb,2026-12-25 to 2026-12-31,
-89,Hotpot Beef,火鍋牛肉,Beef,Savoury Choice Beef Short Plate Combo Pack,SC精選火鍋肥牛片組合,PriceSmart 佳廉,18.99,ea,2026-12-17 to 2026-12-26,630g
-90,Inside/outside Round (Boneless),牛後腿內側肉,Beef,Beef Eye of Round,,H-Mart 韓亞龍,12.48,/lb,2026-12-24 to 2026-12-30,
-90,Inside/outside Round (Boneless),牛後腿內側肉,Beef,Fresh Beef Eye Of Round Roast AA Or Higher,新鮮牛後腿肉眼,88 Supermarket,8.88,/lb,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
-90,Inside/outside Round (Boneless),牛後腿內側肉,Beef,Fresh Beef Outside Round Steak AA Or Higher,新鮮牛腿肉牛扒,88 Supermarket,7.98,/lb,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
-91,New York Steak (Boneless),西冷扒,Beef,Angus Beef Striploin Steak (Fresh),安格斯紐約牛扒(新鮮),T&T 大統華,24.97,/lb,2026-12-25 to 2026-12-31,AAA
-91,New York Steak (Boneless),西冷扒,Beef,Fresh Beef Striploin Roast,新鮮紐約牛肉(牛外脊肉),88 Supermarket,12.88,/lb,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定 | reclassified per audit r22
-92,Prime Rib (Bone-in),帶骨肉眼烤肉,Beef,Canadian Diamond Prime Rib Roast,加拿大鑽石級牛仔骨,Buy-Low Foods,14.77,/lb,2026-12-17 to 2026-12-26,32.65/kg
-92,Prime Rib (Bone-in),帶骨肉眼烤肉,Beef,Prime Rib Roast,Prime Rib 燒牛肉,Save-On-Foods,19.99,/lb,2026-12-17 to 2026-12-26,
-93,Short Ribs (Bone-in),牛仔骨,Beef,Beef Short Rib Chunks,,H-Mart 韓亞龍,17.98,/lb,2026-12-24 to 2026-12-30,
-93,Short Ribs (Bone-in),牛仔骨,Beef,Beef Short Ribs (L.A),,H-Mart 韓亞龍,17.48,/lb,2026-12-24 to 2026-12-30,Always Fresh Premium Meats; sliced
-94,Soup Bones,牛骨,Beef,Beef Bone,,H-Mart 韓亞龍,2.44,/lb,2026-12-24 to 2026-12-30,reclassified per audit r22
-94,Soup Bones,牛骨,Beef,Beef Bone Soup,,H-Mart 韓亞龍,6.33,each,2026-12-24 to 2026-12-30,3 for $18.98; 10 pcs; 350g; 2-week special Dec 24 - Jan 6 | reclassified per audit r22
-95,Fresh Ham,豬後腿肉,Pork,Fresh Pork Sirloin Roast,新鮮無骨豬後腿肉,88 Supermarket,2.58,/lb,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
-96,Fresh Pork Conical Muscle,新鮮珍珠腱,Pork,Fresh Pork Conical Muscle,新鮮珍珠腱,88 Supermarket,4.88,/lb,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
-97,Ground Pork,免治豬肉,Pork,Fresh Ground Pork Family Pack,新鮮絞碎豬肉家庭裝,88 Supermarket,3.28,/lb,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
-98,Hot Pot Pork,火鍋豬肉片,Pork,FROZEN HOTPOT SLICED PORK ROLL,火鍋豬肉卷,Foody World 豐泰,6.99,/lb,2026-12-25 to 2026-12-31,
-98,Hot Pot Pork,火鍋豬肉片,Pork,Pork Belly Sliced,,H-Mart 韓亞龍,6.98,/lb,2026-12-24 to 2026-12-30,
-99,Pork Belly,五花腩,Pork,Fresh Pork Belly Boneless(Piece) Skin On,新鮮帶皮五花腩(塊),PriceSmart 佳廉,4.99,lb,2026-12-17 to 2026-12-26,piece; skin on
-99,Pork Belly,五花腩,Pork,NP Natural Pork Belly,東昇自然 五花肉,New Pacific 東昇超市,8.59,/lb,2026-12-24 to 2026-12-28,
-99,Pork Belly,五花腩,Pork,RWA Pork Belly (Fresh),全自然五花腩(新鮮),T&T 大統華,7.97,/lb,2026-12-25 to 2026-12-31,
-100,Pork Chop,豬扒,Pork,Boneless Pork Loin Chop,無骨豬扒,New Pacific 東昇超市,3.99,/lb,2026-12-24 to 2026-12-28,
-101,Pork CT Butt Shabu Shabu,,Pork,Pork CT Butt Shabu Shabu,,H-Mart 韓亞龍,9.48,/lb,2026-12-24 to 2026-12-30,
-102,Pork Hock (Bone-in or Boneless),豬蹄,Pork,Fresh Cut Up Pork Hock RWA,新鮮全天然切件豬手蹄,PriceSmart 佳廉,5.19,lb,2026-12-17 to 2026-12-26,RWA
-102,Pork Hock (Bone-in or Boneless),豬蹄,Pork,FRESH PORK HOCK,新鮮豬踭,Foody World 豐泰,1.39,/lb,2026-12-25 to 2026-12-31,不設加工 NO CUTTING SERVICE
-102,Pork Hock (Bone-in or Boneless),豬蹄,Pork,Fresh Pork Hock Sliced,新鮮切件元蹄,88 Supermarket,2.48,/lb,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用
-102,Pork Hock (Bone-in or Boneless),豬蹄,Pork,Frozen Cut Pork Feet,凍切件豬腳,PriceSmart 佳廉,3.99,lb,2026-12-17 to 2026-12-26,
-102,Pork Hock (Bone-in or Boneless),豬蹄,Pork,Pork Hock (Fresh),"豬蹄(新鮮, 前肘)",T&T 大統華,1.96,/lb,2026-12-25 to 2026-12-31,12/25-12/28 4 days only; No Extra Service 不設加工
-102,Pork Hock (Bone-in or Boneless),豬蹄,Pork,Pork Hocks,豬𦟛,New Pacific 東昇超市,2.99,/lb,2026-12-24 to 2026-12-28,
-103,Pork Loin,豬里脊,Pork,Fresh Bone In Pork Loin Roast,新鮮有骨豬肉眼,88 Supermarket,1.98,/lb,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
-104,Pork Shoulder,豬肩肉,Pork,Meet O Meat FZ Pork Collar Butt Sliced Roll 908G Bag,M.O.M 家常豬肉卷(豬梅頭2磅),88 Supermarket,9.98,each,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
-104,Pork Shoulder,豬肩肉,Pork,Savoury Choice Frozen Pork Shoulder Blade Rolled Slice,急凍SC精選梅花豬肉卷,PriceSmart 佳廉,9.29,ea,2026-12-17 to 2026-12-26,350g
-105,Pork Side Ribs,腩排,Pork,Fresh Pork Side Rib Breast Bone Remove,新鮮無途排骨,88 Supermarket,3.88,/lb,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
-105,Pork Side Ribs,腩排,Pork,Fresh Pork Side Rib St Louis Style,新鮮去邊排骨,PriceSmart 佳廉,4.99,lb,2026-12-17 to 2026-12-26,St Louis Style
-105,Pork Side Ribs,腩排,Pork,Fresh Sweet & Sour Pork Side Rib,新鮮排骨,88 Supermarket,4.88,/lb,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
-105,Pork Side Ribs,腩排,Pork,"Pork Side Rib (Fresh, Chopped)",精切排骨粒(新鮮),T&T 大統華,5.97,/lb,2026-12-25 to 2026-12-31,reclassified per audit r22
-106,Pork Soup Bones,煲湯骨,Pork,Fresh Pork Neck Bone RWA,新鮮全天然豬頸骨,PriceSmart 佳廉,4.29,lb,2026-12-17 to 2026-12-26,RWA
-107,PREVIOUSLY FROZEN PORK TRIPE,鮮冰豬大肚,Pork,PREVIOUSLY FROZEN PORK TRIPE,鮮冰豬大肚,Foody World 豐泰,2.99,/lb,2026-12-25 to 2026-12-31,
-108,Chicken (Fresh),走地雞(新鮮),Poultry,Chicken (Fresh),走地雞(新鮮),T&T 大統華,6.97,/lb,2026-12-25 to 2026-12-31,12/25-12/28 4 days only; No Extra Service 不設加工; Air-chilled
-109,chicken breasts,雞胸肉,Poultry,Chicken Breast,雞胸肉,Save-On-Foods,6.88,/lb,2026-12-17 to 2026-12-26,15.17/kg
-109,chicken breasts,雞胸肉,Poultry,Fresh Chicken Breast Bone In,新鮮連骨雞胸肉,88 Supermarket,4.48,/lb,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用
-110,Chicken Drumsticks,雞腿,Poultry,Chicken Drumsticks,雞下髀,Save-On-Foods,3.99,/lb,2026-12-17 to 2026-12-26,8.80/kg
-110,Chicken Drumsticks,雞腿,Poultry,Hallmark Poultry Frozen Chicken Drumstick,急凍盒裝雞小腿(五公斤),PriceSmart 佳廉,16.42,ea,2026-12-17 to 2026-12-26,5 kg box; works out to $1.49/lb
-111,chicken wings/chicken wingettes/drumettes,雞翼／雞中翼／小雞腿,Poultry,Chicken Wingette Large Value Pack (IQF),大雞中翅超值裝(單凍),T&T 大統華,5.97,/lb,2026-12-25 to 2026-12-31,
-111,chicken wings/chicken wingettes/drumettes,雞翼／雞中翼／小雞腿,Poultry,FRESH CHICKEN WINGS,新鮮雞全翅,Foody World 豐泰,1.99,/lb,2026-12-25 to 2026-12-31,
-112,Fraser Valley Fresh Specialty Chicken – Loong Kong,新鮮山水農場龍崗雞,Poultry,Fraser Valley Fresh Specialty Chicken – Loong Kong,新鮮山水農場龍崗雞,PriceSmart 佳廉,6.29,lb,2026-12-17 to 2026-12-26,
-113,free-range/silkie chicken,走地雞／竹絲雞／烏雞,Poultry,Frozen Silkie Chicken U,急凍竹絲雞U級,88 Supermarket,4.88,/lb,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
-113,free-range/silkie chicken,走地雞／竹絲雞／烏雞,Poultry,Silkie Chicken-Whole,原隻竹絲雞,New Pacific 東昇超市,6.99,/lb,2026-12-24 to 2026-12-28,
-114,Fresh Whole Fryer Chicken,新鮮原隻嫩雞,Poultry,Fresh Whole Fryer Chicken,新鮮原隻嫩雞,88 Supermarket,3.98,/lb,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
-114,Fresh Whole Fryer Chicken,新鮮原隻嫩雞,Poultry,WHOLE CHICKEN LEGS (CASE) 18kg,原箱大雞腿,Foody World 豐泰,69.99,each,2026-12-25 to 2026-12-31,per 18kg case
-115,FROZEN A GRADE BROMELAKE YOUNG DUCK,冰凍特大A級鴨子,Poultry,FROZEN A GRADE BROMELAKE YOUNG DUCK,冰凍特大A級鴨子,Foody World 豐泰,19.99,each,2026-12-25 to 2026-12-31,
-116,Frozen Duck Grade A,A級冰鴨,Poultry,Frozen Duck Grade A,A級冰鴨,PriceSmart 佳廉,3.59,lb,2026-12-17 to 2026-12-26,Hot Offers 熱門優惠
-117,Grade A Turkey,A級火雞,Poultry,Grade A Turkey,A級火雞,Buy-Low Foods,30.0,ea,2026-12-17 to 2026-12-26,
-117,Grade A Turkey,A級火雞,Poultry,Grade A Turkey,A級火雞,Save-On-Foods,2.89,/lb,2026-12-17 to 2026-12-26,6.59/kg
-117,Grade A Turkey,A級火雞,Poultry,Grade A Turkey,A級火雞,Save-On-Foods,2.99,/lb,2026-12-17 to 2026-12-26,6.59/kg
-118,Stuffed Turkey Roast,釀火雞,Poultry,Coast & Plains Sausage Stuffed Turkey Breast Roast,Coast & Plains 香腸釀火雞胸肉卷,Save-On-Foods,26.99,ea,2026-12-17 to 2026-12-26,reclassified per audit r22
-118,Stuffed Turkey Roast,釀火雞,Poultry,Sausage Stuffed Turkey Breast Roast,西式腸釀火雞胸肉卷,Save-On-Foods,26.99,ea,2026-12-17 to 2026-12-26,reclassified per audit r22
-119,Turkey Breasts,燒火雞胸肉,Poultry,Oven Roasted Turkey Breast,燒火雞胸肉,Save-On-Foods,3.69,/100g,2026-12-17 to 2026-12-26,
-120,WINGTAT FRESH CHICKEN,新鮮農場雞,Poultry,WINGTAT FRESH CHICKEN,新鮮農場雞,Foody World 豐泰,15.99,each,2026-12-25 to 2026-12-31,
-121,FRESH LAMB STOMACH,新鮮羊肚,Lamb,FRESH LAMB STOMACH,新鮮羊肚,Foody World 豐泰,4.99,/lb,2026-12-25 to 2026-12-31,
-122,FROZEN AUSTRALIAN LAMB SHOULDER BLADE BONELESS,冰凍澳洲無骨羊肩肉,Lamb,FROZEN AUSTRALIAN LAMB SHOULDER BLADE BONELESS,冰凍澳洲無骨羊肩肉,Foody World 豐泰,7.99,/lb,2026-12-25 to 2026-12-31,
-123,FROZEN HOTPOT SLICED MUTTON ROLL,火鍋羊肉卷,Lamb,FROZEN HOTPOT SLICED MUTTON ROLL,火鍋羊肉卷,Foody World 豐泰,12.99,/lb,2026-12-25 to 2026-12-31,
-124,Frozen New Zealand Lamb Loin Chops,急凍紐西蘭羊肉扒,Lamb,Frozen New Zealand Lamb Loin Chops,急凍紐西蘭羊肉扒,PriceSmart 佳廉,9.99,lb,2026-12-17 to 2026-12-26,
-125,Lamb Rolls,大統華五花羊肉卷(急凍),Lamb,T&T Lamb Sliced Rolls (Frozen),大統華五花羊肉卷(急凍),T&T 大統華,14.97,/lb,2026-12-25 to 2026-12-31,
-126,SECRET RECIPE LAMB SPINE,秘製羊蠍子,Lamb,SECRET RECIPE LAMB SPINE 800g,秘製羊蠍子,Foody World 豐泰,11.99,each,2026-12-25 to 2026-12-31,廠總價 BLOWOUT PRICE
-127,Venison,鹿肉,Lamb,"RWA Diced Venison (Frozen, Boneless)","全自然鹿肉粒(急凍, 無骨)",T&T 大統華,11.97,/lb,2026-12-25 to 2026-12-31,Raised without the use of antibiotics | reclassified per audit r22
-128,3Fish Fz. Tilapia Fish Slice,三魚冷凍脆脆魚片(羅非魚),Seafood,3Fish Fz. Tilapia Fish Slice 250g,三魚冷凍脆脆魚片(羅非魚),New Pacific 東昇超市,4.99,each,2026-12-24 to 2026-12-28,
-129,3Fish Snakehead Fish / Tilapia Fish Slice,急凍功夫黑魚片/鷥脆魚片(鯽魚/羅非魚),Seafood,3Fish Snakehead Fish / Tilapia Fish Slice,急凍功夫黑魚片/鷥脆魚片(鯽魚/羅非魚),PriceSmart 佳廉,4.29,ea,2026-12-17 to 2026-12-26,250g
-130,Aged Mackerel (Sashimi Cut),熟成鯖魚,Seafood,Fresh Aged Mackerel,,H-Mart 韓亞龍,34.98,each,2026-12-24 to 2026-12-30,$2 OFF Friday special; 120g | reclassified per audit r22
-131,Aged Skipjack Sashimi,熟成鰹魚刺身,Seafood,Fresh Aged Skipjack Ray,,H-Mart 韓亞龍,21.98,each,2026-12-24 to 2026-12-30,$2 OFF Friday special; 120g | reclassified per audit r22
-132,Alaska Snow Crab Section,,Seafood,Alaska Snow Crab Section,,H-Mart 韓亞龍,29.98,each,2026-12-24 to 2026-12-30,8-10 oz section
+52,Shanghai Bok Choy,上海白菜,Fresh Vegetables,SHANGHAI BOK CHOY,上海白,Foody World 豐泰,1.59,/lb,2026-12-25 to 2026-12-31,
+52,Shanghai Bok Choy,上海白菜,Fresh Vegetables,Shanghai Bok Choy Sprout,上海菜苗,T&T 大統華,2.48,/lb,2026-12-25 to 2026-12-31,
+52,Shanghai Bok Choy,上海白菜,Fresh Vegetables,Shanghai Choy Mue,上海菜苗,PriceSmart 佳廉,2.69,lb,2026-12-17 to 2026-12-26,
+53,Spinach,菠菜,Fresh Vegetables,Western Family Spinach,Western Family 菠菜,Save-On-Foods,6.0,ea,2026-12-17 to 2026-12-26,300g
+54,Stem Lettuce,萵筍,Fresh Vegetables,Lettuce Stem,萵苣筍,T&T 大統華,1.98,/lb,2026-12-25 to 2026-12-31,
+55,Sweet Potatoes,甜薯,Fresh Vegetables,JAPANESE SWEET YAM,袋裝燒烤日本板栗番薯,Foody World 豐泰,1.99,/lb,2026-12-25 to 2026-12-31,bagged
+55,Sweet Potatoes,甜薯,Fresh Vegetables,Korean Sweet Potato,,H-Mart 韓亞龍,19.98,each,2026-12-24 to 2026-12-30,2.2 kg; Product of Korea
+55,Sweet Potatoes,甜薯,Fresh Vegetables,Marshmallow Sweet Potato,棉花糖蕃薯,PriceSmart 佳廉,2.69,lb,2026-12-17 to 2026-12-26,
+55,Sweet Potatoes,甜薯,Fresh Vegetables,Sweet Potatoes,榴蓮蜜薯,T&T 大統華,2.68,/lb,2026-12-25 to 2026-12-31,
+55,Sweet Potatoes,甜薯,Fresh Vegetables,Yams,番薯,Save-On-Foods,1.99,/lb,2026-12-17 to 2026-12-26,4.39/kg
+56,Tomatoes,番茄,Fresh Vegetables,Roma Tomato,羅馬番茄,88 Supermarket,2.98,/lb,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用
+57,Vegetables,Western Family 蔬菜,Fresh Vegetables,Western Family Vegetables,Western Family 蔬菜,Buy-Low Foods,1.47,ea,2026-12-17 to 2026-12-26,
+57,Vegetables,Western Family 蔬菜,Fresh Vegetables,Western Family Vegetables,Western Family 蔬菜,Buy-Low Foods,2.47,ea,2026-12-17 to 2026-12-26,"500g or 750g, 310g or 375g, 10 kg"
+57,Vegetables,Western Family 蔬菜,Fresh Vegetables,Western Family Vegetables,Western Family 蔬菜,Save-On-Foods,7.0,ea,2026-12-17 to 2026-12-26,500g
+58,Yue Choy Sum,油菜心,Fresh Vegetables,Yu Choy Junior/Gai Lan Junior,油菜苗/ 芥蘭苗,T&T 大統華,2.88,/lb,2026-12-25 to 2026-12-31,
+58,Yue Choy Sum,油菜心,Fresh Vegetables,Yue Choy Sum,油菜心,88 Supermarket,1.98,/lb,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
+59,ANT FARM DURIAN WITH SEED,ANT FARM帶核榴槤肉,Refrigerated & Frozen Produce,ANT FARM DURIAN WITH SEED 400g,ANT FARM帶核榴槤肉,Foody World 豐泰,7.88,each,2026-12-25 to 2026-12-31,
+59,ANT FARM DURIAN WITH SEED,ANT FARM帶核榴槤肉,Refrigerated & Frozen Produce,Ant Farm FZ Durian Ri6 W/Seed 400G,Ant Farm Ri6 急凍榴槤肉(有核),88 Supermarket,9.98,each,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
+59,ANT FARM DURIAN WITH SEED,ANT FARM帶核榴槤肉,Refrigerated & Frozen Produce,Seabo Ri6 Durian Pulp W/Seed 400G,海寶寶急凍有核榴槤肉,88 Supermarket,8.88,each,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
+60,Fresh Kimchi,韓國泡菜 大,Refrigerated & Frozen Produce,Fresh Kimchi,,H-Mart 韓亞龍,9.98,each,2026-12-24 to 2026-12-30,200g
+60,Fresh Kimchi,韓國泡菜 大,Refrigerated & Frozen Produce,Hankook Kimchi Large,韓國泡菜 大,PriceSmart 佳廉,14.49,ea,2026-12-17 to 2026-12-26,1580g
+60,Fresh Kimchi,韓國泡菜 大,Refrigerated & Frozen Produce,The Kimchi (Whole Cabbage),,H-Mart 韓亞龍,29.98,each,2026-12-24 to 2026-12-30,2.3kg
+61,Frozen Chestnut,急凍栗子,Refrigerated & Frozen Produce,KST FROZEN CHESTNUT 454g,靠山屯冰凍板栗,Foody World 豐泰,3.99,each,2026-12-25 to 2026-12-31,reclassified per audit r22
+62,Jaja Lobok (주아),,Refrigerated & Frozen Produce,Jaja Lobok (주아),,H-Mart 韓亞龍,22.98,each,2026-12-24 to 2026-12-30,1.1 kg box
+63,Kao Shan Tun Edamame In Pods,kao 枝豆(毛豆莢),Refrigerated & Frozen Produce,Kao Shan Tun Edamame In Pods 454G,kao 枝豆(毛豆莢),88 Supermarket,1.67,each,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用
+64,Kao Shan Tun Mixed Vegetables/Peas,kao 雜豆/青豆,Refrigerated & Frozen Produce,Kao Shan Tun Mixed Vegetables/Peas 454G,kao 雜豆/青豆,88 Supermarket,1.5,each,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用
+65,Kau Shan Tun Quick Waxy Sweet Corn Black,靠山屯速凍糯玉米(黑),Refrigerated & Frozen Produce,Kau Shan Tun Quick Waxy Sweet Corn Black 2PCS,靠山屯速凍糯玉米(黑),88 Supermarket,1.5,each,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用
+66,PSF Easy Open - Young Coconut,PSF Easy Open - Young Coconut,Refrigerated & Frozen Produce,PSF Easy Open - Young Coconut,PSF Easy Open - Young Coconut,PriceSmart 佳廉,5.0,ea,2026-12-17 to 2026-12-26,2 for 5.00; no product name text printed on tile
+67,Radish Kimchi,,Refrigerated & Frozen Produce,Radish Kimchi,,H-Mart 韓亞龍,12.98,each,2026-12-24 to 2026-12-30,
+68,T&T Soy Bean (Cooked/Edamame),大統華毛豆(毛豆仁/ 毛豆莢),Refrigerated & Frozen Produce,T&T Soy Bean (Cooked/Edamame),大統華毛豆(毛豆仁/ 毛豆莢),T&T 大統華,2.49,each,2026-12-25 to 2026-12-31,"2/$4.97 (or 2.99/ea), 454g"
+69,Vegetables,Western Family 急凍雜菜,Refrigerated & Frozen Produce,Western Family Frozen Vegetables,Western Family 急凍雜菜,Save-On-Foods,7.0,ea,2026-12-17 to 2026-12-26,
+70,Western Family Frozen Fruit,Western Family 急凍水果,Refrigerated & Frozen Produce,Western Family Frozen Fruit,Western Family 急凍水果,Buy-Low Foods,4.47,ea,2026-12-17 to 2026-12-26,600g
+71,Bean Curd Stick Pack,腐竹包,Tofu,Vancouver NF Bean Curd Stick Pack,豐業新鮮腐竹包,T&T 大統華,4.57,each,2026-12-25 to 2026-12-31,300g | reclassified per audit r22
+72,Egg Tofu,玉子豆腐,Tofu,MANDARIN EGG TOFU 245g,中華玉子豆腐,Foody World 豐泰,2.25,each,2026-12-25 to 2026-12-31,2/$4.50
+73,Frozen Bean Curd Fish Roll,急凍腐竹魚卷,Tofu,Frozen Bean Curd Fish Roll,急凍腐竹魚卷,PriceSmart 佳廉,4.99,ea,2026-12-17 to 2026-12-26,300g
+74,Seasoned Fried Tofu (Inari),硬豆腐,Tofu,Seasoned Fried Tofu (Inari),,H-Mart 韓亞龍,8.98,each,2026-12-24 to 2026-12-30,500g
+74,Seasoned Fried Tofu (Inari),硬豆腐,Tofu,Superior Tofu Fried Firm 360G,superior tofu 牌三角炸豆腐,88 Supermarket,2.88,each,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
+75,Soft Tofu,滑豆腐,Tofu,Sunrise Smooth Fresh Tofu Pack 700g,日鮮裝滑滑豆腐皇,New Pacific 東昇超市,2.99,each,2026-12-24 to 2026-12-28,
+75,Soft Tofu,滑豆腐,Tofu,Sunrise Tofu Smooth 700G,Sunrise鮮裝滑滑豆腐皇,88 Supermarket,2.58,each,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
+75,Soft Tofu,滑豆腐,Tofu,Superior Soft Tofu,superior 絹絲滑豆腐,PriceSmart 佳廉,1.39,ea,2026-12-17 to 2026-12-26,300g
+75,Soft Tofu,滑豆腐,Tofu,Superior Soft Tofu 300g,superior 絲滑豆腐,New Pacific 東昇超市,1.69,each,2026-12-24 to 2026-12-28,
+76,Sunrise Tofu Puffs Chinese,Sunrise家鄉豆腐樸,Tofu,Sunrise Tofu Puffs Chinese 160G,Sunrise家鄉豆腐樸,88 Supermarket,3.88,each,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
+77,Superior Natural Fried Bean Curd Roll,齊善響鈴卷,Tofu,Superior Natural Fried Bean Curd Roll,齊善響鈴卷,T&T 大統華,3.99,each,2026-12-25 to 2026-12-31,"2/$7.97 (or 5.27/ea), 120g"
+78,Tofu,豆腐,Tofu,Vancouver Northern Bean Curd (Original/Smoke),豐業素雞(原味/燻),T&T 大統華,2.87,each,2026-12-25 to 2026-12-31,Smoked 3.27/ea; 400g/ 350g | reclassified per audit r22
+79,Beef Back Ribs (Bone-in),牛背骨,Beef,Beef Back Ribs,,H-Mart 韓亞龍,6.48,/lb,2026-12-24 to 2026-12-30,
+80,Beef Ball,牛丸,Beef,Kim Chau Beef Ball /Bo Vien 454G,金潮越南牛肉丸,88 Supermarket,8.88,each,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定 | reclassified per audit r22
+81,Beef Fillet Bulgogi,,Beef,Beef Fillet Bulgogi,,H-Mart 韓亞龍,13.48,/lb,2026-12-24 to 2026-12-30,
+82,Beef Finger Meat (Boneless),牛肋條,Beef,Beef Finger Meat (Frozen),牛坑腩肋條肉(急凍),T&T 大統華,11.66,/lb,2026-12-25 to 2026-12-31,
+82,Beef Finger Meat (Boneless),牛肋條,Beef,Frozen Beef Finger Meat,急凍牛坑腩條,88 Supermarket,9.88,/lb,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
+83,Beef Shank (Boneless),牛腱,Beef,Beef Shank Silver Meat,金錢腱,New Pacific 東昇超市,11.99,/lb,2026-12-24 to 2026-12-28,
+83,Beef Shank (Boneless),牛腱,Beef,FRESH AAA BEEF SHANK,新鮮AAA牛腱,Foody World 豐泰,7.99,/lb,2026-12-25 to 2026-12-31,
+83,Beef Shank (Boneless),牛腱,Beef,Fresh Beef Heel Muscle,新鮮嫩牛花腱,88 Supermarket,10.88,/lb,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用
+84,Beef Tendon,牛筋,Beef,Beef Tendon,牛筋,New Pacific 東昇超市,5.99,/lb,2026-12-24 to 2026-12-28,
+84,Beef Tendon,牛筋,Beef,Beef Tendon Previously Frozen,冰鮮牛筋,88 Supermarket,6.98,/lb,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
+85,Beef Tripe,牛肚,Beef,Beef Omasum,牛柏葉,New Pacific 東昇超市,7.99,/lb,2026-12-24 to 2026-12-28,
+85,Beef Tripe,牛肚,Beef,FRESH BEEF HONEYCOMB,新鮮蜂窩金錢肚,Foody World 豐泰,6.99,/lb,2026-12-25 to 2026-12-31,
+85,Beef Tripe,牛肚,Beef,PREVIOUSLY FROZEN BEEF HUNGRY TRIPE,鮮凍毛肚,Foody World 豐泰,6.99,/lb,2026-12-25 to 2026-12-31,
+86,Boneless Short Ribs (Boneless),牛坑腩,Beef,"Beef Short Rib (Fresh, Boneless)","牛小排 牛坑腩(新鮮, 無骨)",T&T 大統華,19.97,/lb,2026-12-25 to 2026-12-31,
+87,Chuck/Blade Roast/Steak (Boneless or Bone-in),牛肩胛肉,Beef,Fresh Beef Flat Iron (Top Blade),新鮮平板牛肉,PriceSmart 佳廉,12.59,lb,2026-12-17 to 2026-12-26,
+88,Hotpot Beef,火鍋牛肉,Beef,FROZEN HOTPOT SLICED BEEF ROLL,火鍋牛肉卷,Foody World 豐泰,11.99,/lb,2026-12-25 to 2026-12-31,
+88,Hotpot Beef,火鍋牛肉,Beef,FROZEN HOTPOT SLICED KOBE BEEF ROLL,火鍋肥牛卷,Foody World 豐泰,9.99,/lb,2026-12-25 to 2026-12-31,
+88,Hotpot Beef,火鍋牛肉,Beef,Savoury Choice Beef Short Plate Combo Pack,SC精選火鍋肥牛片組合,PriceSmart 佳廉,18.99,ea,2026-12-17 to 2026-12-26,630g
+89,Inside/outside Round (Boneless),牛後腿內側肉,Beef,Beef Eye of Round,,H-Mart 韓亞龍,12.48,/lb,2026-12-24 to 2026-12-30,
+89,Inside/outside Round (Boneless),牛後腿內側肉,Beef,Fresh Beef Eye Of Round Roast AA Or Higher,新鮮牛後腿肉眼,88 Supermarket,8.88,/lb,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
+89,Inside/outside Round (Boneless),牛後腿內側肉,Beef,Fresh Beef Outside Round Steak AA Or Higher,新鮮牛腿肉牛扒,88 Supermarket,7.98,/lb,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
+90,New York Steak (Boneless),西冷扒,Beef,Angus Beef Striploin Steak (Fresh),安格斯紐約牛扒(新鮮),T&T 大統華,24.97,/lb,2026-12-25 to 2026-12-31,AAA
+90,New York Steak (Boneless),西冷扒,Beef,Fresh Beef Striploin Roast,新鮮紐約牛肉(牛外脊肉),88 Supermarket,12.88,/lb,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定 | reclassified per audit r22
+91,Prime Rib (Bone-in),帶骨肉眼烤肉,Beef,Canadian Diamond Prime Rib Roast,加拿大鑽石級牛仔骨,Buy-Low Foods,14.77,/lb,2026-12-17 to 2026-12-26,32.65/kg
+91,Prime Rib (Bone-in),帶骨肉眼烤肉,Beef,Prime Rib Roast,Prime Rib 燒牛肉,Save-On-Foods,19.99,/lb,2026-12-17 to 2026-12-26,
+92,Short Ribs (Bone-in),牛仔骨,Beef,Beef Short Rib Chunks,,H-Mart 韓亞龍,17.98,/lb,2026-12-24 to 2026-12-30,
+92,Short Ribs (Bone-in),牛仔骨,Beef,Beef Short Ribs (L.A),,H-Mart 韓亞龍,17.48,/lb,2026-12-24 to 2026-12-30,Always Fresh Premium Meats; sliced
+93,Soup Bones,牛骨,Beef,Beef Bone,,H-Mart 韓亞龍,2.44,/lb,2026-12-24 to 2026-12-30,reclassified per audit r22
+93,Soup Bones,牛骨,Beef,Beef Bone Soup,,H-Mart 韓亞龍,6.33,each,2026-12-24 to 2026-12-30,3 for $18.98; 10 pcs; 350g; 2-week special Dec 24 - Jan 6 | reclassified per audit r22
+94,Fresh Ham,豬後腿肉,Pork,Fresh Pork Sirloin Roast,新鮮無骨豬後腿肉,88 Supermarket,2.58,/lb,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
+95,Fresh Pork Conical Muscle,新鮮珍珠腱,Pork,Fresh Pork Conical Muscle,新鮮珍珠腱,88 Supermarket,4.88,/lb,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
+96,Ground Pork,免治豬肉,Pork,Fresh Ground Pork Family Pack,新鮮絞碎豬肉家庭裝,88 Supermarket,3.28,/lb,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
+97,Hot Pot Pork,火鍋豬肉片,Pork,FROZEN HOTPOT SLICED PORK ROLL,火鍋豬肉卷,Foody World 豐泰,6.99,/lb,2026-12-25 to 2026-12-31,
+97,Hot Pot Pork,火鍋豬肉片,Pork,Pork Belly Sliced,,H-Mart 韓亞龍,6.98,/lb,2026-12-24 to 2026-12-30,
+98,Pork Belly,五花腩,Pork,Fresh Pork Belly Boneless(Piece) Skin On,新鮮帶皮五花腩(塊),PriceSmart 佳廉,4.99,lb,2026-12-17 to 2026-12-26,piece; skin on
+98,Pork Belly,五花腩,Pork,NP Natural Pork Belly,東昇自然 五花肉,New Pacific 東昇超市,8.59,/lb,2026-12-24 to 2026-12-28,
+98,Pork Belly,五花腩,Pork,RWA Pork Belly (Fresh),全自然五花腩(新鮮),T&T 大統華,7.97,/lb,2026-12-25 to 2026-12-31,
+99,Pork Chop,豬扒,Pork,Boneless Pork Loin Chop,無骨豬扒,New Pacific 東昇超市,3.99,/lb,2026-12-24 to 2026-12-28,
+100,Pork CT Butt Shabu Shabu,,Pork,Pork CT Butt Shabu Shabu,,H-Mart 韓亞龍,9.48,/lb,2026-12-24 to 2026-12-30,
+101,Pork Hock (Bone-in or Boneless),豬蹄,Pork,Fresh Cut Up Pork Hock RWA,新鮮全天然切件豬手蹄,PriceSmart 佳廉,5.19,lb,2026-12-17 to 2026-12-26,RWA
+101,Pork Hock (Bone-in or Boneless),豬蹄,Pork,FRESH PORK HOCK,新鮮豬踭,Foody World 豐泰,1.39,/lb,2026-12-25 to 2026-12-31,不設加工 NO CUTTING SERVICE
+101,Pork Hock (Bone-in or Boneless),豬蹄,Pork,Fresh Pork Hock Sliced,新鮮切件元蹄,88 Supermarket,2.48,/lb,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用
+101,Pork Hock (Bone-in or Boneless),豬蹄,Pork,Frozen Cut Pork Feet,凍切件豬腳,PriceSmart 佳廉,3.99,lb,2026-12-17 to 2026-12-26,
+101,Pork Hock (Bone-in or Boneless),豬蹄,Pork,Pork Hock (Fresh),"豬蹄(新鮮, 前肘)",T&T 大統華,1.96,/lb,2026-12-25 to 2026-12-31,12/25-12/28 4 days only; No Extra Service 不設加工
+101,Pork Hock (Bone-in or Boneless),豬蹄,Pork,Pork Hocks,豬𦟛,New Pacific 東昇超市,2.99,/lb,2026-12-24 to 2026-12-28,
+102,Pork Loin,豬里脊,Pork,Fresh Bone In Pork Loin Roast,新鮮有骨豬肉眼,88 Supermarket,1.98,/lb,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
+103,Pork Shoulder,豬肩肉,Pork,Meet O Meat FZ Pork Collar Butt Sliced Roll 908G Bag,M.O.M 家常豬肉卷(豬梅頭2磅),88 Supermarket,9.98,each,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
+103,Pork Shoulder,豬肩肉,Pork,Savoury Choice Frozen Pork Shoulder Blade Rolled Slice,急凍SC精選梅花豬肉卷,PriceSmart 佳廉,9.29,ea,2026-12-17 to 2026-12-26,350g
+104,Pork Side Ribs,腩排,Pork,Fresh Pork Side Rib Breast Bone Remove,新鮮無途排骨,88 Supermarket,3.88,/lb,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
+104,Pork Side Ribs,腩排,Pork,Fresh Pork Side Rib St Louis Style,新鮮去邊排骨,PriceSmart 佳廉,4.99,lb,2026-12-17 to 2026-12-26,St Louis Style
+104,Pork Side Ribs,腩排,Pork,Fresh Sweet & Sour Pork Side Rib,新鮮排骨,88 Supermarket,4.88,/lb,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
+104,Pork Side Ribs,腩排,Pork,"Pork Side Rib (Fresh, Chopped)",精切排骨粒(新鮮),T&T 大統華,5.97,/lb,2026-12-25 to 2026-12-31,reclassified per audit r22
+105,Pork Soup Bones,煲湯骨,Pork,Fresh Pork Neck Bone RWA,新鮮全天然豬頸骨,PriceSmart 佳廉,4.29,lb,2026-12-17 to 2026-12-26,RWA
+106,PREVIOUSLY FROZEN PORK TRIPE,鮮冰豬大肚,Pork,PREVIOUSLY FROZEN PORK TRIPE,鮮冰豬大肚,Foody World 豐泰,2.99,/lb,2026-12-25 to 2026-12-31,
+107,Chicken (Fresh),走地雞(新鮮),Poultry,Chicken (Fresh),走地雞(新鮮),T&T 大統華,6.97,/lb,2026-12-25 to 2026-12-31,12/25-12/28 4 days only; No Extra Service 不設加工; Air-chilled
+108,chicken breasts,雞胸肉,Poultry,Chicken Breast,雞胸肉,Save-On-Foods,6.88,/lb,2026-12-17 to 2026-12-26,15.17/kg
+108,chicken breasts,雞胸肉,Poultry,Fresh Chicken Breast Bone In,新鮮連骨雞胸肉,88 Supermarket,4.48,/lb,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用
+109,Chicken Drumsticks,雞腿,Poultry,Chicken Drumsticks,雞下髀,Save-On-Foods,3.99,/lb,2026-12-17 to 2026-12-26,8.80/kg
+109,Chicken Drumsticks,雞腿,Poultry,Hallmark Poultry Frozen Chicken Drumstick,急凍盒裝雞小腿(五公斤),PriceSmart 佳廉,16.42,ea,2026-12-17 to 2026-12-26,5 kg box; works out to $1.49/lb
+110,chicken wings/chicken wingettes/drumettes,雞翼／雞中翼／小雞腿,Poultry,Chicken Wingette Large Value Pack (IQF),大雞中翅超值裝(單凍),T&T 大統華,5.97,/lb,2026-12-25 to 2026-12-31,
+110,chicken wings/chicken wingettes/drumettes,雞翼／雞中翼／小雞腿,Poultry,FRESH CHICKEN WINGS,新鮮雞全翅,Foody World 豐泰,1.99,/lb,2026-12-25 to 2026-12-31,
+111,Fraser Valley Fresh Specialty Chicken – Loong Kong,新鮮山水農場龍崗雞,Poultry,Fraser Valley Fresh Specialty Chicken – Loong Kong,新鮮山水農場龍崗雞,PriceSmart 佳廉,6.29,lb,2026-12-17 to 2026-12-26,
+112,free-range/silkie chicken,走地雞／竹絲雞／烏雞,Poultry,Frozen Silkie Chicken U,急凍竹絲雞U級,88 Supermarket,4.88,/lb,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
+112,free-range/silkie chicken,走地雞／竹絲雞／烏雞,Poultry,Silkie Chicken-Whole,原隻竹絲雞,New Pacific 東昇超市,6.99,/lb,2026-12-24 to 2026-12-28,
+113,Fresh Whole Fryer Chicken,新鮮原隻嫩雞,Poultry,Fresh Whole Fryer Chicken,新鮮原隻嫩雞,88 Supermarket,3.98,/lb,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
+113,Fresh Whole Fryer Chicken,新鮮原隻嫩雞,Poultry,WHOLE CHICKEN LEGS (CASE) 18kg,原箱大雞腿,Foody World 豐泰,69.99,each,2026-12-25 to 2026-12-31,per 18kg case
+114,FROZEN A GRADE BROMELAKE YOUNG DUCK,冰凍特大A級鴨子,Poultry,FROZEN A GRADE BROMELAKE YOUNG DUCK,冰凍特大A級鴨子,Foody World 豐泰,19.99,each,2026-12-25 to 2026-12-31,
+115,Frozen Duck Grade A,A級冰鴨,Poultry,Frozen Duck Grade A,A級冰鴨,PriceSmart 佳廉,3.59,lb,2026-12-17 to 2026-12-26,Hot Offers 熱門優惠
+116,Grade A Turkey,A級火雞,Poultry,Grade A Turkey,A級火雞,Buy-Low Foods,30.0,ea,2026-12-17 to 2026-12-26,
+116,Grade A Turkey,A級火雞,Poultry,Grade A Turkey,A級火雞,Save-On-Foods,2.89,/lb,2026-12-17 to 2026-12-26,6.59/kg
+116,Grade A Turkey,A級火雞,Poultry,Grade A Turkey,A級火雞,Save-On-Foods,2.99,/lb,2026-12-17 to 2026-12-26,6.59/kg
+117,Stuffed Turkey Roast,釀火雞,Poultry,Coast & Plains Sausage Stuffed Turkey Breast Roast,Coast & Plains 香腸釀火雞胸肉卷,Save-On-Foods,26.99,ea,2026-12-17 to 2026-12-26,reclassified per audit r22
+117,Stuffed Turkey Roast,釀火雞,Poultry,Sausage Stuffed Turkey Breast Roast,西式腸釀火雞胸肉卷,Save-On-Foods,26.99,ea,2026-12-17 to 2026-12-26,reclassified per audit r22
+118,Turkey Breasts,燒火雞胸肉,Poultry,Oven Roasted Turkey Breast,燒火雞胸肉,Save-On-Foods,3.69,/100g,2026-12-17 to 2026-12-26,
+119,WINGTAT FRESH CHICKEN,新鮮農場雞,Poultry,WINGTAT FRESH CHICKEN,新鮮農場雞,Foody World 豐泰,15.99,each,2026-12-25 to 2026-12-31,
+120,FRESH LAMB STOMACH,新鮮羊肚,Lamb,FRESH LAMB STOMACH,新鮮羊肚,Foody World 豐泰,4.99,/lb,2026-12-25 to 2026-12-31,
+121,FROZEN AUSTRALIAN LAMB SHOULDER BLADE BONELESS,冰凍澳洲無骨羊肩肉,Lamb,FROZEN AUSTRALIAN LAMB SHOULDER BLADE BONELESS,冰凍澳洲無骨羊肩肉,Foody World 豐泰,7.99,/lb,2026-12-25 to 2026-12-31,
+122,FROZEN HOTPOT SLICED MUTTON ROLL,火鍋羊肉卷,Lamb,FROZEN HOTPOT SLICED MUTTON ROLL,火鍋羊肉卷,Foody World 豐泰,12.99,/lb,2026-12-25 to 2026-12-31,
+123,Frozen New Zealand Lamb Loin Chops,急凍紐西蘭羊肉扒,Lamb,Frozen New Zealand Lamb Loin Chops,急凍紐西蘭羊肉扒,PriceSmart 佳廉,9.99,lb,2026-12-17 to 2026-12-26,
+124,Lamb Rolls,大統華五花羊肉卷(急凍),Lamb,T&T Lamb Sliced Rolls (Frozen),大統華五花羊肉卷(急凍),T&T 大統華,14.97,/lb,2026-12-25 to 2026-12-31,
+125,SECRET RECIPE LAMB SPINE,秘製羊蠍子,Lamb,SECRET RECIPE LAMB SPINE 800g,秘製羊蠍子,Foody World 豐泰,11.99,each,2026-12-25 to 2026-12-31,廠總價 BLOWOUT PRICE
+126,Venison,鹿肉,Lamb,"RWA Diced Venison (Frozen, Boneless)","全自然鹿肉粒(急凍, 無骨)",T&T 大統華,11.97,/lb,2026-12-25 to 2026-12-31,Raised without the use of antibiotics | reclassified per audit r22
+127,3Fish Fz. Tilapia Fish Slice,三魚冷凍脆脆魚片(羅非魚),Seafood,3Fish Fz. Tilapia Fish Slice 250g,三魚冷凍脆脆魚片(羅非魚),New Pacific 東昇超市,4.99,each,2026-12-24 to 2026-12-28,
+128,3Fish Snakehead Fish / Tilapia Fish Slice,急凍功夫黑魚片/鷥脆魚片(鯽魚/羅非魚),Seafood,3Fish Snakehead Fish / Tilapia Fish Slice,急凍功夫黑魚片/鷥脆魚片(鯽魚/羅非魚),PriceSmart 佳廉,4.29,ea,2026-12-17 to 2026-12-26,250g
+129,Aged Mackerel (Sashimi Cut),熟成鯖魚,Seafood,Fresh Aged Mackerel,,H-Mart 韓亞龍,34.98,each,2026-12-24 to 2026-12-30,$2 OFF Friday special; 120g | reclassified per audit r22
+130,Aged Skipjack Sashimi,熟成鰹魚刺身,Seafood,Fresh Aged Skipjack Ray,,H-Mart 韓亞龍,21.98,each,2026-12-24 to 2026-12-30,$2 OFF Friday special; 120g | reclassified per audit r22
+131,Alaska Snow Crab Section,,Seafood,Alaska Snow Crab Section,,H-Mart 韓亞龍,29.98,each,2026-12-24 to 2026-12-30,8-10 oz section
+132,Atlantic Lobster Tails (Frozen),龍蝦尾(急凍),Seafood,Atlantic Lobster Tails (Frozen),龍蝦尾(急凍),T&T 大統華,24.97,each,2026-12-25 to 2026-12-31,8oz
 133,Atlantic Salmon Fillet,Atlantic 三文魚柳,Seafood,Atlantic Salmon Fillet,Atlantic 三文魚柳,Save-On-Foods,3.99,/100g,2026-12-17 to 2026-12-26,
 133,Atlantic Salmon Fillet,Atlantic 三文魚柳,Seafood,Atlantic Salmon Fillet (Fresh),大西洋三文魚柳(新鮮),T&T 大統華,13.97,/lb,2026-12-25 to 2026-12-31,
 133,Atlantic Salmon Fillet,Atlantic 三文魚柳,Seafood,Fresh Atlantic Salmon Steak,新鮮大西洋三文魚扒,New Pacific 東昇超市,10.99,/lb,2026-12-24 to 2026-12-28,
@@ -293,27 +294,24 @@
 179,LIVE TILAPIA,游水黑側魚,Seafood,LIVE TILAPIA,游水黑側魚,Foody World 豐泰,6.99,/lb,2026-12-25 to 2026-12-31,
 179,LIVE TILAPIA,游水黑側魚,Seafood,Live Tilapia (Black),游水鯛魚(黑),PriceSmart 佳廉,7.38,lb,2026-12-17 to 2026-12-26,live
 179,LIVE TILAPIA,游水黑側魚,Seafood,Live Tilapia (Red & Silver),游水鯛魚(紅),PriceSmart 佳廉,8.38,lb,2026-12-17 to 2026-12-26,live
-180,Lobster,龍蝦,Seafood,Atlantic Lobster Tails (Frozen),龍蝦尾(急凍),T&T 大統華,24.97,each,2026-12-25 to 2026-12-31,8oz | reclassified per audit r22
-180,Lobster,龍蝦,Seafood,Creamy Garlic Lobster Noodles,蒜香龍蝦伊麵,T&T 大統華,38.99,each,2026-11-13 to 2026-12-26,1300g; NEW 新商品; T&T Kitchen Winter Joy; 11/13-12/26; BC & Alberta stores only (except Surrey store) | reclassified per audit r22
 180,Lobster,龍蝦,Seafood,"Lobster (Live, A Grade, Medium)","龍蝦(游水, A級, 中)",T&T 大統華,18.97,/lb,2026-12-25 to 2026-12-31,12/25-12/28 4 days only | reclassified per audit r22
-180,Lobster,龍蝦,Seafood,SF Frozen Raw Lobster Tails,冷凍龍蝦尾,PriceSmart 佳廉,22.99,ea,2026-12-17 to 2026-12-26,2x4oz (8oz) | reclassified per audit r22
 181,Milkfish,虱目魚,Seafood,Barrio Fiesta Baby Milkfish Marinated 3PCS 400G,barrio 牛奶魚(3條裝),88 Supermarket,6.88,each,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用 | reclassified per audit r22
 181,Milkfish,虱目魚,Seafood,Barrio Fiesta Sliced/Whole Milkfish 400G,barrio 牛奶魚(切/原條),88 Supermarket,5.88,each,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用 | reclassified per audit r22
 181,Milkfish,虱目魚,Seafood,Barrio Fiesta Smoked Milkfish Deboned 3PCS 400G,barrio 煙燻牛奶魚,88 Supermarket,7.88,each,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用 | reclassified per audit r22
 181,Milkfish,虱目魚,Seafood,Maynila's Choice Philippine Milkfish,M. Choice 急凍生魚,88 Supermarket,5.88,/lb,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用 | reclassified per audit r22
 181,Milkfish,虱目魚,Seafood,"Milkfish Bangus (Frozen, Whole)",,T&T 大統華,6.97,/lb,2026-12-25 to 2026-12-31,Alberta stores only banner | reclassified per audit r22
-182,Nongshim Noodle-Shrimp,Nongshim麵-鮮蝦,Seafood,Nongshim Noodle-Shrimp 5x120g,Nongshim麵-鮮蝦,New Pacific 東昇超市,2.99,each,2026-12-24 to 2026-12-28,
-183,OCEAN FOREST COOKED SHORT NECK CLAM,OF熟短頸蛤,Seafood,OCEAN FOREST COOKED SHORT NECK CLAM 400g,OF熟短頸蛤,Foody World 豐泰,2.5,each,2026-12-25 to 2026-12-31,2/$5.00
-184,Ocean Ria Ball Assorted,Ocean Ria 各款急凍魚丸,Seafood,Ocean Ria Ball 220G Assorted,Ocean Ria 各款急凍魚丸,88 Supermarket,2.58,each,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
-185,Ocean Ria Ball Assorted Flavor,Ocean Ria 各款急凍魚丸,Seafood,Ocean Ria Ball 220G Assorted Flavor,Ocean Ria 各款急凍魚丸,88 Supermarket,2.58,each,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
-186,Ocean Ria White/Fried Fish Ball,海工房白/炸魚丸,Seafood,Ocean Ria White/Fried Fish Ball,海工房白/炸魚丸,PriceSmart 佳廉,4.49,lb,2026-12-17 to 2026-12-26,
-187,Pollack Fillet,,Seafood,Pollack Fillet,,H-Mart 韓亞龍,3.98,/lb,2026-12-24 to 2026-12-30,2-week special Dec 24 - Jan 6
-188,Prawn Platters,Western Family 蝦拼盤,Seafood,Western Family Prawn Platter,Western Family 蝦拼盤,Save-On-Foods,11.99,ea,2026-12-17 to 2026-12-26,455g
-189,PREVIOUSLY FROZEN HEADLESS WHITE SHRIMP,冰鮮無頭南美白蝦,Seafood,PREVIOUSLY FROZEN HEADLESS WHITE SHRIMP,冰鮮無頭南美白蝦,Foody World 豐泰,7.99,/lb,2026-12-25 to 2026-12-31,
-189,PREVIOUSLY FROZEN HEADLESS WHITE SHRIMP,冰鮮無頭南美白蝦,Seafood,S. Choice FZ Pacific White Shrimp 31/40 HLSO 454G,得哥牌急凍去頭太平洋白蝦,88 Supermarket,6.88,each,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
-189,PREVIOUSLY FROZEN HEADLESS WHITE SHRIMP,冰鮮無頭南美白蝦,Seafood,White Shrimp H/O 30/40 Previously Frozen,冰鮮有頭白蝦30/40,88 Supermarket,6.48,/lb,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
-190,S. Choice FZ Tiger Shrimp 31/40 HLSO,得哥牌急凍去頭黑虎蝦,Seafood,S. Choice FZ Tiger Shrimp 31/40 HLSO 340G,得哥牌急凍去頭黑虎蝦,88 Supermarket,6.88,each,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
-191,Sardine Roll,,Seafood,Sardine Roll,,H-Mart 韓亞龍,12.98,each,2026-12-24 to 2026-12-30,250g
+182,OCEAN FOREST COOKED SHORT NECK CLAM,OF熟短頸蛤,Seafood,OCEAN FOREST COOKED SHORT NECK CLAM 400g,OF熟短頸蛤,Foody World 豐泰,2.5,each,2026-12-25 to 2026-12-31,2/$5.00
+183,Ocean Ria Ball Assorted,Ocean Ria 各款急凍魚丸,Seafood,Ocean Ria Ball 220G Assorted,Ocean Ria 各款急凍魚丸,88 Supermarket,2.58,each,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
+184,Ocean Ria Ball Assorted Flavor,Ocean Ria 各款急凍魚丸,Seafood,Ocean Ria Ball 220G Assorted Flavor,Ocean Ria 各款急凍魚丸,88 Supermarket,2.58,each,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
+185,Ocean Ria White/Fried Fish Ball,海工房白/炸魚丸,Seafood,Ocean Ria White/Fried Fish Ball,海工房白/炸魚丸,PriceSmart 佳廉,4.49,lb,2026-12-17 to 2026-12-26,
+186,Pollack Fillet,,Seafood,Pollack Fillet,,H-Mart 韓亞龍,3.98,/lb,2026-12-24 to 2026-12-30,2-week special Dec 24 - Jan 6
+187,Prawn Platters,Western Family 蝦拼盤,Seafood,Western Family Prawn Platter,Western Family 蝦拼盤,Save-On-Foods,11.99,ea,2026-12-17 to 2026-12-26,455g
+188,PREVIOUSLY FROZEN HEADLESS WHITE SHRIMP,冰鮮無頭南美白蝦,Seafood,PREVIOUSLY FROZEN HEADLESS WHITE SHRIMP,冰鮮無頭南美白蝦,Foody World 豐泰,7.99,/lb,2026-12-25 to 2026-12-31,
+188,PREVIOUSLY FROZEN HEADLESS WHITE SHRIMP,冰鮮無頭南美白蝦,Seafood,S. Choice FZ Pacific White Shrimp 31/40 HLSO 454G,得哥牌急凍去頭太平洋白蝦,88 Supermarket,6.88,each,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
+188,PREVIOUSLY FROZEN HEADLESS WHITE SHRIMP,冰鮮無頭南美白蝦,Seafood,White Shrimp H/O 30/40 Previously Frozen,冰鮮有頭白蝦30/40,88 Supermarket,6.48,/lb,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
+189,S. Choice FZ Tiger Shrimp 31/40 HLSO,得哥牌急凍去頭黑虎蝦,Seafood,S. Choice FZ Tiger Shrimp 31/40 HLSO 340G,得哥牌急凍去頭黑虎蝦,88 Supermarket,6.88,each,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
+190,Sardine Roll,,Seafood,Sardine Roll,,H-Mart 韓亞龍,12.98,each,2026-12-24 to 2026-12-30,250g
+191,SF Frozen Raw Lobster Tails,冷凍龍蝦尾,Seafood,SF Frozen Raw Lobster Tails,冷凍龍蝦尾,PriceSmart 佳廉,22.99,ea,2026-12-17 to 2026-12-26,2x4oz (8oz)
 192,Shrimp Rings,Western Family 蝦圈,Seafood,Western Family Shrimp Ring,Western Family 蝦圈,Buy-Low Foods,5.97,ea,2026-12-17 to 2026-12-26,227g
 193,Sliced Smoked ChaCho Salmon,,Seafood,Sliced Smoked ChaCho Salmon,,H-Mart 韓亞龍,10.0,each,2026-12-24 to 2026-12-30,2 for $20.00; 145g x 14 pcs
 194,Smart Choice Black Tiger Shrimp HL & Tail On 31/40,smart choice 牌急凍去頭黑虎蝦,Seafood,Smart Choice Black Tiger Shrimp HL & Tail On 31/40 340G,smart choice 牌急凍去頭黑虎蝦,88 Supermarket,6.88,each,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
@@ -424,17 +422,18 @@
 294,Carnation Evaporated Milk,Carnation 淡奶,Canned & Jarred Goods,Carnation Evaporated Milk,Carnation 淡奶,Save-On-Foods,8.0,ea,2026-12-17 to 2026-12-26,
 295,Corned Beef (Canned),罐頭鹹牛肉,Canned & Jarred Goods,Hereford Corned Beef 340G,Hereford 罐頭鹹碎牛肉,88 Supermarket,4.48,each,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖 | reclassified per audit r22
 295,Corned Beef (Canned),罐頭鹹牛肉,Canned & Jarred Goods,San Miguel Purefoods Corned Beef 340G,San Miguel Purefoods 罐頭鹹碎牛肉,88 Supermarket,5.98,each,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用 | reclassified per audit r22
-296,Dole Pineapple Slices 398 mL,Dole 菠蘿,Canned & Jarred Goods,Dole Pineapple,Dole 菠蘿,Buy-Low Foods,2.27,ea,2026-12-17 to 2026-12-26,
-296,Dole Pineapple Slices 398 mL,Dole 菠蘿,Canned & Jarred Goods,Dole Pineapple,Dole 菠蘿,Save-On-Foods,5.0,ea,2026-12-17 to 2026-12-26,
-297,EAGLE COIN FRIED DACE WITH SALTED BLACK BEANS,鷹金錢豆豉鯪魚罐頭,Canned & Jarred Goods,EAGLE COIN FRIED DACE WITH SALTED BLACK BEANS 184g,鷹金錢豆豉鯪魚罐頭,Foody World 豐泰,2.5,each,2026-12-25 to 2026-12-31,2/$5.00
-298,Evaporated Milk,Carnation 花奶（淡奶）,Canned & Jarred Goods,Western Family Evaporated Milk,Western Family 淡奶,Save-On-Foods,4.0,ea,2026-12-17 to 2026-12-26,250g
-299,Faraon White Hominy Corn,Faraon 罐頭白粟米乾,Canned & Jarred Goods,Faraon White Hominy Corn 3.06KG,Faraon 罐頭白粟米乾,88 Supermarket,9.48,each,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
-300,Fermented Sweet Rice,甜酒釀,Canned & Jarred Goods,MiPoPo Fermented Glutinous Rice 900g,米婆婆甜香酒釀,New Pacific 東昇超市,4.99,each,2026-12-24 to 2026-12-28,reclassified per audit r22
-301,Indigo Organic Coconut Milk 400ML,INDIGO 罐裝有機椰奶,Canned & Jarred Goods,Indigo Organic Coconut Milk 400ML,INDIGO 罐裝有機椰奶,88 Supermarket,1.48,each,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
-302,Longevity Sweetened Condensed Milk 300ML,壽星公煉奶,Canned & Jarred Goods,Longevity Sweetened Condensed Milk 300ML,壽星公煉奶,88 Supermarket,3.88,each,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用
-303,Lotus Root Soup,蓮藕湯,Canned & Jarred Goods,Jianghua Hubei Lotus Root Soup 900G,江花牌湖北江花藕湯,88 Supermarket,1.98,each,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定 | reclassified per audit r22
-304,Maling Pork Luncheon Meat,梅林牌午餐肉,Canned & Jarred Goods,Maling Pork Luncheon Meat,梅林牌午餐肉,T&T 大統華,4.88,each,2026-12-25 to 2026-12-31,397g
-305,Mandarin Oranges,金山橙,Canned & Jarred Goods,Mandarin Oranges,金山橙,Buy-Low Foods,1.97,/lb,2026-12-17 to 2026-12-26,"China, 4.34/kg"
+296,Culinary Creamer (Shelf-Stable),淡奶,Canned & Jarred Goods,Angel All Purpose Creamer,,T&T 大統華,2.99,each,2026-12-25 to 2026-12-31,"2/$5.98 (or 3.35/ea), 370ml; Alberta stores only banner | reclassified per audit r22"
+296,Culinary Creamer (Shelf-Stable),淡奶,Canned & Jarred Goods,Angel All Purpose Creamer 370ML,Angel 多用造忌廉,88 Supermarket,2.48,each,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用 | reclassified per audit r22
+297,Dole Pineapple Slices 398 mL,Dole 菠蘿,Canned & Jarred Goods,Dole Pineapple,Dole 菠蘿,Buy-Low Foods,2.27,ea,2026-12-17 to 2026-12-26,
+297,Dole Pineapple Slices 398 mL,Dole 菠蘿,Canned & Jarred Goods,Dole Pineapple,Dole 菠蘿,Save-On-Foods,5.0,ea,2026-12-17 to 2026-12-26,
+298,EAGLE COIN FRIED DACE WITH SALTED BLACK BEANS,鷹金錢豆豉鯪魚罐頭,Canned & Jarred Goods,EAGLE COIN FRIED DACE WITH SALTED BLACK BEANS 184g,鷹金錢豆豉鯪魚罐頭,Foody World 豐泰,2.5,each,2026-12-25 to 2026-12-31,2/$5.00
+299,Evaporated Milk,Carnation 花奶（淡奶）,Canned & Jarred Goods,Western Family Evaporated Milk,Western Family 淡奶,Save-On-Foods,4.0,ea,2026-12-17 to 2026-12-26,250g
+300,Faraon White Hominy Corn,Faraon 罐頭白粟米乾,Canned & Jarred Goods,Faraon White Hominy Corn 3.06KG,Faraon 罐頭白粟米乾,88 Supermarket,9.48,each,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
+301,Fermented Sweet Rice,甜酒釀,Canned & Jarred Goods,MiPoPo Fermented Glutinous Rice 900g,米婆婆甜香酒釀,New Pacific 東昇超市,4.99,each,2026-12-24 to 2026-12-28,reclassified per audit r22
+302,Indigo Organic Coconut Milk 400ML,INDIGO 罐裝有機椰奶,Canned & Jarred Goods,Indigo Organic Coconut Milk 400ML,INDIGO 罐裝有機椰奶,88 Supermarket,1.48,each,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
+303,Longevity Sweetened Condensed Milk 300ML,壽星公煉奶,Canned & Jarred Goods,Longevity Sweetened Condensed Milk 300ML,壽星公煉奶,88 Supermarket,3.88,each,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用
+304,Lotus Root Soup,蓮藕湯,Canned & Jarred Goods,Jianghua Hubei Lotus Root Soup 900G,江花牌湖北江花藕湯,88 Supermarket,1.98,each,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定 | reclassified per audit r22
+305,Maling Pork Luncheon Meat,梅林牌午餐肉,Canned & Jarred Goods,Maling Pork Luncheon Meat,梅林牌午餐肉,T&T 大統華,4.88,each,2026-12-25 to 2026-12-31,397g
 306,New Choice Regular Chicken Broth,,Canned & Jarred Goods,New Choice Regular Chicken Broth,,T&T 大統華,1.6,each,2026-12-25 to 2026-12-31,"2/$3.20 (or 1.87/ea), 479g; Alberta stores only banner"
 307,Only Goodness Bone Broth,Only Goodness 骨湯,Canned & Jarred Goods,Only Goodness Bone Broth,Only Goodness 骨湯,Save-On-Foods,5.99,ea,2026-12-17 to 2026-12-26,
 308,Pacific Evaporated Milk 354ML,Pacific 淡奶,Canned & Jarred Goods,Pacific Evaporated Milk 354ML,Pacific 淡奶,88 Supermarket,2.78,each,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
@@ -456,128 +455,129 @@
 323,Dumpling & Spring Roll Wrappers,餃子皮／春卷皮,Baking Ingredients & Sugars,Dumpling Wrapper,,H-Mart 韓亞龍,2.98,each,2026-12-24 to 2026-12-30,310g | reclassified per audit r22
 323,Dumpling & Spring Roll Wrappers,餃子皮／春卷皮,Baking Ingredients & Sugars,"TYJ Spring Roll Pastry 6"" 400G",TYJ 第一家急凍春卷皮6寸,88 Supermarket,2.94,each,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用 | reclassified per audit r22
 324,Erawan Glutinous Rice Flour,三象牌水磨白糯米粉,Baking Ingredients & Sugars,Erawan Glutinous Rice Flour 400G,三象牌水磨白糯米粉,88 Supermarket,1.28,each,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用
-325,Full Fit Propolis Honey Overnight Mask,,Baking Ingredients & Sugars,Full Fit Propolis Honey Overnight Mask,,H-Mart 韓亞龍,16.98,each,2026-12-24 to 2026-12-30,60ml
-326,Instant Potatoes Mixes,即食薯蓉,Baking Ingredients & Sugars,Betty Crocker Instant Potatoes,Betty Crocker 即薯蓉,Buy-Low Foods,1.97,ea,2026-12-17 to 2026-12-26,141g or 215g
-326,Instant Potatoes Mixes,即食薯蓉,Baking Ingredients & Sugars,Idahoan Mashed Potatoes,Idahoan 薯蓉,Save-On-Foods,7.0,ea,2026-12-17 to 2026-12-26,226g
-327,Pearl Milling Company Pancake & Waffle Mix,Pearl Milling Company 班戟及窩夫粉,Baking Ingredients & Sugars,Pearl Milling Company Pancake & Waffle Mix,Pearl Milling Company 班戟及窩夫粉,Save-On-Foods,9.0,ea,2026-12-17 to 2026-12-26,905g or 710 mL
-328,Pie Shells,Western Family 批皮,Baking Ingredients & Sugars,Western Family Pie Shells,Western Family 批皮,Buy-Low Foods,2.97,ea,2026-12-17 to 2026-12-26,280g or 330g
-328,Pie Shells,Western Family 批皮,Baking Ingredients & Sugars,Western Family Pie Shells,Western Family 批皮,Save-On-Foods,7.0,ea,2026-12-17 to 2026-12-26,350g or 380g
-329,Plum Extract,梅精,Baking Ingredients & Sugars,Plum Extract,,H-Mart 韓亞龍,14.98,each,2026-12-24 to 2026-12-30,1000g | reclassified per audit r22
-330,Rice Syrup,,Baking Ingredients & Sugars,Rice Syrup,,H-Mart 韓亞龍,9.98,each,2026-12-24 to 2026-12-30,1.2kg
-331,Robin Hood Flour,Robin Hood 麵粉,Baking Ingredients & Sugars,Robin Hood Flour,Robin Hood 麵粉,Save-On-Foods,8.99,ea,2026-12-17 to 2026-12-26,5 kg
-332,Splenda Sweetener,Splenda 代糖,Baking Ingredients & Sugars,Splenda Sweetener,Splenda 代糖,Save-On-Foods,11.49,ea,2026-12-17 to 2026-12-26,
-333,Surasang Bread Crumbs,三進牌麵包糠,Baking Ingredients & Sugars,Surasang Bread Crumbs 500G,三進牌麵包糠,88 Supermarket,2.98,each,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
-334,Tempura / Pancake Mix (Assorted),,Baking Ingredients & Sugars,Tempura / Pancake Mix (Assorted),,H-Mart 韓亞龍,2.98,each,2026-12-24 to 2026-12-30,1kg; 2-week special Dec 24 - Jan 6
-335,Western Family Flour,Western Family 麵粉,Baking Ingredients & Sugars,Western Family Flour,Western Family 麵粉,Save-On-Foods,4.99,ea,2026-12-17 to 2026-12-26,
-336,Western Family Pancake Mix,Western Family 班戟粉,Baking Ingredients & Sugars,Western Family Pancake Mix,Western Family 班戟粉,Buy-Low Foods,3.47,ea,2026-12-17 to 2026-12-26,(905g) or Syrup (710 mL)
-337,Aming Shaoxing Cooking Wine 640ML,阿民紹興廚酒,"Cooking Oils, Cooking Wines & Vinegars",Aming Shaoxing Cooking Wine 640ML,阿民紹興廚酒,88 Supermarket,2.28,each,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
-338,Arowana Peanut Oil 900ml Golden Dragon,金龍魚純正花生油,"Cooking Oils, Cooking Wines & Vinegars",Arowana Peanut Oil 900ml Golden Dragon,金龍魚純正花生油,New Pacific 東昇超市,6.99,each,2026-12-24 to 2026-12-28,Chinese label printed at bottom of page 2; price on page 3
-339,Asian Family Pure Sesame Oil,純芝麻油,"Cooking Oils, Cooking Wines & Vinegars",Asian Family Pure Sesame Oil,純芝麻油,PriceSmart 佳廉,4.49,ea,2026-12-17 to 2026-12-26,210mL
-340,Cooking Wine Mirin,,"Cooking Oils, Cooking Wines & Vinegars",Cooking Wine Mirin,,H-Mart 韓亞龍,9.98,each,2026-12-24 to 2026-12-30,1L
-341,Cuihong Red Oil Mixed Ingredient,翠宏紅油拌菜料,"Cooking Oils, Cooking Wines & Vinegars",Cuihong Red Oil Mixed Ingredient,翠宏紅油拌菜料,T&T 大統華,9.97,each,2026-12-25 to 2026-12-31,750g
-342,Kadoya Sesame Oil,日本八幡麻油,"Cooking Oils, Cooking Wines & Vinegars",KADOYA PURE SESAME OIL 1.65L,日本八幡麻油,Foody World 豐泰,18.88,each,2026-12-25 to 2026-12-31,
-342,Kadoya Sesame Oil,日本八幡麻油,"Cooking Oils, Cooking Wines & Vinegars",Kadoya Sesame Oil,,H-Mart 韓亞龍,18.98,each,2026-12-24 to 2026-12-30,Members Only $18.98 (Special Price $19.98); 1.65L
-343,Red Label Taiwan Cooking Wine,台灣紅標米酒,"Cooking Oils, Cooking Wines & Vinegars",Red Label Taiwan Cooking Wine,台灣紅標米酒,T&T 大統華,3.47,each,2026-12-25 to 2026-12-31,600ml
-344,Bull Head BBQ Sauce,牛頭牌沙茶醬,"Sauces, Condiments & Dressings",Bull Head BBQ Sauce 737G,牛頭牌沙茶醬,88 Supermarket,10.98,each,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
-345,Chili Spread,辣椒醬,"Sauces, Condiments & Dressings",Western Family Signature Red Chili Spread,Western Family 招牌紅辣椒醬,Save-On-Foods,5.99,ea,2026-12-17 to 2026-12-26,300g or 250g | reclassified per audit r22
-346,Chubang Light Soy Sauce 500ml,chubang 鮮味生抽,"Sauces, Condiments & Dressings",Chubang Light Soy Sauce 500ml,chubang 鮮味生抽,New Pacific 東昇超市,1.5,each,2026-12-24 to 2026-12-28,"2 for $3.00; Chinese label at bottom of page 2, price on page 3"
-347,Chubang Premium Oyster Sauce,chubang 漁女蠔油,"Sauces, Condiments & Dressings",Chubang Premium Oyster Sauce 2.27kg,chubang 漁女蠔油,New Pacific 東昇超市,6.99,each,2026-12-24 to 2026-12-28,Chinese label printed at bottom of page 2; English name and price on page 3
-348,Classico Pasta Sauce,Classico 意粉醬,"Sauces, Condiments & Dressings",Classico Pasta Sauce,Classico 意粉醬,Save-On-Foods,10.0,ea,2026-12-17 to 2026-12-26,
-349,Datu Puti Value Pack Soy Sauce & Vinegar,Datu Puti 經清裝醬油+白醋,"Sauces, Condiments & Dressings",Datu Puti Value Pack Soy Sauce & Vinegar 2x1L,Datu Puti 經清裝醬油+白醋,88 Supermarket,5.18,each,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用
-350,Golden Buffalo Pure Sesame Paste,金牛原味芝麻醬,"Sauces, Condiments & Dressings",Golden Buffalo Pure Sesame Paste,金牛原味芝麻醬,PriceSmart 佳廉,5.49,ea,2026-12-17 to 2026-12-26,369g
-351,Haidilao Hot Pot Dipping Sauce (Original/Spicy),海底撈蘸料三連包(原味/香辣),"Sauces, Condiments & Dressings",Haidilao Hot Pot Dipping Sauce (Original/Spicy),海底撈蘸料三連包(原味/香辣),T&T 大統華,4.97,each,2026-12-25 to 2026-12-31,360g
-352,Hellmann's Mayonnaise,Hellmann's 蛋黃醬,"Sauces, Condiments & Dressings",Hellmann's Mayonnaise,Hellmann's 蛋黃醬,Save-On-Foods,6.0,ea,2026-12-17 to 2026-12-26,
-353,Hot Pepper Paste / Soybean Paste,,"Sauces, Condiments & Dressings",Hot Pepper Paste / Soybean Paste,,H-Mart 韓亞龍,7.98,each,2026-12-24 to 2026-12-30,500g / 480g
-354,Hummus,鷹嘴豆泥,"Sauces, Condiments & Dressings",Hummus,鷹嘴豆泥,Save-On-Foods,1.99,ea,2026-12-17 to 2026-12-26,
-355,Huy Fong Sriracha Chili Sauce 714ML,匯豐是拉差香甜辣椒醬,"Sauces, Condiments & Dressings",Huy Fong Sriracha Chili Sauce 714ML,匯豐是拉差香甜辣椒醬,88 Supermarket,5.98,each,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用
-356,Jif Peanut Butter,Jif 花生醬,"Sauces, Condiments & Dressings",Jif Peanut Butter,Jif 花生醬,Save-On-Foods,4.99,ea,2026-12-17 to 2026-12-26,1 kg or 500g
-357,KENKO SESAME DRESSING 500ml,日本金沙芝麻沙拉醬,"Sauces, Condiments & Dressings",KENKO SESAME DRESSING 500ml,日本金沙芝麻沙拉醬,Foody World 豐泰,6.88,each,2026-12-25 to 2026-12-31,
-358,Knorr Turkey Gravy Mix,Knorr 火雞肉汁粉,"Sauces, Condiments & Dressings",Knorr Turkey Gravy Mix,Knorr 火雞肉汁粉,Save-On-Foods,5.0,ea,2026-12-17 to 2026-12-26,30g or 26g
-359,Kraft Miracle Whip,Kraft Miracle Whip,"Sauces, Condiments & Dressings",Kraft Miracle Whip,Kraft Miracle Whip,Save-On-Foods,4.99,ea,2026-12-17 to 2026-12-26,
-360,Kraft Peanut Butter,Kraft 花生醬,"Sauces, Condiments & Dressings",Kraft Peanut Butter,Kraft 花生醬,Save-On-Foods,5.99,ea,2026-12-17 to 2026-12-26,1 kg or 725g
-361,Lee Kum Kee Less Sodium Soy Sauce,李錦記減鹽醬油,"Sauces, Condiments & Dressings",Lee Kum Kee Less Sodium Soy Sauce,李錦記減鹽醬油,T&T 大統華,4.97,each,2026-12-25 to 2026-12-31,500ml
-362,Lee Kum Kee Oyster Sauce Premium (Glass),Lee Kum Kee醇庄特級蠔油,"Sauces, Condiments & Dressings",Lee Kum Kee Oyster Sauce Premium (Glass) 510G,Lee Kum Kee醇庄特級蠔油,88 Supermarket,6.48,each,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
-363,Maggi Seasoning Soy Sauce Red Cap,麥極鮮醬油(紅蓋),"Sauces, Condiments & Dressings",Maggi Seasoning Soy Sauce Red Cap,麥極鮮醬油(紅蓋),PriceSmart 佳廉,9.99,ea,2026-12-17 to 2026-12-26,800mL
-364,McCormick Gourmet Dry Cooking Sauce,McCormick 高級烹調乾醬,"Sauces, Condiments & Dressings",McCormick Gourmet Dry Cooking Sauce,McCormick 高級烹調乾醬,Save-On-Foods,5.0,ea,2026-12-17 to 2026-12-26,
-365,Pasta Sauces,Western Family 意粉醬,"Sauces, Condiments & Dressings",Western Family Pasta Sauce,Western Family 意粉醬,Save-On-Foods,9.0,ea,2026-12-17 to 2026-12-26,
-366,Peanut Butter,Western Family 花生醬,"Sauces, Condiments & Dressings",Western Family Peanut Butter,Western Family 花生醬,Buy-Low Foods,3.97,ea,2026-12-17 to 2026-12-26,
-367,S&W Spaghetti Sauce (Sweet/Filipino Style),,"Sauces, Condiments & Dressings",S&W Spaghetti Sauce (Sweet/Filipino Style),,T&T 大統華,4.97,each,2026-12-25 to 2026-12-31,1kg; Alberta stores only banner
-368,Shirakiku Mayonnaise,白菊字日本美乃滋,"Sauces, Condiments & Dressings",Shirakiku Mayonnaise,白菊字日本美乃滋,T&T 大統華,9.47,each,2026-12-25 to 2026-12-31,1kg
-369,Smucker's Jam,Smucker's 果醬,"Sauces, Condiments & Dressings",Smucker's Jam,Smucker's 果醬,Save-On-Foods,5.99,ea,2026-12-17 to 2026-12-26,
-370,Squid Brand Fish Sauce,,"Sauces, Condiments & Dressings",Squid Brand Fish Sauce,,T&T 大統華,3.27,each,2026-12-25 to 2026-12-31,725ml; Alberta stores only banner
-371,Squid Fish Sauce Glass 725ML,魚鮮魚露(玻璃瓶),"Sauces, Condiments & Dressings",Squid Fish Sauce Glass 725ML,魚鮮魚露(玻璃瓶),88 Supermarket,2.88,each,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用
-372,Ssamjang,韓式蘸醬,"Sauces, Condiments & Dressings",Spicy Ssamjang For BBQ,,H-Mart 韓亞龍,5.98,each,2026-12-24 to 2026-12-30,450g | reclassified per audit r22
-373,TONG FA XIANG SESAME PASTE,同發祥芝麻醬,"Sauces, Condiments & Dressings",TONG FA XIANG SESAME PASTE 400g,同發祥芝麻醬,Foody World 豐泰,4.48,each,2026-12-25 to 2026-12-31,
-374,Tostitos Salsa,Tostitos 莎莎醬,"Sauces, Condiments & Dressings",Tostitos Salsa,Tostitos 莎莎醬,Save-On-Foods,4.99,ea,2026-12-17 to 2026-12-26,
-375,Traditional Soy Sauce,,"Sauces, Condiments & Dressings",Traditional Soy Sauce,,H-Mart 韓亞龍,8.98,each,2026-12-24 to 2026-12-30,930ml
-376,Tuna Extract,吞拿魚露,"Sauces, Condiments & Dressings",Tuna Extract,,H-Mart 韓亞龍,9.98,each,2026-12-24 to 2026-12-30,300ml | reclassified per audit r22
-377,UFC Banana Sauce Regular/Spicy,UFC 甜/辣香蕉醬,"Sauces, Condiments & Dressings",UFC Banana Sauce Regular/Spicy 550G,UFC 甜/辣香蕉醬,88 Supermarket,2.28,each,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用
-378,UFC Sweet Filipino Style Spaghetti Sauce,UFC Sweet Filipino Style 意粉醬,"Sauces, Condiments & Dressings",UFC Sweet Filipino Style Spaghetti Sauce,UFC Sweet Filipino Style 意粉醬,Save-On-Foods,5.99,ea,2026-12-17 to 2026-12-26,
-379,Western Family Cranberry Sauce or Jelly,Western Family 紅莓醬或啫喱,"Sauces, Condiments & Dressings",Western Family Cranberry Sauce or Jelly,Western Family 紅莓醬或啫喱,Save-On-Foods,5.0,ea,2026-12-17 to 2026-12-26,
-380,Western Family Dip,Western Family 頂,"Sauces, Condiments & Dressings",Western Family Dip,Western Family 頂,Save-On-Foods,3.49,ea,2026-12-17 to 2026-12-26,"350g, 225g"
-380,Western Family Dip,Western Family 頂,"Sauces, Condiments & Dressings",Western Family Signature Crab Dip,Western Family Signature 蟹肉醬,Save-On-Foods,13.99,ea,2026-12-17 to 2026-12-26,
-381,Western Family Pickles,Western Family 醃青瓜,"Sauces, Condiments & Dressings",Western Family Pickles,Western Family 醃青瓜,Buy-Low Foods,3.47,ea,2026-12-17 to 2026-12-26,
-381,Western Family Pickles,Western Family 醃青瓜,"Sauces, Condiments & Dressings",Western Family Pickles,Western Family 醃青瓜,Save-On-Foods,4.49,ea,2026-12-17 to 2026-12-26,
-382,Western Family Seafood Sauce,Western Family 海鮮醬,"Sauces, Condiments & Dressings",Western Family Seafood Sauce,Western Family 海鮮醬,Save-On-Foods,2.99,ea,2026-12-17 to 2026-12-26,
-383,Better Than Bouillon,濃縮高湯,Spices & Seasonings,Better Than Bouillon,濃縮高湯,Save-On-Foods,7.99,ea,2026-12-17 to 2026-12-26,227g
-384,Fried Onion,炸紅蔥頭,Spices & Seasonings,NT Dragon Fried Red Onion,,T&T 大統華,5.47,each,2026-12-25 to 2026-12-31,400g; Alberta stores only banner | reclassified per audit r22
-385,Golden 8 Veggie Mushroom Seasoning,Golden 8 素香菇調味料,Spices & Seasonings,Golden 8 Veggie Mushroom Seasoning 500G,Golden 8 素香菇調味料,88 Supermarket,5.28,each,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
-386,Herbs,Western Family 香草,Spices & Seasonings,Western Family Herbs,Western Family 香草,Buy-Low Foods,1.97,ea,2026-12-17 to 2026-12-26,20g
-386,Herbs,Western Family 香草,Spices & Seasonings,Western Family Herbs,Western Family 香草,Save-On-Foods,2.49,ea,2026-12-17 to 2026-12-26,
-387,Knorr Chicken Broth Mix,家樂雞粉,Spices & Seasonings,Knorr Chicken Broth Mix,家樂雞粉,T&T 大統華,8.97,each,2026-12-25 to 2026-12-31,1kg
-388,Knorr Concentrated Bouillon,Knorr 濃湯寶,Spices & Seasonings,Knorr Concentrated Bouillon,Knorr 濃湯寶,Save-On-Foods,5.99,ea,2026-12-17 to 2026-12-26,
-389,Miyasaka Awase Miso,宮坂混合味噌,Spices & Seasonings,Miyasaka Awase Miso,宮坂混合味噌,PriceSmart 佳廉,5.49,ea,2026-12-17 to 2026-12-26,500g
-390,ZHY CRAWFISH/DUCK STEW SEASONING MIX,周黑鴨小龍蝦/黑鴨煲調料,Spices & Seasonings,ZHY CRAWFISH/DUCK STEW SEASONING MIX 228g,周黑鴨小龍蝦/黑鴨煲調料,Foody World 豐泰,1.48,each,2026-12-25 to 2026-12-31,
-391,Bamboo Tree Fine Rice Vermicelli/Bánh PhỞ,竹樹牌超細越南米粉(濱海),"Grains, Rice & Pasta",Bamboo Tree Fine Rice Vermicelli/Bánh PhỞ 340G,竹樹牌超細越南米粉(濱海),88 Supermarket,1.98,each,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
-392,BUFFALO CHICKEN MAC & CHEESE,BUFFALO CHICKEN 芝士通心粉,"Grains, Rice & Pasta",BUFFALO CHICKEN MAC & CHEESE,BUFFALO CHICKEN 芝士通心粉,Save-On-Foods,7.49,ea,2026-12-17 to 2026-12-26,
-393,Bulacan Pancit Canton,Bulacan 非式炒麵,"Grains, Rice & Pasta",Bulacan Pancit Canton 454G,Bulacan 非式炒麵,88 Supermarket,3.88,each,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用
-394,Carmencita Paella Kit,Carmencita 西班牙燉飯套裝,"Grains, Rice & Pasta",Carmencita Paella Kit,Carmencita 西班牙燉飯套裝,Save-On-Foods,7.99,ea,2026-12-17 to 2026-12-26,265g
-395,Double Ram Australia Calrose Rice,澳洲雙羊牌百搭米王,"Grains, Rice & Pasta",Double Ram Australia Calrose Rice,澳洲雙羊牌百搭米王,PriceSmart 佳廉,14.99,ea,2026-12-17 to 2026-12-26,5kg
-396,Evergreen Rice Vermicelli Assorted,長青各款米粉/瀬粉,"Grains, Rice & Pasta",Evergreen Rice Vermicelli Assorted 300-400G,長青各款米粉/瀬粉,88 Supermarket,1.18,each,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用
-397,Fragrant Rice,香米,"Grains, Rice & Pasta",Fair Brand Jasmine Rice,阿姐靚米,T&T 大統華,27.99,each,2026-12-25 to 2026-12-31,20lb
-397,Fragrant Rice,香米,"Grains, Rice & Pasta",Geoland Jasmine Rice,海鷗香米,PriceSmart 佳廉,20.99,ea,2026-12-17 to 2026-12-26,8kg
-397,Fragrant Rice,香米,"Grains, Rice & Pasta",Ong Cua ST25 Premium Rice 10KG,Ong Cua ST25 高級香米10公斤,88 Supermarket,42.98,each,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
-398,Gontane Noodles,,"Grains, Rice & Pasta",Gontane Noodles,,H-Mart 韓亞龍,3.0,each,2026-12-24 to 2026-12-30,2 for $6.00; 458g
-399,HaoHuanLuo Spicy Rice Noodles Original,好歡螺螺螄粉,"Grains, Rice & Pasta",HaoHuanLuo Spicy Rice Noodles Original,好歡螺螺螄粉,PriceSmart 佳廉,7.0,ea,2026-12-17 to 2026-12-26,2 for 7.00; 400g
-400,HKY'S RICE SERIES,香港玉膳撈飯系列,"Grains, Rice & Pasta",HKY'S RICE SERIES 330g,香港玉膳撈飯系列,Foody World 豐泰,8.88,each,2026-12-25 to 2026-12-31,
-401,Hon's Chow Mein Noodles,hon's 全蛋炒麵,"Grains, Rice & Pasta",Hon's Chow Mein Noodles,hon's 全蛋炒麵,PriceSmart 佳廉,2.19,ea,2026-12-17 to 2026-12-26,454g
-402,Indomie Instant Noodles (Spk),營多撈面炒麵,"Grains, Rice & Pasta",Indomie Instant Noodles (Spk),營多撈面炒麵,T&T 大統華,3.25,each,2026-12-25 to 2026-12-31,"2/$6.50 (or 3.49/ea), 65g x 5"
-403,Instant Ramen,泡麵,"Grains, Rice & Pasta",Shin Ramyun (Meat in Broth) / Mapa Taryomyun / Potato Noodle Ramyun,,H-Mart 韓亞龍,3.33,each,2026-12-24 to 2026-12-30,Mix & Match 3 for $10.00; 120g x 8 / 100g x 4 | reclassified per audit r22
-404,J-Basket Fz Japanese-Style Sanuki Udon,J-BASKET 急凍讚岐烏冬,"Grains, Rice & Pasta",J-Basket Fz Japanese-Style Sanuki Udon 1.25Kg,J-BASKET 急凍讚岐烏冬,88 Supermarket,3.98,each,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
-405,Knorr Sidekicks,Knorr 伴飯,"Grains, Rice & Pasta",Knorr Sidekicks,Knorr 伴飯,Save-On-Foods,7.0,ea,2026-12-17 to 2026-12-26,136g or 40g
-406,Kyong Gi Rice,,"Grains, Rice & Pasta",Kyong Gi Rice,,H-Mart 韓亞龍,14.98,each,2026-12-24 to 2026-12-30,12 x 3 lb; Limit 2
-407,Kyong Gi Rice Everyday,,"Grains, Rice & Pasta",Kyong Gi Rice Everyday,,H-Mart 韓亞龍,32.98,each,2026-12-24 to 2026-12-30,40 lb bag; Limit 2
-408,Liviva Keto Fettuccine,Liviva 生酮闊條麵,"Grains, Rice & Pasta",Liviva Keto Fettuccine,Liviva 生酮闊條麵,Save-On-Foods,3.99,ea,2026-12-17 to 2026-12-26,223g
-409,LTC SWEET POTATO VERMICELLI,臻品紅薯粉條,"Grains, Rice & Pasta",LTC SWEET POTATO VERMICELLI 908g,臻品紅薯粉條,Foody World 豐泰,5.48,each,2026-12-25 to 2026-12-31,
-410,Master Kong Instant Noodle,康師傅速食麵,"Grains, Rice & Pasta",Master Kong Instant Noodle,康師傅速食麵,T&T 大統華,4.0,each,2026-12-25 to 2026-12-31,"2/$8 (or 4.99/ea), 98g x 5+117g x 5"
-411,Nissin Bowl Noodles Sesame Oil Flavour,出前一丁碗麵麻油味,"Grains, Rice & Pasta",Nissin Bowl Noodles Sesame Oil Flavour,出前一丁碗麵麻油味,PriceSmart 佳廉,3.29,ea,2026-12-17 to 2026-12-26,110g
-412,Ottogi Cheese Ramen 4 Pack,不倒翁起司拉麵,"Grains, Rice & Pasta",Ottogi Cheese Ramen 4 Pack,不倒翁起司拉麵,PriceSmart 佳廉,7.99,ea,2026-12-17 to 2026-12-26,4X111g
-413,Potato Starch Noodles,馬鈴薯澱粉粉絲,"Grains, Rice & Pasta",Potato Starch Noodles,,H-Mart 韓亞龍,4.98,each,2026-12-24 to 2026-12-30,1.3 lb
-414,Qiaofu Dayuan Wuchang Rice,喬府大院紅金五常大米,"Grains, Rice & Pasta",Qiaofu Dayuan Wuchang Rice 5kg,喬府大院紅金五常大米,New Pacific 東昇超市,19.99,each,2026-12-24 to 2026-12-28,
-415,Sato Menke Kiri Mochi,Sato 日式切年餅,"Grains, Rice & Pasta",Sato Menke Kiri Mochi 400g,Sato 日式切年餅,New Pacific 東昇超市,6.99,each,2026-12-24 to 2026-12-28,
-416,Square Rice / Sushi Rice,雪花Select壽司米,"Grains, Rice & Pasta",Sekka Select Medium Grain Rice,雪花Select壽司米,T&T 大統華,32.99,each,2026-12-25 to 2026-12-31,40lb
-416,Square Rice / Sushi Rice,雪花Select壽司米,"Grains, Rice & Pasta",Square Rice / Sushi Rice,,H-Mart 韓亞龍,6.98,each,2026-12-24 to 2026-12-30,2.2kg
-417,Sun Shine Rice Vermicelli,旭日爽滑快熟河粉王,"Grains, Rice & Pasta",Sun Shine Rice Vermicelli 200G,旭日爽滑快熟河粉王,88 Supermarket,1.18,each,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
-418,Sweet Rice (Raw Bag),糯米（生）,"Grains, Rice & Pasta",Heiwa Sweet Rice Short Grain 4LB,平和園糯米4磅,88 Supermarket,5.28,each,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用 | reclassified per audit r22
-419,Taian FZ Sanuki Udon,大安急凍讚岐烏冬,"Grains, Rice & Pasta",Taian FZ Sanuki Udon 1.15KG/5X230G,大安急凍讚岐烏冬,88 Supermarket,3.58,each,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
-420,Trudel Udon Noodle,Trudel鮮烏冬,"Grains, Rice & Pasta",Trudel Udon Noodle,Trudel鮮烏冬,T&T 大統華,2.94,each,2026-12-25 to 2026-12-31,"2/$5.88 (or 3.38/ea), 800g"
-421,Vifon Instant Rice Noodle (Beef/Chicken),,"Grains, Rice & Pasta",Vifon Instant Rice Noodle (Beef/Chicken),,T&T 大統華,5.49,each,2026-12-25 to 2026-12-31,65g x 5; Alberta stores only banner
-422,WINGS CHINESE STYLE NOODLES,永興隆一家麵,"Grains, Rice & Pasta",WINGS CHINESE STYLE NOODLES 1.4kg,永興隆一家麵,Foody World 豐泰,6.49,each,2026-12-25 to 2026-12-31,
-423,Appetizers,歡樂小菜拼盤(5格),"Chinese BBQ, Bao & Deli",Cold Appetizer 5 Items Platter,歡樂小菜拼盤(5格),T&T 大統華,14.5,each,2026-11-13 to 2026-12-26,/400g; T&T Kitchen Winter Joy; 11/13-12/26; BC & Alberta stores only (except Surrey store)
-424,BBQ 2 Items ( BBQ Pork + Soy Sauce Chicken Half),燒臘雙拚,"Chinese BBQ, Bao & Deli",BBQ 2 Items (1 LB BBQ Pork + Soy Sauce Chicken Half),燒臘雙拚,T&T 大統華,18.0,each,2026-11-13 to 2026-12-26,/Ea; +蜜汁叉燒1磅 +豉油雞半隻; T&T Kitchen Winter Joy; 11/13-12/26; BC & Alberta stores only (except Surrey store)
-425,BBQ Duck,燒鴨,"Chinese BBQ, Bao & Deli",BBQ DUCK(WHOLE),燒鴨 (整隻),Foody World 豐泰,34.99,each,2026-12-25 to 2026-12-31,reclassified per audit r22
-425,BBQ Duck,燒鴨,"Chinese BBQ, Bao & Deli",BBQ Duck-Whole,掛爐燒鴨(全隻),New Pacific 東昇超市,39.99,each,2026-12-24 to 2026-12-28,reclassified per audit r22
-426,Braised Beef Ribs,燒汁牛排骨,"Chinese BBQ, Bao & Deli",Braised Beef Ribs,燒汁牛排骨,PriceSmart 佳廉,42.88,ea,2026-12-17 to 2026-12-26,
-427,BRAISED SPICY DUCK TONGUE,湘川辣鹵鴨舌,"Chinese BBQ, Bao & Deli",BRAISED SPICY DUCK TONGUE 180g,湘川辣鹵鴨舌,Foody World 豐泰,13.99,each,2026-12-25 to 2026-12-31,經理特價 MANAGE SPECIAL
-428,BRAISED SPICY DUCK WINGS,湘川辣鹵鴨翅,"Chinese BBQ, Bao & Deli",BRAISED SPICY DUCK WINGS 180g,湘川辣鹵鴨翅,Foody World 豐泰,7.99,each,2026-12-25 to 2026-12-31,經理特價 MANAGE SPECIAL
-429,BRAISED SPICY PORK EARS,湘川辣鹵豬耳,"Chinese BBQ, Bao & Deli",BRAISED SPICY PORK EARS 260g,湘川辣鹵豬耳,Foody World 豐泰,7.99,each,2026-12-25 to 2026-12-31,廠總價 BLOWOUT PRICE
-430,Cajun Style Pork Ribs,奧爾良烤排骨,"Chinese BBQ, Bao & Deli",Cajun Style Pork Ribs,奧爾良烤排骨,T&T 大統華,10.99,/lb,2026-11-13 to 2026-12-26,/Lb; T&T Kitchen Winter Joy; 11/13-12/26; BC & Alberta stores only (except Surrey store)
-431,char siu (bbq pork),叉燒,"Chinese BBQ, Bao & Deli",BBQ Pork,BBQ叉燒,PriceSmart 佳廉,12.98,lb,2026-12-17 to 2026-12-26,
-431,char siu (bbq pork),叉燒,"Chinese BBQ, Bao & Deli",BBQ Pork Rib,BBQ燒排骨,New Pacific 東昇超市,12.99,/lb,2026-12-24 to 2026-12-28,
-432,Chef Shuo Beef/Lamb Offal Soup,郭生說招牌牛雜湯/羊雜湯,"Chinese BBQ, Bao & Deli",Chef Shuo Beef/Lamb Offal Soup,郭生說招牌牛雜湯/羊雜湯,T&T 大統華,8.97,each,2026-12-25 to 2026-12-31,454g
-433,Chicken Legs,奧爾良烤雞腿,"Chinese BBQ, Bao & Deli",Cajun Style Chicken Legs,奧爾良烤雞腿,T&T 大統華,6.99,/lb,2026-11-13 to 2026-12-26,/Lb; T&T Kitchen Winter Joy; 11/13-12/26; BC & Alberta stores only (except Surrey store)
-434,Chicken Wings,奧爾良烤雞翅,"Chinese BBQ, Bao & Deli",Cajun Style Chicken Wings,奧爾良烤雞翅,T&T 大統華,8.5,/lb,2026-11-13 to 2026-12-26,/Lb; T&T Kitchen Winter Joy; 11/13-12/26; BC & Alberta stores only (except Surrey store)
-435,Cooked Chicken,白切雞,"Chinese BBQ, Bao & Deli",Cooked Free Range Chicken-Whole,貴妃走地雞(全隻),New Pacific 東昇超市,29.99,each,2026-12-24 to 2026-12-28,reclassified per audit r22
+325,Instant Potatoes Mixes,即食薯蓉,Baking Ingredients & Sugars,Betty Crocker Instant Potatoes,Betty Crocker 即薯蓉,Buy-Low Foods,1.97,ea,2026-12-17 to 2026-12-26,141g or 215g
+325,Instant Potatoes Mixes,即食薯蓉,Baking Ingredients & Sugars,Idahoan Mashed Potatoes,Idahoan 薯蓉,Save-On-Foods,7.0,ea,2026-12-17 to 2026-12-26,226g
+326,Pearl Milling Company Pancake & Waffle Mix,Pearl Milling Company 班戟及窩夫粉,Baking Ingredients & Sugars,Pearl Milling Company Pancake & Waffle Mix,Pearl Milling Company 班戟及窩夫粉,Save-On-Foods,9.0,ea,2026-12-17 to 2026-12-26,905g or 710 mL
+327,Pie Shells,Western Family 批皮,Baking Ingredients & Sugars,Western Family Pie Shells,Western Family 批皮,Buy-Low Foods,2.97,ea,2026-12-17 to 2026-12-26,280g or 330g
+327,Pie Shells,Western Family 批皮,Baking Ingredients & Sugars,Western Family Pie Shells,Western Family 批皮,Save-On-Foods,7.0,ea,2026-12-17 to 2026-12-26,350g or 380g
+328,Plum Extract,梅精,Baking Ingredients & Sugars,Plum Extract,,H-Mart 韓亞龍,14.98,each,2026-12-24 to 2026-12-30,1000g | reclassified per audit r22
+329,Rice Syrup,,Baking Ingredients & Sugars,Rice Syrup,,H-Mart 韓亞龍,9.98,each,2026-12-24 to 2026-12-30,1.2kg
+330,Robin Hood Flour,Robin Hood 麵粉,Baking Ingredients & Sugars,Robin Hood Flour,Robin Hood 麵粉,Save-On-Foods,8.99,ea,2026-12-17 to 2026-12-26,5 kg
+331,Splenda Sweetener,Splenda 代糖,Baking Ingredients & Sugars,Splenda Sweetener,Splenda 代糖,Save-On-Foods,11.49,ea,2026-12-17 to 2026-12-26,
+332,Surasang Bread Crumbs,三進牌麵包糠,Baking Ingredients & Sugars,Surasang Bread Crumbs 500G,三進牌麵包糠,88 Supermarket,2.98,each,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
+333,Tempura / Pancake Mix (Assorted),,Baking Ingredients & Sugars,Tempura / Pancake Mix (Assorted),,H-Mart 韓亞龍,2.98,each,2026-12-24 to 2026-12-30,1kg; 2-week special Dec 24 - Jan 6
+334,Western Family Flour,Western Family 麵粉,Baking Ingredients & Sugars,Western Family Flour,Western Family 麵粉,Save-On-Foods,4.99,ea,2026-12-17 to 2026-12-26,
+335,Western Family Pancake Mix,Western Family 班戟粉,Baking Ingredients & Sugars,Western Family Pancake Mix,Western Family 班戟粉,Buy-Low Foods,3.47,ea,2026-12-17 to 2026-12-26,(905g) or Syrup (710 mL)
+336,Aming Shaoxing Cooking Wine 640ML,阿民紹興廚酒,"Cooking Oils, Cooking Wines & Vinegars",Aming Shaoxing Cooking Wine 640ML,阿民紹興廚酒,88 Supermarket,2.28,each,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
+337,Arowana Peanut Oil 900ml Golden Dragon,金龍魚純正花生油,"Cooking Oils, Cooking Wines & Vinegars",Arowana Peanut Oil 900ml Golden Dragon,金龍魚純正花生油,New Pacific 東昇超市,6.99,each,2026-12-24 to 2026-12-28,Chinese label printed at bottom of page 2; price on page 3
+338,Asian Family Pure Sesame Oil,純芝麻油,"Cooking Oils, Cooking Wines & Vinegars",Asian Family Pure Sesame Oil,純芝麻油,PriceSmart 佳廉,4.49,ea,2026-12-17 to 2026-12-26,210mL
+339,Cooking Wine Mirin,,"Cooking Oils, Cooking Wines & Vinegars",Cooking Wine Mirin,,H-Mart 韓亞龍,9.98,each,2026-12-24 to 2026-12-30,1L
+340,Cuihong Red Oil Mixed Ingredient,翠宏紅油拌菜料,"Cooking Oils, Cooking Wines & Vinegars",Cuihong Red Oil Mixed Ingredient,翠宏紅油拌菜料,T&T 大統華,9.97,each,2026-12-25 to 2026-12-31,750g
+341,Kadoya Sesame Oil,日本八幡麻油,"Cooking Oils, Cooking Wines & Vinegars",KADOYA PURE SESAME OIL 1.65L,日本八幡麻油,Foody World 豐泰,18.88,each,2026-12-25 to 2026-12-31,
+341,Kadoya Sesame Oil,日本八幡麻油,"Cooking Oils, Cooking Wines & Vinegars",Kadoya Sesame Oil,,H-Mart 韓亞龍,18.98,each,2026-12-24 to 2026-12-30,Members Only $18.98 (Special Price $19.98); 1.65L
+342,Red Label Taiwan Cooking Wine,台灣紅標米酒,"Cooking Oils, Cooking Wines & Vinegars",Red Label Taiwan Cooking Wine,台灣紅標米酒,T&T 大統華,3.47,each,2026-12-25 to 2026-12-31,600ml
+343,Bull Head BBQ Sauce,牛頭牌沙茶醬,"Sauces, Condiments & Dressings",Bull Head BBQ Sauce 737G,牛頭牌沙茶醬,88 Supermarket,10.98,each,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
+344,Chili Spread,辣椒醬,"Sauces, Condiments & Dressings",Western Family Signature Red Chili Spread,Western Family 招牌紅辣椒醬,Save-On-Foods,5.99,ea,2026-12-17 to 2026-12-26,300g or 250g | reclassified per audit r22
+345,Chubang Light Soy Sauce 500ml,chubang 鮮味生抽,"Sauces, Condiments & Dressings",Chubang Light Soy Sauce 500ml,chubang 鮮味生抽,New Pacific 東昇超市,1.5,each,2026-12-24 to 2026-12-28,"2 for $3.00; Chinese label at bottom of page 2, price on page 3"
+346,Chubang Premium Oyster Sauce,chubang 漁女蠔油,"Sauces, Condiments & Dressings",Chubang Premium Oyster Sauce 2.27kg,chubang 漁女蠔油,New Pacific 東昇超市,6.99,each,2026-12-24 to 2026-12-28,Chinese label printed at bottom of page 2; English name and price on page 3
+347,Classico Pasta Sauce,Classico 意粉醬,"Sauces, Condiments & Dressings",Classico Pasta Sauce,Classico 意粉醬,Save-On-Foods,10.0,ea,2026-12-17 to 2026-12-26,
+348,Datu Puti Value Pack Soy Sauce & Vinegar,Datu Puti 經清裝醬油+白醋,"Sauces, Condiments & Dressings",Datu Puti Value Pack Soy Sauce & Vinegar 2x1L,Datu Puti 經清裝醬油+白醋,88 Supermarket,5.18,each,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用
+349,Golden Buffalo Pure Sesame Paste,金牛原味芝麻醬,"Sauces, Condiments & Dressings",Golden Buffalo Pure Sesame Paste,金牛原味芝麻醬,PriceSmart 佳廉,5.49,ea,2026-12-17 to 2026-12-26,369g
+350,Haidilao Hot Pot Dipping Sauce (Original/Spicy),海底撈蘸料三連包(原味/香辣),"Sauces, Condiments & Dressings",Haidilao Hot Pot Dipping Sauce (Original/Spicy),海底撈蘸料三連包(原味/香辣),T&T 大統華,4.97,each,2026-12-25 to 2026-12-31,360g
+351,Hellmann's Mayonnaise,Hellmann's 蛋黃醬,"Sauces, Condiments & Dressings",Hellmann's Mayonnaise,Hellmann's 蛋黃醬,Save-On-Foods,6.0,ea,2026-12-17 to 2026-12-26,
+352,Hot Pepper Paste / Soybean Paste,,"Sauces, Condiments & Dressings",Hot Pepper Paste / Soybean Paste,,H-Mart 韓亞龍,7.98,each,2026-12-24 to 2026-12-30,500g / 480g
+353,Hummus,鷹嘴豆泥,"Sauces, Condiments & Dressings",Hummus,鷹嘴豆泥,Save-On-Foods,1.99,ea,2026-12-17 to 2026-12-26,
+354,Huy Fong Sriracha Chili Sauce 714ML,匯豐是拉差香甜辣椒醬,"Sauces, Condiments & Dressings",Huy Fong Sriracha Chili Sauce 714ML,匯豐是拉差香甜辣椒醬,88 Supermarket,5.98,each,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用
+355,Jif Peanut Butter,Jif 花生醬,"Sauces, Condiments & Dressings",Jif Peanut Butter,Jif 花生醬,Save-On-Foods,4.99,ea,2026-12-17 to 2026-12-26,1 kg or 500g
+356,KENKO SESAME DRESSING 500ml,日本金沙芝麻沙拉醬,"Sauces, Condiments & Dressings",KENKO SESAME DRESSING 500ml,日本金沙芝麻沙拉醬,Foody World 豐泰,6.88,each,2026-12-25 to 2026-12-31,
+357,Knorr Turkey Gravy Mix,Knorr 火雞肉汁粉,"Sauces, Condiments & Dressings",Knorr Turkey Gravy Mix,Knorr 火雞肉汁粉,Save-On-Foods,5.0,ea,2026-12-17 to 2026-12-26,30g or 26g
+358,Kraft Miracle Whip,Kraft Miracle Whip,"Sauces, Condiments & Dressings",Kraft Miracle Whip,Kraft Miracle Whip,Save-On-Foods,4.99,ea,2026-12-17 to 2026-12-26,
+359,Kraft Peanut Butter,Kraft 花生醬,"Sauces, Condiments & Dressings",Kraft Peanut Butter,Kraft 花生醬,Save-On-Foods,5.99,ea,2026-12-17 to 2026-12-26,1 kg or 725g
+360,Lee Kum Kee Less Sodium Soy Sauce,李錦記減鹽醬油,"Sauces, Condiments & Dressings",Lee Kum Kee Less Sodium Soy Sauce,李錦記減鹽醬油,T&T 大統華,4.97,each,2026-12-25 to 2026-12-31,500ml
+361,Lee Kum Kee Oyster Sauce Premium (Glass),Lee Kum Kee醇庄特級蠔油,"Sauces, Condiments & Dressings",Lee Kum Kee Oyster Sauce Premium (Glass) 510G,Lee Kum Kee醇庄特級蠔油,88 Supermarket,6.48,each,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
+362,Maggi Seasoning Soy Sauce Red Cap,麥極鮮醬油(紅蓋),"Sauces, Condiments & Dressings",Maggi Seasoning Soy Sauce Red Cap,麥極鮮醬油(紅蓋),PriceSmart 佳廉,9.99,ea,2026-12-17 to 2026-12-26,800mL
+363,McCormick Gourmet Dry Cooking Sauce,McCormick 高級烹調乾醬,"Sauces, Condiments & Dressings",McCormick Gourmet Dry Cooking Sauce,McCormick 高級烹調乾醬,Save-On-Foods,5.0,ea,2026-12-17 to 2026-12-26,
+364,Pasta Sauces,Western Family 意粉醬,"Sauces, Condiments & Dressings",Western Family Pasta Sauce,Western Family 意粉醬,Save-On-Foods,9.0,ea,2026-12-17 to 2026-12-26,
+365,Peanut Butter,Western Family 花生醬,"Sauces, Condiments & Dressings",Western Family Peanut Butter,Western Family 花生醬,Buy-Low Foods,3.97,ea,2026-12-17 to 2026-12-26,
+366,S&W Spaghetti Sauce (Sweet/Filipino Style),,"Sauces, Condiments & Dressings",S&W Spaghetti Sauce (Sweet/Filipino Style),,T&T 大統華,4.97,each,2026-12-25 to 2026-12-31,1kg; Alberta stores only banner
+367,Shirakiku Mayonnaise,白菊字日本美乃滋,"Sauces, Condiments & Dressings",Shirakiku Mayonnaise,白菊字日本美乃滋,T&T 大統華,9.47,each,2026-12-25 to 2026-12-31,1kg
+368,Smucker's Jam,Smucker's 果醬,"Sauces, Condiments & Dressings",Smucker's Jam,Smucker's 果醬,Save-On-Foods,5.99,ea,2026-12-17 to 2026-12-26,
+369,Squid Brand Fish Sauce,,"Sauces, Condiments & Dressings",Squid Brand Fish Sauce,,T&T 大統華,3.27,each,2026-12-25 to 2026-12-31,725ml; Alberta stores only banner
+370,Squid Fish Sauce Glass 725ML,魚鮮魚露(玻璃瓶),"Sauces, Condiments & Dressings",Squid Fish Sauce Glass 725ML,魚鮮魚露(玻璃瓶),88 Supermarket,2.88,each,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用
+371,Ssamjang,韓式蘸醬,"Sauces, Condiments & Dressings",Spicy Ssamjang For BBQ,,H-Mart 韓亞龍,5.98,each,2026-12-24 to 2026-12-30,450g | reclassified per audit r22
+372,TONG FA XIANG SESAME PASTE,同發祥芝麻醬,"Sauces, Condiments & Dressings",TONG FA XIANG SESAME PASTE 400g,同發祥芝麻醬,Foody World 豐泰,4.48,each,2026-12-25 to 2026-12-31,
+373,Tostitos Salsa,Tostitos 莎莎醬,"Sauces, Condiments & Dressings",Tostitos Salsa,Tostitos 莎莎醬,Save-On-Foods,4.99,ea,2026-12-17 to 2026-12-26,
+374,Traditional Soy Sauce,,"Sauces, Condiments & Dressings",Traditional Soy Sauce,,H-Mart 韓亞龍,8.98,each,2026-12-24 to 2026-12-30,930ml
+375,Tuna Extract,吞拿魚露,"Sauces, Condiments & Dressings",Tuna Extract,,H-Mart 韓亞龍,9.98,each,2026-12-24 to 2026-12-30,300ml | reclassified per audit r22
+376,UFC Banana Sauce Regular/Spicy,UFC 甜/辣香蕉醬,"Sauces, Condiments & Dressings",UFC Banana Sauce Regular/Spicy 550G,UFC 甜/辣香蕉醬,88 Supermarket,2.28,each,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用
+377,UFC Sweet Filipino Style Spaghetti Sauce,UFC Sweet Filipino Style 意粉醬,"Sauces, Condiments & Dressings",UFC Sweet Filipino Style Spaghetti Sauce,UFC Sweet Filipino Style 意粉醬,Save-On-Foods,5.99,ea,2026-12-17 to 2026-12-26,
+378,Western Family Cranberry Sauce or Jelly,Western Family 紅莓醬或啫喱,"Sauces, Condiments & Dressings",Western Family Cranberry Sauce or Jelly,Western Family 紅莓醬或啫喱,Save-On-Foods,5.0,ea,2026-12-17 to 2026-12-26,
+379,Western Family Dip,Western Family 頂,"Sauces, Condiments & Dressings",Western Family Dip,Western Family 頂,Save-On-Foods,3.49,ea,2026-12-17 to 2026-12-26,"350g, 225g"
+379,Western Family Dip,Western Family 頂,"Sauces, Condiments & Dressings",Western Family Signature Crab Dip,Western Family Signature 蟹肉醬,Save-On-Foods,13.99,ea,2026-12-17 to 2026-12-26,
+380,Western Family Pickles,Western Family 醃青瓜,"Sauces, Condiments & Dressings",Western Family Pickles,Western Family 醃青瓜,Buy-Low Foods,3.47,ea,2026-12-17 to 2026-12-26,
+380,Western Family Pickles,Western Family 醃青瓜,"Sauces, Condiments & Dressings",Western Family Pickles,Western Family 醃青瓜,Save-On-Foods,4.49,ea,2026-12-17 to 2026-12-26,
+381,Western Family Seafood Sauce,Western Family 海鮮醬,"Sauces, Condiments & Dressings",Western Family Seafood Sauce,Western Family 海鮮醬,Save-On-Foods,2.99,ea,2026-12-17 to 2026-12-26,
+382,Better Than Bouillon,濃縮高湯,Spices & Seasonings,Better Than Bouillon,濃縮高湯,Save-On-Foods,7.99,ea,2026-12-17 to 2026-12-26,227g
+383,Fried Onion,炸紅蔥頭,Spices & Seasonings,NT Dragon Fried Red Onion,,T&T 大統華,5.47,each,2026-12-25 to 2026-12-31,400g; Alberta stores only banner | reclassified per audit r22
+384,Golden 8 Veggie Mushroom Seasoning,Golden 8 素香菇調味料,Spices & Seasonings,Golden 8 Veggie Mushroom Seasoning 500G,Golden 8 素香菇調味料,88 Supermarket,5.28,each,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
+385,Herbs,Western Family 香草,Spices & Seasonings,Western Family Herbs,Western Family 香草,Buy-Low Foods,1.97,ea,2026-12-17 to 2026-12-26,20g
+385,Herbs,Western Family 香草,Spices & Seasonings,Western Family Herbs,Western Family 香草,Save-On-Foods,2.49,ea,2026-12-17 to 2026-12-26,
+386,Knorr Chicken Broth Mix,家樂雞粉,Spices & Seasonings,Knorr Chicken Broth Mix,家樂雞粉,T&T 大統華,8.97,each,2026-12-25 to 2026-12-31,1kg
+387,Knorr Concentrated Bouillon,Knorr 濃湯寶,Spices & Seasonings,Knorr Concentrated Bouillon,Knorr 濃湯寶,Save-On-Foods,5.99,ea,2026-12-17 to 2026-12-26,
+388,Miyasaka Awase Miso,宮坂混合味噌,Spices & Seasonings,Miyasaka Awase Miso,宮坂混合味噌,PriceSmart 佳廉,5.49,ea,2026-12-17 to 2026-12-26,500g
+389,ZHY CRAWFISH/DUCK STEW SEASONING MIX,周黑鴨小龍蝦/黑鴨煲調料,Spices & Seasonings,ZHY CRAWFISH/DUCK STEW SEASONING MIX 228g,周黑鴨小龍蝦/黑鴨煲調料,Foody World 豐泰,1.48,each,2026-12-25 to 2026-12-31,
+390,Bamboo Tree Fine Rice Vermicelli/Bánh PhỞ,竹樹牌超細越南米粉(濱海),"Grains, Rice & Pasta",Bamboo Tree Fine Rice Vermicelli/Bánh PhỞ 340G,竹樹牌超細越南米粉(濱海),88 Supermarket,1.98,each,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
+391,BUFFALO CHICKEN MAC & CHEESE,BUFFALO CHICKEN 芝士通心粉,"Grains, Rice & Pasta",BUFFALO CHICKEN MAC & CHEESE,BUFFALO CHICKEN 芝士通心粉,Save-On-Foods,7.49,ea,2026-12-17 to 2026-12-26,
+392,Bulacan Pancit Canton,Bulacan 非式炒麵,"Grains, Rice & Pasta",Bulacan Pancit Canton 454G,Bulacan 非式炒麵,88 Supermarket,3.88,each,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用
+393,Carmencita Paella Kit,Carmencita 西班牙燉飯套裝,"Grains, Rice & Pasta",Carmencita Paella Kit,Carmencita 西班牙燉飯套裝,Save-On-Foods,7.99,ea,2026-12-17 to 2026-12-26,265g
+394,Double Ram Australia Calrose Rice,澳洲雙羊牌百搭米王,"Grains, Rice & Pasta",Double Ram Australia Calrose Rice,澳洲雙羊牌百搭米王,PriceSmart 佳廉,14.99,ea,2026-12-17 to 2026-12-26,5kg
+395,Evergreen Rice Vermicelli Assorted,長青各款米粉/瀬粉,"Grains, Rice & Pasta",Evergreen Rice Vermicelli Assorted 300-400G,長青各款米粉/瀬粉,88 Supermarket,1.18,each,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用
+396,Fragrant Rice,香米,"Grains, Rice & Pasta",Fair Brand Jasmine Rice,阿姐靚米,T&T 大統華,27.99,each,2026-12-25 to 2026-12-31,20lb
+396,Fragrant Rice,香米,"Grains, Rice & Pasta",Geoland Jasmine Rice,海鷗香米,PriceSmart 佳廉,20.99,ea,2026-12-17 to 2026-12-26,8kg
+396,Fragrant Rice,香米,"Grains, Rice & Pasta",Ong Cua ST25 Premium Rice 10KG,Ong Cua ST25 高級香米10公斤,88 Supermarket,42.98,each,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
+397,Gontane Noodles,,"Grains, Rice & Pasta",Gontane Noodles,,H-Mart 韓亞龍,3.0,each,2026-12-24 to 2026-12-30,2 for $6.00; 458g
+398,HaoHuanLuo Spicy Rice Noodles Original,好歡螺螺螄粉,"Grains, Rice & Pasta",HaoHuanLuo Spicy Rice Noodles Original,好歡螺螺螄粉,PriceSmart 佳廉,7.0,ea,2026-12-17 to 2026-12-26,2 for 7.00; 400g
+399,HKY'S RICE SERIES,香港玉膳撈飯系列,"Grains, Rice & Pasta",HKY'S RICE SERIES 330g,香港玉膳撈飯系列,Foody World 豐泰,8.88,each,2026-12-25 to 2026-12-31,
+400,Hon's Chow Mein Noodles,hon's 全蛋炒麵,"Grains, Rice & Pasta",Hon's Chow Mein Noodles,hon's 全蛋炒麵,PriceSmart 佳廉,2.19,ea,2026-12-17 to 2026-12-26,454g
+401,Indomie Instant Noodles (Spk),營多撈面炒麵,"Grains, Rice & Pasta",Indomie Instant Noodles (Spk),營多撈面炒麵,T&T 大統華,3.25,each,2026-12-25 to 2026-12-31,"2/$6.50 (or 3.49/ea), 65g x 5"
+402,Instant Ramen,泡麵,"Grains, Rice & Pasta",Nongshim Noodle-Shrimp 5x120g,Nongshim麵-鮮蝦,New Pacific 東昇超市,2.99,each,2026-12-24 to 2026-12-28,reclassified per audit r22
+402,Instant Ramen,泡麵,"Grains, Rice & Pasta",Shin Ramyun (Meat in Broth) / Mapa Taryomyun / Potato Noodle Ramyun,,H-Mart 韓亞龍,3.33,each,2026-12-24 to 2026-12-30,Mix & Match 3 for $10.00; 120g x 8 / 100g x 4 | reclassified per audit r22
+403,J-Basket Fz Japanese-Style Sanuki Udon,J-BASKET 急凍讚岐烏冬,"Grains, Rice & Pasta",J-Basket Fz Japanese-Style Sanuki Udon 1.25Kg,J-BASKET 急凍讚岐烏冬,88 Supermarket,3.98,each,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
+404,Knorr Sidekicks,Knorr 伴飯,"Grains, Rice & Pasta",Knorr Sidekicks,Knorr 伴飯,Save-On-Foods,7.0,ea,2026-12-17 to 2026-12-26,136g or 40g
+405,Kyong Gi Rice,,"Grains, Rice & Pasta",Kyong Gi Rice,,H-Mart 韓亞龍,14.98,each,2026-12-24 to 2026-12-30,12 x 3 lb; Limit 2
+406,Kyong Gi Rice Everyday,,"Grains, Rice & Pasta",Kyong Gi Rice Everyday,,H-Mart 韓亞龍,32.98,each,2026-12-24 to 2026-12-30,40 lb bag; Limit 2
+407,Liviva Keto Fettuccine,Liviva 生酮闊條麵,"Grains, Rice & Pasta",Liviva Keto Fettuccine,Liviva 生酮闊條麵,Save-On-Foods,3.99,ea,2026-12-17 to 2026-12-26,223g
+408,LTC SWEET POTATO VERMICELLI,臻品紅薯粉條,"Grains, Rice & Pasta",LTC SWEET POTATO VERMICELLI 908g,臻品紅薯粉條,Foody World 豐泰,5.48,each,2026-12-25 to 2026-12-31,
+409,Master Kong Instant Noodle,康師傅速食麵,"Grains, Rice & Pasta",Master Kong Instant Noodle,康師傅速食麵,T&T 大統華,4.0,each,2026-12-25 to 2026-12-31,"2/$8 (or 4.99/ea), 98g x 5+117g x 5"
+410,Nissin Bowl Noodles Sesame Oil Flavour,出前一丁碗麵麻油味,"Grains, Rice & Pasta",Nissin Bowl Noodles Sesame Oil Flavour,出前一丁碗麵麻油味,PriceSmart 佳廉,3.29,ea,2026-12-17 to 2026-12-26,110g
+411,Ottogi Cheese Ramen 4 Pack,不倒翁起司拉麵,"Grains, Rice & Pasta",Ottogi Cheese Ramen 4 Pack,不倒翁起司拉麵,PriceSmart 佳廉,7.99,ea,2026-12-17 to 2026-12-26,4X111g
+412,Potato Starch Noodles,馬鈴薯澱粉粉絲,"Grains, Rice & Pasta",Potato Starch Noodles,,H-Mart 韓亞龍,4.98,each,2026-12-24 to 2026-12-30,1.3 lb
+413,Qiaofu Dayuan Wuchang Rice,喬府大院紅金五常大米,"Grains, Rice & Pasta",Qiaofu Dayuan Wuchang Rice 5kg,喬府大院紅金五常大米,New Pacific 東昇超市,19.99,each,2026-12-24 to 2026-12-28,
+414,Sato Menke Kiri Mochi,Sato 日式切年餅,"Grains, Rice & Pasta",Sato Menke Kiri Mochi 400g,Sato 日式切年餅,New Pacific 東昇超市,6.99,each,2026-12-24 to 2026-12-28,
+415,Square Rice / Sushi Rice,雪花Select壽司米,"Grains, Rice & Pasta",Sekka Select Medium Grain Rice,雪花Select壽司米,T&T 大統華,32.99,each,2026-12-25 to 2026-12-31,40lb
+415,Square Rice / Sushi Rice,雪花Select壽司米,"Grains, Rice & Pasta",Square Rice / Sushi Rice,,H-Mart 韓亞龍,6.98,each,2026-12-24 to 2026-12-30,2.2kg
+416,Sun Shine Rice Vermicelli,旭日爽滑快熟河粉王,"Grains, Rice & Pasta",Sun Shine Rice Vermicelli 200G,旭日爽滑快熟河粉王,88 Supermarket,1.18,each,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
+417,Sweet Rice (Raw Bag),糯米（生）,"Grains, Rice & Pasta",Heiwa Sweet Rice Short Grain 4LB,平和園糯米4磅,88 Supermarket,5.28,each,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用 | reclassified per audit r22
+418,Taian FZ Sanuki Udon,大安急凍讚岐烏冬,"Grains, Rice & Pasta",Taian FZ Sanuki Udon 1.15KG/5X230G,大安急凍讚岐烏冬,88 Supermarket,3.58,each,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
+419,Trudel Udon Noodle,Trudel鮮烏冬,"Grains, Rice & Pasta",Trudel Udon Noodle,Trudel鮮烏冬,T&T 大統華,2.94,each,2026-12-25 to 2026-12-31,"2/$5.88 (or 3.38/ea), 800g"
+420,Vifon Instant Rice Noodle (Beef/Chicken),,"Grains, Rice & Pasta",Vifon Instant Rice Noodle (Beef/Chicken),,T&T 大統華,5.49,each,2026-12-25 to 2026-12-31,65g x 5; Alberta stores only banner
+421,WINGS CHINESE STYLE NOODLES,永興隆一家麵,"Grains, Rice & Pasta",WINGS CHINESE STYLE NOODLES 1.4kg,永興隆一家麵,Foody World 豐泰,6.49,each,2026-12-25 to 2026-12-31,
+422,Appetizers,歡樂小菜拼盤(5格),"Chinese BBQ, Bao & Deli",Cold Appetizer 5 Items Platter,歡樂小菜拼盤(5格),T&T 大統華,14.5,each,2026-11-13 to 2026-12-26,/400g; T&T Kitchen Winter Joy; 11/13-12/26; BC & Alberta stores only (except Surrey store)
+423,BBQ 2 Items ( BBQ Pork + Soy Sauce Chicken Half),燒臘雙拚,"Chinese BBQ, Bao & Deli",BBQ 2 Items (1 LB BBQ Pork + Soy Sauce Chicken Half),燒臘雙拚,T&T 大統華,18.0,each,2026-11-13 to 2026-12-26,/Ea; +蜜汁叉燒1磅 +豉油雞半隻; T&T Kitchen Winter Joy; 11/13-12/26; BC & Alberta stores only (except Surrey store)
+424,BBQ Duck,燒鴨,"Chinese BBQ, Bao & Deli",BBQ DUCK(WHOLE),燒鴨 (整隻),Foody World 豐泰,34.99,each,2026-12-25 to 2026-12-31,reclassified per audit r22
+424,BBQ Duck,燒鴨,"Chinese BBQ, Bao & Deli",BBQ Duck-Whole,掛爐燒鴨(全隻),New Pacific 東昇超市,39.99,each,2026-12-24 to 2026-12-28,reclassified per audit r22
+425,Braised Beef Ribs,燒汁牛排骨,"Chinese BBQ, Bao & Deli",Braised Beef Ribs,燒汁牛排骨,PriceSmart 佳廉,42.88,ea,2026-12-17 to 2026-12-26,
+426,BRAISED SPICY DUCK TONGUE,湘川辣鹵鴨舌,"Chinese BBQ, Bao & Deli",BRAISED SPICY DUCK TONGUE 180g,湘川辣鹵鴨舌,Foody World 豐泰,13.99,each,2026-12-25 to 2026-12-31,經理特價 MANAGE SPECIAL
+427,BRAISED SPICY DUCK WINGS,湘川辣鹵鴨翅,"Chinese BBQ, Bao & Deli",BRAISED SPICY DUCK WINGS 180g,湘川辣鹵鴨翅,Foody World 豐泰,7.99,each,2026-12-25 to 2026-12-31,經理特價 MANAGE SPECIAL
+428,BRAISED SPICY PORK EARS,湘川辣鹵豬耳,"Chinese BBQ, Bao & Deli",BRAISED SPICY PORK EARS 260g,湘川辣鹵豬耳,Foody World 豐泰,7.99,each,2026-12-25 to 2026-12-31,廠總價 BLOWOUT PRICE
+429,Cajun Style Pork Ribs,奧爾良烤排骨,"Chinese BBQ, Bao & Deli",Cajun Style Pork Ribs,奧爾良烤排骨,T&T 大統華,10.99,/lb,2026-11-13 to 2026-12-26,/Lb; T&T Kitchen Winter Joy; 11/13-12/26; BC & Alberta stores only (except Surrey store)
+430,char siu (bbq pork),叉燒,"Chinese BBQ, Bao & Deli",BBQ Pork,BBQ叉燒,PriceSmart 佳廉,12.98,lb,2026-12-17 to 2026-12-26,
+430,char siu (bbq pork),叉燒,"Chinese BBQ, Bao & Deli",BBQ Pork Rib,BBQ燒排骨,New Pacific 東昇超市,12.99,/lb,2026-12-24 to 2026-12-28,
+431,Chef Shuo Beef/Lamb Offal Soup,郭生說招牌牛雜湯/羊雜湯,"Chinese BBQ, Bao & Deli",Chef Shuo Beef/Lamb Offal Soup,郭生說招牌牛雜湯/羊雜湯,T&T 大統華,8.97,each,2026-12-25 to 2026-12-31,454g
+432,Chicken Legs,奧爾良烤雞腿,"Chinese BBQ, Bao & Deli",Cajun Style Chicken Legs,奧爾良烤雞腿,T&T 大統華,6.99,/lb,2026-11-13 to 2026-12-26,/Lb; T&T Kitchen Winter Joy; 11/13-12/26; BC & Alberta stores only (except Surrey store)
+433,Chicken Wings,奧爾良烤雞翅,"Chinese BBQ, Bao & Deli",Cajun Style Chicken Wings,奧爾良烤雞翅,T&T 大統華,8.5,/lb,2026-11-13 to 2026-12-26,/Lb; T&T Kitchen Winter Joy; 11/13-12/26; BC & Alberta stores only (except Surrey store)
+434,Cooked Chicken,白切雞,"Chinese BBQ, Bao & Deli",Cooked Free Range Chicken-Whole,貴妃走地雞(全隻),New Pacific 東昇超市,29.99,each,2026-12-24 to 2026-12-28,reclassified per audit r22
+435,Creamy Garlic Lobster Noodles,蒜香龍蝦伊麵,"Chinese BBQ, Bao & Deli",Creamy Garlic Lobster Noodles,蒜香龍蝦伊麵,T&T 大統華,38.99,each,2026-11-13 to 2026-12-26,1300g; NEW 新商品; T&T Kitchen Winter Joy; 11/13-12/26; BC & Alberta stores only (except Surrey store)
 436,Dim Sum Three Item,三款點心,"Chinese BBQ, Bao & Deli",Dim Sum Three Item,三款點心,PriceSmart 佳廉,16.38,pack,2026-12-17 to 2026-12-26,
 437,GARLIC SAUCE PORK SLICES,蒜泥白肉,"Chinese BBQ, Bao & Deli",GARLIC SAUCE PORK SLICES 260g,蒜泥白肉,Foody World 豐泰,9.99,each,2026-12-25 to 2026-12-31,經理特價 MANAGE SPECIAL
 438,Golden Salted Egg Yolk Prawns,金沙蝦球,"Chinese BBQ, Bao & Deli",Golden Salted Egg Yolk Prawns,金沙蝦球,PriceSmart 佳廉,58.88,ea,2026-12-17 to 2026-12-26,
@@ -593,6 +593,7 @@
 447,Premium Combo,豪華組合,"Chinese BBQ, Bao & Deli",Premium Combo 豪華組合,豪華組合,T&T 大統華,188.0,each,2026-11-13 to 2026-12-26,"/Set; Serves 6-8 適合6-8人享用; incl. stuffed turkey, holiday sushi party tray, cold appetizer 6 items platter, Christmas wreath prawn salad, Japanese style cheesecake + 1 bottle fruit soda drink; T&T Kitchen Winter Joy; 11/13-12/26; BC & Alberta stores only (except Surrey store)"
 448,Rice / Noodle,熟食派對盤-各款飯麵,"Chinese BBQ, Bao & Deli",Rice / Noodle,熟食派對盤-各款飯麵,PriceSmart 佳廉,39.88,ea,2026-12-17 to 2026-12-26,Hot Food Party Tray
 449,Roasted Chicken,燒雞,"Chinese BBQ, Bao & Deli",Roasted Papa Chicken Lemongrass,,T&T 大統華,15.0,each,2026-12-25 to 2026-12-31,/each; Alberta stores only banner | reclassified per audit r22
+449,Roasted Chicken,燒雞,"Chinese BBQ, Bao & Deli",Roasted Pappa Chicken Lemongrass,香茅趴趴烤雞,T&T 大統華,15.0,each,2026-12-25 to 2026-12-31,/each; Except Summit Store 該店除外 | reclassified per audit r22
 450,Roasted Turkey,焗火雞,"Chinese BBQ, Bao & Deli",Roasted Turkey,焗火雞,PriceSmart 佳廉,78.88,ea,2026-12-17 to 2026-12-26,
 451,Salted Duck,鹽水鴨,"Chinese BBQ, Bao & Deli",Watson Nanjing Style Salted Young Duck,輝生南京鹽水鴨,T&T 大統華,8.97,each,2026-12-25 to 2026-12-31,450g | reclassified per audit r22
 452,Salted Pork Rice Dumpling (Cold),上海鮮肉粽(冷),"Chinese BBQ, Bao & Deli",Salted Pork Rice Dumpling (Cold),上海鮮肉粽(冷),T&T 大統華,8.99,each,2026-12-25 to 2026-12-31,"/pack, 250g x 2pcs"
@@ -623,8 +624,8 @@
 475,Oshi Sushi Party Tray,炙燒壽司派對拼盤,Prepared Meals & Sides,Oshi Sushi Party Tray,炙燒壽司派對拼盤,PriceSmart 佳廉,29.88,ea,2026-12-17 to 2026-12-26,16 pcs
 476,PARTY TRAY D,壽司拼盤D,Prepared Meals & Sides,PARTY TRAY D,壽司拼盤D,Foody World 豐泰,29.99,each,2026-12-25 to 2026-12-31,廠總價 BLOWOUT PRICE
 477,Prawns & Fresh Fruit Salad,大蝦鮮果沙拉,Prepared Meals & Sides,Prawns & Fresh Fruit Salad,大蝦鮮果沙拉,PriceSmart 佳廉,38.88,ea,2026-12-17 to 2026-12-26,
-478,Puff & Fruit Tart Party Tray,節慶泡芙果塔拼盤,Prepared Meals & Sides,Puff & Fruit Tart Party Tray,節慶泡芙果塔拼盤,T&T 大統華,18.48,each,2026-12-25 to 2026-12-31,"2/$36.95 (or 18.95/box), 500g"
-479,Sandwiches,節慶三明治派對拼盤,Prepared Meals & Sides,Holiday Sandwich Party Tray,節慶三明治派對拼盤,T&T 大統華,22.99,each,2026-12-01 to 2026-12-25,700g; NEW 新商品; T&T Bakery Winter Joy; 12/1-12/25; BC & Alberta stores only
+478,Prepared Entrée,冷藏即食主菜,Prepared Meals & Sides,Olymel EntrÃ©e,Olymel 燒雞,Save-On-Foods,9.99,ea,2026-12-17 to 2026-12-26,400g | reclassified per audit r22
+479,Puff & Fruit Tart Party Tray,節慶泡芙果塔拼盤,Prepared Meals & Sides,Puff & Fruit Tart Party Tray,節慶泡芙果塔拼盤,T&T 大統華,18.48,each,2026-12-25 to 2026-12-31,"2/$36.95 (or 18.95/box), 500g"
 480,Seafood Roll,海鮮卷,Prepared Meals & Sides,Spicy Assorted Seafood Roll,香辣海鮮卷,T&T 大統華,5.99,each,2026-12-25 to 2026-12-31,"/box, 220g; Surrey分店除外 | reclassified per audit r22"
 481,Smoked Duck Breast,,Prepared Meals & Sides,Smoked Duck Breast,,H-Mart 韓亞龍,6.98,each,2026-12-24 to 2026-12-30,680g (40g x 17 pieces)
 482,Spaghetti with Seafood,白汁海鮮焗意粉,Prepared Meals & Sides,Spaghetti with Seafood,白汁海鮮焗意粉,PriceSmart 佳廉,32.88,ea,2026-12-17 to 2026-12-26,
@@ -639,301 +640,289 @@
 491,Anko Dorayaki,,Bakery & Bread,Anko Dorayaki,,H-Mart 韓亞龍,4.98,each,2026-12-24 to 2026-12-30,470g
 492,Artisan Potato Bread,Artisan 薯仔麵包,Bakery & Bread,Artisan Potato Bread,Artisan 薯仔麵包,Save-On-Foods,3.99,ea,2026-12-17 to 2026-12-26,420g or 530g
 493,Baked Tapioca Pudding,西米焗布甸,Bakery & Bread,Baked Tapioca Pudding,西米焗布甸,PriceSmart 佳廉,13.88,ea,2026-12-17 to 2026-12-26,
-494,Banana Chocolate Caramel Mousse Cake,香蕉巧克力焦糖蛋糕,Bakery & Bread,Banana Chocolate Caramel Mousse Cake,香蕉巧克力焦糖蛋糕,T&T 大統華,45.0,each,2026-12-01 to 2026-12-25,1000g; NEW 新商品; T&T Bakery Winter Joy; 12/1-12/25; BC & Alberta stores only
-495,Basque Cheesecake 4in,巴斯克蛋糕4寸,Bakery & Bread,4in Basque Cheesecake (Ube/Thai Tea),4寸巴斯克蛋糕(紫薯/泰茶),T&T 大統華,6.99,each,2026-12-01 to 2026-12-25,250g; NEW 新商品; T&T Bakery Winter Joy; 12/1-12/25; BC & Alberta stores only
-496,Buenas Tipas Hopia (Mung Bean/Ube),,Bakery & Bread,Buenas Tipas Hopia (Mung Bean/Ube),,T&T 大統華,4.97,each,2026-12-25 to 2026-12-31,10 x 120g; Alberta stores only banner
-497,Buns,薯仔布里歐麵包,Bakery & Bread,Potato Brioche Buns,薯仔布里歐麵包,Save-On-Foods,3.99,ea,2026-12-17 to 2026-12-26,590g
-498,Cakes,冬季雜莓忌廉蛋糕,Bakery & Bread,Winter Berry Chantilly Cake,冬季雜莓忌廉蛋糕,Save-On-Foods,29.99,ea,2026-12-17 to 2026-12-26,1.36 kg
-499,CHESTNUT CREAM SWISS ROLL,栗香奶油卷,Bakery & Bread,CHESTNUT CREAM SWISS ROLL,栗香奶油卷,Foody World 豐泰,6.99,each,2026-12-25 to 2026-12-31,
-500,Christmas Cake,聖誕蛋糕,Bakery & Bread,Christmas Cake - Chocolate,,H-Mart 韓亞龍,47.0,each,2026-12-24 to 2026-12-30,reclassified per audit r22
-500,Christmas Cake,聖誕蛋糕,Bakery & Bread,Christmas Cake - Red Velvet,,H-Mart 韓亞龍,45.0,each,2026-12-24 to 2026-12-30,reclassified per audit r22
-500,Christmas Cake,聖誕蛋糕,Bakery & Bread,Christmas Cake - Ruby Strawberry,,H-Mart 韓亞龍,40.0,each,2026-12-24 to 2026-12-30,reclassified per audit r22
-501,Cinnamon Buns,玉桂卷,Bakery & Bread,Cinnamon Buns,玉桂卷,Save-On-Foods,5.99,ea,2026-12-17 to 2026-12-26,
-502,Coconut Purple Rice Mochi Bread,椰香紫米麻糬小麥包,Bakery & Bread,Coconut Purple Rice Mochi Bread,椰香紫米麻糬小麥包,T&T 大統華,5.99,each,2026-12-01 to 2026-12-25,350g; NEW 新商品; T&T Bakery Winter Joy; 12/1-12/25; BC & Alberta stores only
-503,Colombin French Pie Cookie Selection,日本精選法式派綜合組,Bakery & Bread,Colombin French Pie Cookie Selection,日本精選法式派綜合組,PriceSmart 佳廉,18.99,ea,2026-12-17 to 2026-12-26,129g
-504,Country Harvest Bread,Country Harvest 麵包,Bakery & Bread,Country Harvest Bread,Country Harvest 麵包,Save-On-Foods,2.99,ea,2026-12-17 to 2026-12-26,600g
-505,DELUXE CROISSANT & WRAP PLATTER,豪華牛角包及卷餅拼盤,Bakery & Bread,DELUXE CROISSANT & WRAP PLATTER,豪華牛角包及卷餅拼盤,Save-On-Foods,69.99,ea,2026-12-17 to 2026-12-26,
-506,DESSERT SQUARE TRAY,甜品方盤,Bakery & Bread,DESSERT SQUARE TRAY,甜品方盤,Save-On-Foods,38.99,ea,2026-12-17 to 2026-12-26,
-507,Dijon Egg Yolk Bun,點匠奶黃鹹蛋包,Bakery & Bread,Dijon Egg Yolk Bun,點匠奶黃鹹蛋包,PriceSmart 佳廉,7.29,ea,2026-12-17 to 2026-12-26,380g
-508,Dinner Buns,Dinner包,Bakery & Bread,Dinner Buns,Dinner包,Save-On-Foods,3.49,ea,2026-12-17 to 2026-12-26,
-509,dinner rolls/crustini buns,餐包,Bakery & Bread,Butterflake Rolls,牛油餐包,Save-On-Foods,3.49,ea,2026-12-17 to 2026-12-26,
-509,dinner rolls/crustini buns,餐包,Bakery & Bread,Dinner Rolls,餐包,Buy-Low Foods,4.97,ea,2026-12-17 to 2026-12-26,
-509,dinner rolls/crustini buns,餐包,Bakery & Bread,King's Hawaiian Sweet Rolls,King's Hawaiian 甜餐包,Buy-Low Foods,3.97,ea,2026-12-17 to 2026-12-26,
-510,Durian Pastry,港式榴槤酥,Bakery & Bread,Hong Kong Style Durian Pastry,港式榴槤酥,T&T 大統華,7.5,each,2026-12-25 to 2026-12-31,"/box, 30g x 6 | reclassified per audit r22"
-511,English Muffins,Western Family 英式鬆餅,Bakery & Bread,Western Family English Muffins,Western Family 英式鬆餅,Buy-Low Foods,1.97,ea,2026-12-17 to 2026-12-26,360 g
-511,English Muffins,Western Family 英式鬆餅,Bakery & Bread,Western Family English Muffins,Western Family 英式鬆餅,Save-On-Foods,2.99,ea,2026-12-17 to 2026-12-26,
-512,Everything Bagels,Western Family 什錦包達,Bakery & Bread,Western Family Everything Bagels,Western Family 什錦包達,Save-On-Foods,3.49,ea,2026-12-17 to 2026-12-26,
-513,Furlani Garlic Toast Parmesan/Texas,Furlani 德州蒜蓉包士 蒜蓉/巴馬臣芝士味,Bakery & Bread,Furlani Garlic Toast Parmesan/Texas 638G,Furlani 德州蒜蓉包士 蒜蓉/巴馬臣芝士味,88 Supermarket,5.28,each,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
-514,Garlic Baguette,蒜香法國麵包,Bakery & Bread,Western Family Garlic Baguette,Western Family 蒜蓉法包,Buy-Low Foods,2.97,ea,2026-12-17 to 2026-12-26,
-515,"Goldilocks Cheese Loaf 8""",Goldilocks 芝士餐包8寸,Bakery & Bread,"Goldilocks Cheese Loaf 8"" 420G",Goldilocks 芝士餐包8寸,88 Supermarket,6.98,each,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
-516,Kimberley's Frosted Cookies or Cupcakes,Kimberley's 糖霜曲奇或杯子蛋糕,Bakery & Bread,Kimberley's Frosted Cookies or Cupcakes,Kimberley's 糖霜曲奇或杯子蛋糕,Buy-Low Foods,3.97,ea,2026-12-17 to 2026-12-26,284g or 383g
-517,Kitagawa Glazed Mochi Donut (Matcha/Chocolate),北村渡輝甜甜圈(抹茶/巧克力),Bakery & Bread,Kitagawa Glazed Mochi Donut (Matcha/Chocolate),北村渡輝甜甜圈(抹茶/巧克力),T&T 大統華,14.88,each,2026-12-25 to 2026-12-31,336g/ 400g
-518,Mango Mousse Cake,冰雪麋鹿芒果慕斯蛋糕,Bakery & Bread,Mango Mousse Cake,冰雪麋鹿芒果慕斯蛋糕,T&T 大統華,45.0,each,2026-12-01 to 2026-12-25,750g; T&T Bakery Winter Joy; 12/1-12/25; BC & Alberta stores only
-519,Mango Pudding & Chestnut Cartoon cake,芒果布丁栗子卡通蛋糕,Bakery & Bread,Lychee Pudding and Blueberry Cartoon Cake,荔枝布丁藍莓卡通蛋糕,PriceSmart 佳廉,28.99,ea,2026-12-17 to 2026-12-26,regular $34.99
-519,Mango Pudding & Chestnut Cartoon cake,芒果布丁栗子卡通蛋糕,Bakery & Bread,Mango Pudding & Chestnut Cartoon cake,Mango布丁栗子卡通蛋糕,PriceSmart 佳廉,28.99,ea,2026-12-17 to 2026-12-26,
-519,Mango Pudding & Chestnut Cartoon cake,芒果布丁栗子卡通蛋糕,Bakery & Bread,Mango Pudding and Chestnut Cartoon Cake,Mango布丁栗子卡通蛋糕,PriceSmart 佳廉,28.99,ea,2026-12-17 to 2026-12-26,regular $34.99
-520,Matcha Cream Cake,抹茶雪山蛋糕,Bakery & Bread,Matcha Cream Cake,抹茶雪山蛋糕,T&T 大統華,22.99,each,2026-12-01 to 2026-12-25,410g; T&T Bakery Winter Joy; 12/1-12/25; BC & Alberta stores only
-521,Mei Yee Swiss Roll Assorted,美怡各款瑞士卷,Bakery & Bread,Mei Yee Swiss Roll Assorted,美怡各款瑞士卷,88 Supermarket,4.48,each,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
-522,Mousse Cakes,Tuxedo Truffle 朱古力慕絲蛋糕,Bakery & Bread,Tuxedo Truffle Mousse Cake,Tuxedo Truffle 朱古力慕絲蛋糕,Save-On-Foods,12.99,ea,2026-12-17 to 2026-12-26,590g or 650g
-523,Muffins,香蕉朱古力粒鬆餅,Bakery & Bread,Banana Chocolate Chunk Muffins,香蕉朱古力粒鬆餅,Save-On-Foods,4.99,ea,2026-12-17 to 2026-12-26,540g
-524,pandesal (sweet bun),菲律賓餐包,Bakery & Bread,Aling Mary's Pandesal 780G,Aling Mary's 菲律賓餐包,88 Supermarket,5.48,each,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用
-524,pandesal (sweet bun),菲律賓餐包,Bakery & Bread,Pandesal (Sweet Bun),,T&T 大統華,6.5,each,2026-12-25 to 2026-12-31,/pack; Alberta stores only banner
-525,Portuguese Egg Tart,葡式蛋撻,Bakery & Bread,Portuguese Egg Tart,葡式蛋撻,T&T 大統華,7.0,each,2026-12-25 to 2026-12-31,"/box, 490g"
-526,Pumpkin Pie,南瓜批,Bakery & Bread,Pumpkin Pie,南瓜批,Buy-Low Foods,4.97,ea,2026-12-17 to 2026-12-26,
-526,Pumpkin Pie,南瓜批,Bakery & Bread,Signature Pumpkin Pie,南瓜批,Save-On-Foods,7.99,ea,2026-12-17 to 2026-12-26,750g
-527,Raisin Bread,提子方包,Bakery & Bread,Raisin Bread,提子方包,PriceSmart 佳廉,2.99,ea,2026-12-17 to 2026-12-26,450g
-528,Santa Fruit Cake,聖誕老人水果蛋糕,Bakery & Bread,Santa Fruit Cake,聖誕老人水果蛋糕,T&T 大統華,30.0,each,2026-12-01 to 2026-12-25,750g; T&T Bakery Winter Joy; 12/1-12/25; BC & Alberta stores only
-529,Scones,檸檬紅莓鬆餅,Bakery & Bread,Lemon Cranberry Scones,檸檬紅莓鬆餅,Save-On-Foods,4.99,ea,2026-12-17 to 2026-12-26,
-530,Strawberry Cream Roll,草莓奶油卷,Bakery & Bread,Strawberry Cream Roll,鮮草莓生乳卷,T&T 大統華,13.95,each,2026-12-25 to 2026-12-31,"/box, 400g | reclassified per audit r22"
-531,Sundar by Western Family Mini Naan Bites,Western Family 迷你印度烤餅,Bakery & Bread,Sundar by Western Family Mini Naan Bites,Western Family 迷你印度烤餅,Save-On-Foods,2.49,ea,2026-12-17 to 2026-12-26,450g
-532,Swirl Cube XL,旋風立方特大裝,Bakery & Bread,Swirl Cube XL,旋風立方特大裝,Save-On-Foods,9.99,ea,2026-12-17 to 2026-12-26,
-533,TARO PASTRY,芋頭酥,Bakery & Bread,TARO PASTRY 460g,芋頭酥,Foody World 豐泰,11.99,each,2026-12-25 to 2026-12-31,
-534,taro/red bean/walnut buns,芋泥包／紅豆包／核桃紅豆包,Bakery & Bread,Japanese Red Bean,日式紅豆包,PriceSmart 佳廉,1.99,ea,2026-12-17 to 2026-12-26,94g
-534,taro/red bean/walnut buns,芋泥包／紅豆包／核桃紅豆包,Bakery & Bread,Red Bean Coconut Bread,紅豆椰絲吐司,T&T 大統華,3.5,each,2026-12-25 to 2026-12-31,"2/$7 (or 3.75/pack), 300g"
-534,taro/red bean/walnut buns,芋泥包／紅豆包／核桃紅豆包,Bakery & Bread,Red Bean Fish Shaped Bread,,H-Mart 韓亞龍,9.98,each,2026-12-24 to 2026-12-30,700g
-535,Thai Milk Tea Mousse Cake,泰國奶茶慕斯蛋糕,Bakery & Bread,Thai Milk Tea Mousse Cake,泰式奶茶慕斯蛋糕,T&T 大統華,45.0,each,2026-12-01 to 2026-12-25,950g; NEW 新商品; T&T Bakery Winter Joy; 12/1-12/25; BC & Alberta stores only
-536,Ube Basque Cheesecake (8in),紫薯巴斯克蛋糕(8寸),Bakery & Bread,8in Ube Basque Cheesecake,8寸紫薯巴斯克蛋糕,T&T 大統華,55.0,each,2026-12-01 to 2026-12-25,1200g; NEW 新商品; T&T Bakery Winter Joy; 12/1-12/25; BC & Alberta stores only
-537,Ube Mini Puff Pastry,紫薯一口酥,Bakery & Bread,Ube Mini Puff Pastry,紫薯一口酥,T&T 大統華,5.99,each,2026-12-01 to 2026-12-25,20g x 8; NEW 新商品; T&T Bakery Winter Joy; 12/1-12/25; BC & Alberta stores only
-538,WISSDOO TOAST BREAD SERIES,味滋多吐司麵包系列,Bakery & Bread,WISSDOO TOAST BREAD SERIES 336-480g,味滋多吐司麵包系列,Foody World 豐泰,7.88,each,2026-12-25 to 2026-12-31,
-539,Yashiang Tea Sponge Cake,鴨屎香茶黃金蛋糕,Bakery & Bread,Yashiang Tea Sponge Cake,鴨屎香茶黃金蛋糕,T&T 大統華,3.48,each,2026-12-25 to 2026-12-31,"2/$6.95 (or 3.65/each), 200g"
-540,Ben & Jerry's Ice Cream,Ben & Jerry's 雪糕,Frozen Desserts,Ben & Jerry's Ice Cream,Ben & Jerry's 雪糕,Save-On-Foods,4.99,ea,2026-12-17 to 2026-12-26,
-541,Breyers Creamery Style Ice Cream,Breyers 忌廉雪糕,Frozen Desserts,Breyers Creamery Style French Vanilla,香草雪糕,PriceSmart 佳廉,3.99,ea,2026-12-17 to 2026-12-26,1.41L
-541,Breyers Creamery Style Ice Cream,Breyers 忌廉雪糕,Frozen Desserts,Breyers Creamery Style Ice Cream,Breyers 忌廉雪糕,Save-On-Foods,4.99,ea,2026-12-17 to 2026-12-26,
-542,Frozen Desserts,So Delicious 無乳雪糕,Frozen Desserts,So Delicious Dairy Free Frozen Dessert,So Delicious 無乳雪糕,Save-On-Foods,5.99,ea,2026-12-17 to 2026-12-26,
-543,Fruit Pies,Apple紅莓批,Frozen Desserts,Apple Cranberry Overload Pie,Apple紅莓批,Save-On-Foods,19.99,ea,2026-12-17 to 2026-12-26,1.04 kg
-544,Grazy Non-Dairy Dessert,Grazy 純素甜品,Frozen Desserts,Grazy Non-Dairy Dessert,Grazy 純素甜品,Save-On-Foods,7.99,ea,2026-12-17 to 2026-12-26,
-545,Ice Cream Taiyaki (Original / Matcha),,Frozen Desserts,Ice Cream Taiyaki (Original / Matcha),,H-Mart 韓亞龍,4.98,each,2026-12-24 to 2026-12-30,80ml x 5
-546,Mengniu Ice Bar (Green Bean/Crispy Chocolate),蒙牛雪條(綠色心情/脆芯脆),Frozen Desserts,Mengniu Ice Bar (Green Bean/Crispy Chocolate),蒙牛雪條(綠色心情/脆芯脆),T&T 大統華,8.97,each,2026-12-25 to 2026-12-31,70g x 5/ 70g x 8
-547,San Miguel Gold Label Ice Cream Assorted 1.5L,Kem San Miguel Gold Label 各款雪糕,Frozen Desserts,San Miguel Gold Label Ice Cream Assorted 1.5L,Kem San Miguel Gold Label 各款雪糕,88 Supermarket,8.88,each,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用
-548,Sara's Green Tea Ice Cream Cake,抹茶綠茶雪糕蛋糕,Frozen Desserts,Sara's Green Tea Ice Cream Cake,抹茶綠茶雪糕蛋糕,PriceSmart 佳廉,21.99,ea,2026-12-17 to 2026-12-26,1.4L
-549,Shirakiku Matcha Ice Cream,shirakiku 抹茶雪糕,Frozen Desserts,Shirakiku Matcha Ice Cream,shirakiku 抹茶雪糕,PriceSmart 佳廉,5.99,ea,2026-12-17 to 2026-12-26,1L
-550,Sorbetero Frozen Dairy Dessert (Mango/Purple Yam/Coconut),,Frozen Desserts,Sorbetero Frozen Dairy Dessert (Mango/Purple Yam/Coconut),,T&T 大統華,6.97,each,2026-12-25 to 2026-12-31,1.4L; Alberta stores only banner
-551,Western Family Signature Ice Cream,Western Family 精選雪糕,Frozen Desserts,Western Family Signature Ice Cream,Western Family 精選雪糕,Buy-Low Foods,4.97,ea,2026-12-17 to 2026-12-26,
-552,Binggrae Flavoured Milk Drink,冰極牛奶飲料,Milk & Cream,Binggrae Flavoured Milk Drink,冰極牛奶飲料,T&T 大統華,7.97,each,2026-12-25 to 2026-12-31,200ml x 6
-553,Carnation Thick Cream 170ML,三花牌厚忌廉,Milk & Cream,Carnation Thick Cream 170ML,三花牌厚忌廉,88 Supermarket,2.98,each,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
-554,Earth's Own Oat Nog,Earth's Own 燕麥奶飲品,Milk & Cream,Earth's Own Barista Oat/Soy Protein Beverage,咖啡師燕麥奶/豆奶,T&T 大統華,5.97,each,2026-12-25 to 2026-12-31,946ml
-554,Earth's Own Oat Nog,Earth's Own 燕麥奶飲品,Milk & Cream,Earth's Own Oat Nog,Earth's Own 燕麥奶飲品,Save-On-Foods,3.99,ea,2026-12-17 to 2026-12-26,
-555,Mlikus Milk Drink,Mlikus 牛奶飲品,Milk & Cream,Mlikus (Original / Melon / Strawberry),,H-Mart 韓亞龍,4.98,each,2026-12-24 to 2026-12-30,36ml x 8 | reclassified per audit r22
-556,Silk Beverage,Silk Beverage,Milk & Cream,Silk Beverage,Silk Beverage,Save-On-Foods,3.99,ea,2026-12-17 to 2026-12-26,
-557,Silk Oat Barista,Silk 燕麥 Barista,Milk & Cream,Silk Oat Barista,Silk 燕麥 Barista,Save-On-Foods,5.49,ea,2026-12-17 to 2026-12-26,
-558,SUNRISE SOYA BEVERAGE SERIES 3.95L,SUNRISE豆漿皇系列,Milk & Cream,SUNRISE SOYA BEVERAGE SERIES 3.95L,SUNRISE豆漿皇系列,Foody World 豐泰,6.59,each,2026-12-25 to 2026-12-31,
-559,Superior Unsweetened Soy Drink,superior tofu 淡豆漿,Milk & Cream,Superior Tofu Unsweetened Soy Drink,superior tofu 淡豆漿,PriceSmart 佳廉,4.19,ea,2026-12-17 to 2026-12-26,1.89L
-560,TT MILK BEVERAGE SERIES,天太牛奶飲品系列,Milk & Cream,TT MILK BEVERAGE SERIES 6x250ml,天太牛奶飲品系列,Foody World 豐泰,9.88,each,2026-12-25 to 2026-12-31,
-561,Western Family Real Whipped Cream,Western Family 真忌廉,Milk & Cream,Western Family Real Whipped Cream,Western Family 真忌廉,Buy-Low Foods,3.77,ea,2026-12-17 to 2026-12-26,225g
-562,Alexis de Portneuf Brise du Matin Cheese or Camembert,Alexis de Portneuf 晨風芝士或金文拔芝士,Cheese & Butter,"Alexis de Portneuf Brise du Matin Cheese or Camembert, 300g",Alexis de Portneuf 晨風芝士或金文拔芝士 300克,Buy-Low Foods,7.97,ea,2026-12-17 to 2026-12-26,300g
-563,Babybel Cheese or Plant-Based,Babybel 芝士或植物基,Cheese & Butter,Babybel Cheese or Plant-Based,Babybel 芝士或植物基,Save-On-Foods,5.99,ea,2026-12-17 to 2026-12-26,120g
-564,Balderson Cheddar Cheese,Balderson Cheddar 芝士,Cheese & Butter,Balderson Cheddar Cheese,Balderson Cheddar 芝士,Save-On-Foods,12.99,ea,2026-12-17 to 2026-12-26,"280g, 250g or 280g"
-564,Balderson Cheddar Cheese,Balderson Cheddar 芝士,Cheese & Butter,Balderson Cheddar Cheese,Balderson Cheddar 芝士,Save-On-Foods,13.99,ea,2026-12-17 to 2026-12-26,
-564,Balderson Cheddar Cheese,Balderson Cheddar 芝士,Cheese & Butter,Balderson Truffle Cheddar Cheese,Balderson Truffle Cheddar 芝士,Save-On-Foods,13.99,ea,2026-12-17 to 2026-12-26,
-565,Boursin Cheese,Boursin 芝士,Cheese & Butter,Boursin Cheese,Boursin 芝士,Save-On-Foods,6.49,ea,2026-12-17 to 2026-12-26,150g
-566,Butter,Western Family 牛油,Cheese & Butter,Western Family Butter,Western Family 牛油,Buy-Low Foods,4.97,ea,2026-12-17 to 2026-12-26,"454g, 1 kg, 350g"
-567,Castello Blue Cheese,Castello 藍芝士,Cheese & Butter,Castello Blue Cheese,Castello 藍芝士,Save-On-Foods,3.99,ea,2026-12-17 to 2026-12-26,
-568,Castello Tickler Cheddar Cheese,Castello Tickler 車打芝士,Cheese & Butter,Castello Tickler Cheddar Cheese,Castello Tickler 車打芝士,Save-On-Foods,12.0,ea,2026-12-17 to 2026-12-26,Avg. 400g
-569,Cheddar Cheese,Glenstal 愛爾蘭車打芝士,Cheese & Butter,Glenstal Irish Cheddar Cheese,Glenstal 愛爾蘭車打芝士,Save-On-Foods,9.49,ea,2026-12-17 to 2026-12-26,150g
-570,Cheese,Kraft 芝士片,Cheese & Butter,Kraft Cheese Singles,Kraft 芝士片,Save-On-Foods,6.99,ea,2026-12-17 to 2026-12-26,
-571,Cheese Fondue,Fromalp Gourmet 火鍋芝士,Cheese & Butter,Fromalp Gourmet Fondue,Fromalp Gourmet 火鍋芝士,Buy-Low Foods,14.47,ea,2026-12-17 to 2026-12-26,450g
-572,Cracker Barrel Cheese,Cracker Barrel 芝士,Cheese & Butter,Cracker Barrel Cheese,Cracker Barrel 芝士,Buy-Low Foods,8.47,ea,2026-12-17 to 2026-12-26,"600g, 180g or 200g"
-573,Cream Cheese & Dips,忌廉芝士及蘸醬,Cheese & Butter,Kraft Philadelphia Cream Cheese,Kraft Philadelphia 忌廉芝士,Save-On-Foods,3.99,ea,2026-12-17 to 2026-12-26,
-573,Cream Cheese & Dips,忌廉芝士及蘸醬,Cheese & Butter,Kraft Philadelphia Dips,Kraft Philadelphia 芝士醬,Buy-Low Foods,3.97,ea,2026-12-17 to 2026-12-26,227g
-574,Dutch Edam Ball,荷蘭Edam波波芝士,Cheese & Butter,Dutch Edam Ball,荷蘭Edam波波芝士,Save-On-Foods,4.49,ea,2026-12-17 to 2026-12-26,
-575,El Pastor Cow Cheese Log,El Pastor 牛芝士條,Cheese & Butter,El Pastor Cow Cheese Log,El Pastor 牛芝士條,Save-On-Foods,5.99,ea,2026-12-17 to 2026-12-26,210g
-576,El Pastor Cow Cheese Pearls,El Pastor 芝士珍珠,Cheese & Butter,El Pastor Cow Cheese Pearls,El Pastor 芝士珍珠,Save-On-Foods,6.99,ea,2026-12-17 to 2026-12-26,210g
-577,Gouda Cheese,Pure Gold 荷蘭芝士,Cheese & Butter,Pure Gold Gouda Cheese,Pure Gold 荷蘭芝士,Save-On-Foods,9.99,ea,2026-12-17 to 2026-12-26,
-578,Gruyère Cheese,煙燻GruyÃ¨re芝士,Cheese & Butter,Smoked GruyÃ¨re Cheese,煙燻GruyÃ¨re芝士,Save-On-Foods,3.29,ea,2026-12-17 to 2026-12-26,
-579,Nuts for Cheese Dip,芝士沾醬用果仁,Cheese & Butter,Nuts for Cheese Dip,芝士沾醬用果仁,Save-On-Foods,7.49,ea,2026-12-17 to 2026-12-26,226g
-580,San Miguel Magnolia Cheezee,Magnolia 芝士磚,Cheese & Butter,San Miguel Magnolia Cheezee 440G,Magnolia 芝士磚,88 Supermarket,7.98,each,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用
-581,Saputo Mozzarellissima,Saputo 水牛芝士,Cheese & Butter,Saputo Mozzarellissima 340G,Saputo 水牛芝士,88 Supermarket,6.28,each,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
-582,The Laughing Cow Cheese,The Laughing Cow 笑牛芝士,Cheese & Butter,The Laughing Cow Cheese,The Laughing Cow 芝士,Save-On-Foods,4.99,ea,2026-12-17 to 2026-12-26,"140g, 133g or 140g"
-582,The Laughing Cow Cheese,The Laughing Cow 笑牛芝士,Cheese & Butter,The Laughing Cow Cheese Dippers,The Laughing Cow 芝士沾醬,Save-On-Foods,4.99,ea,2026-12-17 to 2026-12-26,
-583,Western Family Cream Cheese,Western Family 忌廉芝士,Cheese & Butter,Western Family Cream Cheese,Western Family 忌廉芝士,Buy-Low Foods,2.77,ea,2026-12-17 to 2026-12-26,227g or 250g
-584,Western Family Feta Cheese,Western Family 菲塔芝士,Cheese & Butter,Western Family Feta Cheese,Western Family 菲塔芝士,Save-On-Foods,5.99,ea,2026-12-17 to 2026-12-26,200g
-585,Western Family Ricotta Cheese,Western Family 意大利軟芝士,Cheese & Butter,Western Family Ricotta Cheese,Western Family 意大利軟芝士,Save-On-Foods,6.99,ea,2026-12-17 to 2026-12-26,500g
-586,Coconut Yogurt,Silk 椰子乳酪,Yogurt,Silk Coconut Yogurt,Silk 椰子乳酪,Save-On-Foods,4.29,ea,2026-12-17 to 2026-12-26,4 x 100g
-587,Danone Oîkos Greek Yogurt,Danone Oîkos 希臘式乳酪,Yogurt,Danone Oîkos Greek Yogurt,Danone Oîkos 希臘式乳酪,Buy-Low Foods,6.47,ea,2026-12-17 to 2026-12-26,650g or 750g
-588,12 Grain Mix,,Cereals & Oats,12 Grain Mix,,H-Mart 韓亞龍,22.98,each,2026-12-24 to 2026-12-30,1.35kg
-589,Goldroast Nutritious Cereal,金味營養麥片,Cereals & Oats,Goldroast Nutritious Cereal,金味營養麥片,T&T 大統華,7.97,each,2026-12-25 to 2026-12-31,600g
-590,HEROYAL AUSTRALIAN PURE OATMEAL,heroyal 澳洲純燕麥片,Cereals & Oats,HEROYAL AUSTRALIAN PURE OATMEAL 2.08kg,heroyal 澳洲純燕麥片,Foody World 豐泰,9.99,each,2026-12-25 to 2026-12-31,
-591,HEROYAL ORGANIC PURE OATMEAL,heroyal 有機純燕麥片,Cereals & Oats,HEROYAL ORGANIC PURE OATMEAL 1kg,heroyal 有機純燕麥片,Foody World 豐泰,7.88,each,2026-12-25 to 2026-12-31,
-592,Instant Cereal,即溶穀物飲,Cereals & Oats,Energen Instant Cereal (Vanilla/Chocolate),,T&T 大統華,8.88,each,2026-12-25 to 2026-12-31,1200g; Alberta stores only banner | reclassified per audit r22
-593,Kellogg's Cereal,Kellogg's 穀物早餐,Cereals & Oats,Kellogg's Cereal,Kellogg's 穀物早餐,Buy-Low Foods,5.47,ea,2026-12-17 to 2026-12-26,600g or 650g
-594,Lotus Root Powder,藕粉,Cereals & Oats,LI ZiQi Osmanthus Nut Lotus Root Powder 350g,李子柒桂花堅果藕粉,New Pacific 東昇超市,10.99,each,2026-12-24 to 2026-12-28,reclassified per audit r22
-595,Oatmeal,Western Family 蛋白質燕麥片,Cereals & Oats,Western Family Protein Oatmeal,Western Family 蛋白質燕麥片,Save-On-Foods,9.0,ea,2026-12-17 to 2026-12-26,300g
-596,Post Shreddies Cereal,Post 麥片,Cereals & Oats,Post Shreddies Cereal,Post 麥片,Save-On-Foods,5.99,ea,2026-12-17 to 2026-12-26,635g / 600g
-597,Quaker High Protein Oatmeal,Quaker 高蛋白燕麥片,Cereals & Oats,Quaker High Protein Oatmeal,Quaker 高蛋白燕麥片,Save-On-Foods,10.0,ea,2026-12-17 to 2026-12-26,228g
-598,Rolled Oats,Only Goodness 原片燕麥,Cereals & Oats,Only Goodness Rolled Oats,Only Goodness 原片燕麥,Save-On-Foods,6.49,ea,2026-12-17 to 2026-12-26,1 kg
-599,Terra Granola,Terra Granola,Cereals & Oats,Terra Granola,Terra Granola,Save-On-Foods,8.49,ea,2026-12-17 to 2026-12-26,
-600,Western Family Granola,Western Family 麥片,Cereals & Oats,Western Family Granola,Western Family 麥片,Save-On-Foods,5.99,ea,2026-12-17 to 2026-12-26,600g
-601,Ace Crackers,,Savory Snacks,Ace Crackers,,H-Mart 韓亞龍,4.98,each,2026-12-24 to 2026-12-30,304g
-602,Assorted Seaweed Crackers,,Savory Snacks,Assorted Seaweed Crackers,,H-Mart 韓亞龍,9.98,each,2026-12-24 to 2026-12-30,1kg
-603,Cheetos Snacks,Cheetos 零食,Savory Snacks,Cheetos Snacks,Cheetos 零食,Save-On-Foods,8.0,ea,2026-12-17 to 2026-12-26,205g or 285g
-604,Christie Crackers,Christie Crackers,Savory Snacks,Christie Crackers,Christie Crackers,Buy-Low Foods,1.97,ea,2026-12-17 to 2026-12-26,
-604,Christie Crackers,Christie Crackers,Savory Snacks,Christie Ritz Crackers,Christie Ritz 梳打餅,Save-On-Foods,5.0,ea,2026-12-17 to 2026-12-26,
-604,Christie Crackers,Christie Crackers,Savory Snacks,Christie Ritz Original Crackers,利是脆餅,PriceSmart 佳廉,5.0,ea,2026-12-17 to 2026-12-26,2 for 5.00; 180g
-605,Codfish Skin Snack,魚皮零食,Savory Snacks,Xianghai Egg Yolk Codfish Skin,香港蛋黃魚皮,T&T 大統華,10.97,each,2026-12-25 to 2026-12-31,500g | reclassified per audit r22
-606,Hardbite Potato Chips,Hardbite 薯片,Savory Snacks,Hardbite Potato Chips,Hardbite 薯片,Save-On-Foods,9.0,ea,2026-12-17 to 2026-12-26,150g
-607,Honey Butter Chips,,Savory Snacks,Honey Butter Chips,,H-Mart 韓亞龍,2.98,each,2026-12-24 to 2026-12-30,60g
-608,HY PRAWN CRACKERS SERIES,華元蝦肉蝦餅系列,Savory Snacks,HY PRAWN CRACKERS SERIES 100g,華元蝦肉蝦餅系列,Foody World 豐泰,3.48,each,2026-12-25 to 2026-12-31,
-609,Kameda Seika Crispy Rice Crackers Potapota Yaki,龜田波塔米國,Savory Snacks,Kameda Seika Crispy Rice Crackers Potapota Yaki,龜田波塔米國,PriceSmart 佳廉,2.99,ea,2026-12-17 to 2026-12-26,100g
-610,KangCheng Shallot Cookies,康成 三星蔥餅,Savory Snacks,KangCheng Shallot Cookies,康成 三星蔥餅,PriceSmart 佳廉,2.99,ea,2026-12-17 to 2026-12-26,100g
-611,Lay's Potato Chips,Lay's 薯片,Savory Snacks,Lay's Potato Chips,Lay's 薯片,Save-On-Foods,7.0,ea,2026-12-17 to 2026-12-26,220g or 235g
-612,M.Y. San Sky Flakes Crackers,M.Y. San 梳打餅,Savory Snacks,M.Y. San Sky Flakes Crackers,M.Y. San 梳打餅,Save-On-Foods,6.49,ea,2026-12-17 to 2026-12-26,600g
-612,M.Y. San Sky Flakes Crackers,M.Y. San 梳打餅,Savory Snacks,M.Y. San Skyflake Cracker Pail 800G,盒裝空中霸王餅,88 Supermarket,5.98,each,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
-613,Miss Vickie's Potato Chips,Miss Vickie's 薯片,Savory Snacks,Miss Vickie's Potato Chips,Miss Vickie's 薯片,Save-On-Foods,9.0,ea,2026-12-17 to 2026-12-26,200g
-614,Nut Mix,NaturSource 雜果仁,Savory Snacks,NaturSource Nut Mix,NaturSource 雜果仁,Save-On-Foods,13.99,ea,2026-12-17 to 2026-12-26,
-615,old dutch potato chips,Old Dutch 薯片,Savory Snacks,Old Dutch Original Potato Chips,薯片,PriceSmart 佳廉,7.5,ea,2026-12-17 to 2026-12-26,2 for 7.50; 235g
-615,old dutch potato chips,Old Dutch 薯片,Savory Snacks,Old Dutch Potato Chips,Old Dutch 薯片,Save-On-Foods,7.5,ea,2026-12-17 to 2026-12-26,150g-255g or 200g
-615,old dutch potato chips,Old Dutch 薯片,Savory Snacks,Old Dutch Potato Chips (235g) or Ridgies (200g),Old Dutch 薯片 (235g) 或 Ridgies (200g),Buy-Low Foods,2.97,ea,2026-12-17 to 2026-12-26,(235g) or Ridges (200g)
-616,One One Rice Cracker (Cheese Corn/Sweet),,Savory Snacks,One One Rice Cracker (Cheese Corn/Sweet),,T&T 大統華,2.49,each,2026-12-25 to 2026-12-31,"2/$4.98 (or 2.87/ea), 160g/ 219g; Alberta stores only banner"
-617,Orion Turtle Chips Korean Chicken,好麗友烏龜餅 韓式炸雞味,Savory Snacks,Orion Turtle Chips Korean Chicken,好麗友烏龜餅 韓式炸雞味,PriceSmart 佳廉,7.0,ea,2026-12-17 to 2026-12-26,2 for 7.00; 160g
-618,Potato Cracker,薯片餅,Savory Snacks,Jiayou Potato Cracker,嘉友土豆餅乾,T&T 大統華,3.49,each,2026-12-25 to 2026-12-31,"2/$6.98 (or 3.99/ea), 318g | reclassified per audit r22"
-619,Potato Stick,薯條餅,Savory Snacks,Lay's Cilantro Potato Stick,樂事香菜薯條,T&T 大統華,3.97,each,2026-12-25 to 2026-12-31,72g | reclassified per audit r22
-620,Que Pasa Rolled Tortilla Chips,Que Pasa 墨西哥粟米片,Savory Snacks,Que Pasa Rolled Tortilla Chips,Que Pasa 墨西哥粟米片,Save-On-Foods,9.0,ea,2026-12-17 to 2026-12-26,250g
-621,Rice Cracker,米餅,Savory Snacks,Bestore Cucumber Vegetable Rice Cracker,良品黃瓜味十蔬米餅,T&T 大統華,6.98,each,2026-12-25 to 2026-12-31,reclassified per audit r22
-622,Roasted Laver (20% Regular / Parade),,Savory Snacks,Roasted Laver (20% Regular / Parade),,H-Mart 韓亞龍,6.98,each,2026-12-24 to 2026-12-30,4g x 12 / 8g x 12
-623,Roasted Laver Paras,,Savory Snacks,Roasted Laver Paras,,H-Mart 韓亞龍,3.98,each,2026-12-24 to 2026-12-30,50g
-624,Shrimp Crackers / Honey Twist / Snow Crab (Family Size),,Savory Snacks,Shrimp Crackers / Honey Twist / Snow Crab (Family Size),,H-Mart 韓亞龍,5.98,each,2026-12-24 to 2026-12-30,400g / 258g / 200g
-625,Six Fortune DIY Popcorn Chicken Combo Powder,六福鹽酥雞粉,Savory Snacks,Six Fortune DIY Popcorn Chicken Combo Powder,六福鹽酥雞粉,PriceSmart 佳廉,5.49,ea,2026-12-17 to 2026-12-26,150g; My Offers first 4 at 4.49
-626,SkyFlakes Crackers,,Savory Snacks,SkyFlakes Crackers,,H-Mart 韓亞龍,5.98,each,2026-12-24 to 2026-12-30,600g
-627,Soda Biscuits,蘇打餅,Savory Snacks,HuangJi Agaricus Mushroom Chicken Soda Biscuits,煌記姬松茸雞肉蘇打餅乾,PriceSmart 佳廉,2.99,ea,2026-12-17 to 2026-12-26,156g | reclassified per audit r22
-628,Soo Five Spices Beef Jerky,獅牌五香牛肉乾,Savory Snacks,Soo Five Spices Beef Jerky,獅牌五香牛肉乾,PriceSmart 佳廉,17.99,ea,2026-12-17 to 2026-12-26,284g
-629,Spicy Peanut,山東麻辣椒花生,Savory Snacks,Spicy Peanut,山東麻辣椒花生,T&T 大統華,4.99,each,2026-12-25 to 2026-12-31,"/box, 320g"
-630,Squid Strips,魷魚絲,Savory Snacks,LYY Squid Strips (Spicy Turkey Flavor/Pepper),老成都魷魚條(火鍋味/黑胡椒),T&T 大統華,9.97,each,2026-12-25 to 2026-12-31,180g | reclassified per audit r22
-631,Stove Top Stuffing,Stove Top 餡料,Savory Snacks,Stove Top Stuffing,Stove Top 餡料,Save-On-Foods,3.0,ea,2026-12-17 to 2026-12-26,120g
-632,SYY YAM CHIP SERIES,薯洋洋山藥薄片實惠裝,Savory Snacks,SYY YAM CHIP SERIES 4x90g,薯洋洋山藥薄片實惠裝,Foody World 豐泰,5.88,each,2026-12-25 to 2026-12-31,
-633,T&T Organic Roasted Seaweed,大統華有機海苔,Savory Snacks,T&T Organic Roasted Seaweed,大統華有機海苔,T&T 大統華,7.33,each,2026-12-25 to 2026-12-31,5g x 12
-634,Tortilla Chips,墨西哥粟米片,Savory Snacks,Tostitos Tortilla Chips,Tostitos 粟米片,Save-On-Foods,8.0,ea,2026-12-17 to 2026-12-26,
-635,Tri-Color Rice Cracker,,Savory Snacks,Tri-Color Rice Cracker,,H-Mart 韓亞龍,6.98,each,2026-12-24 to 2026-12-30,170g
-636,Western Family Popcorn,Western Family 爆谷,Savory Snacks,Korean Traditional Popcorn,,H-Mart 韓亞龍,3.98,each,2026-12-24 to 2026-12-30,270g
-636,Western Family Popcorn,Western Family 爆谷,Savory Snacks,Western Family Popcorn,Western Family 爆谷,Buy-Low Foods,4.97,ea,2026-12-17 to 2026-12-26,
-637,YYW SPRING ONION CRACKER,原野屋香蔥薄餅,Savory Snacks,YYW SPRING ONION CRACKER 170g,原野屋香蔥薄餅,Foody World 豐泰,2.24,each,2026-12-25 to 2026-12-31,2/$4.48
-638,Almond Cake,杏仁餅,Sweet Snacks & Candy,GUIA ALMOND CAKE SERIES 200g,東望洋粒粒杏仁餅系列,Foody World 豐泰,2.99,each,2026-12-25 to 2026-12-31,reclassified per audit r22
-639,Beli-Wa Classic / Cocoa,,Sweet Snacks & Candy,Beli-Wa Classic / Cocoa,,H-Mart 韓亞龍,6.98,each,2026-12-24 to 2026-12-30,12 pcs; 408g
-640,Chocolate Boxes,朱古力禮盒,Sweet Snacks & Candy,Pot of Gold Chocolate,Pot of Gold 朱古力,Save-On-Foods,4.99,ea,2026-12-17 to 2026-12-26,245g
-641,Christie Cookies,Christie 曲奇,Sweet Snacks & Candy,Christie Cookies,Christie 曲奇,Save-On-Foods,6.0,ea,2026-12-17 to 2026-12-26,
-642,Christie Oreo Cookies Assorted,精選奧利奧夾心餅乾,Sweet Snacks & Candy,Christie Oreo Cookies Assorted 261-270G,精選奧利奧夾心餅乾,88 Supermarket,3.98,each,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
-643,Couque D'asse (Chocolate),,Sweet Snacks & Candy,Couque D'asse (Chocolate),,H-Mart 韓亞龍,4.98,each,2026-12-24 to 2026-12-30,202g
-644,Couque D'asse (White / Coffee),,Sweet Snacks & Candy,Couque D'asse (White / Coffee),,H-Mart 韓亞龍,4.98,each,2026-12-24 to 2026-12-30,299g
-645,Dailifuku Mochi (Assorted),,Sweet Snacks & Candy,Dailifuku Mochi (Assorted),,H-Mart 韓亞龍,1.67,each,2026-12-24 to 2026-12-30,Mix & Match 3 for $5.00; 110g; strawberry/kiwi/grape/mango/peach
-646,Dao Xiang Cun Sesame Crispy Cookie,稻香村黑芝麻桃酥,Sweet Snacks & Candy,Dao Xiang Cun Sesame Crispy Cookie 800g,稻香村黑芝麻桃酥,New Pacific 東昇超市,19.99,each,2026-12-24 to 2026-12-28,
-647,Hershey's Christmas Kisses,Hershey's 聖誕朱古力,Sweet Snacks & Candy,Hershey's Christmas Kisses,Hershey's 聖誕朱古力,Save-On-Foods,2.19,ea,2026-12-17 to 2026-12-26,
-648,Honeyroy Agwedd,,Sweet Snacks & Candy,Honeyroy Agwedd,,H-Mart 韓亞龍,19.98,each,2026-12-24 to 2026-12-30,Holiday gift; FREE GIFT included
-649,Khong Guan Assorted Biscuits Rose Tin,康元玫瑰什錦餅,Sweet Snacks & Candy,Khong Guan Assorted Biscuits Rose Tin 700G,康元玫瑰什錦餅,88 Supermarket,7.98,each,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用
-650,Konjac Dessert,蒟蒻果凍,Sweet Snacks & Candy,WEILONG KONJAC SNACK/SEAWEED SNACK 360g,衛龍魔芋爽/風吃海帶,Foody World 豐泰,5.48,each,2026-12-25 to 2026-12-31,reclassified per audit r22
-650,Konjac Dessert,蒟蒻果凍,Sweet Snacks & Candy,Yogurt Konjac Dessert,,H-Mart 韓亞龍,2.98,each,2026-12-24 to 2026-12-30,350g | reclassified per audit r22
-651,Kozy Shack Pudding,Kozy Shack 布甸,Sweet Snacks & Candy,Kozy Shack Pudding,Kozy Shack 布甸,Save-On-Foods,3.49,ea,2026-12-17 to 2026-12-26,624g
-652,Lava Pistachio Mochi Puff,爆漿開心果麻糬泡芙,Sweet Snacks & Candy,Lava Pistachio Mochi Puff,爆漿開心果麻糬泡芙,T&T 大統華,4.95,each,2026-12-25 to 2026-12-31,"2/$9.90 (or $6/box), 110g x 2"
-653,Lindt Lindor Chocolate Balls,Lindt Lindor 朱古力球,Sweet Snacks & Candy,Lindt Lindor Chocolate Balls,Lindt Lindor 朱古力球,Save-On-Foods,6.99,ea,2026-12-17 to 2026-12-26,
-654,LOTTE FILLED COOKIES,LOTTE夾心小熊餅乾系列,Sweet Snacks & Candy,LOTTE FILLED COOKIES 195g,LOTTE夾心小熊餅乾系列,Foody World 豐泰,4.99,each,2026-12-25 to 2026-12-31,
-655,Lotte Pepero Strawberry,草莓巧克力棒,Sweet Snacks & Candy,Lotte Pepero Strawberry,草莓巧克力棒,PriceSmart 佳廉,6.0,ea,2026-12-17 to 2026-12-26,4 for 6.00; 32g
-656,Lotte Peppero Big Pack (Almond) White Chocolate,樂天巧克力大包(杏仁/白巧克力),Sweet Snacks & Candy,Lotte Peppero Big Pack (Almond) White Chocolate,樂天巧克力大包(杏仁/白巧克力),T&T 大統華,8.88,each,2026-12-25 to 2026-12-31,256g
-657,Milk Chocolate Covered Almonds,朱古力杏仁,Sweet Snacks & Candy,Milk Chocolate Covered Almonds,朱古力杏仁,Save-On-Foods,2.89,ea,2026-12-17 to 2026-12-26,
-658,Nakayama Sweet Marron,中山甜栗果子禮盒,Sweet Snacks & Candy,Nakayama Sweet Marron,中山甜栗果子禮盒,PriceSmart 佳廉,12.99,ea,2026-12-17 to 2026-12-26,282g
-659,Oreo Holiday Cookie Kit,Oreo 節日曲奇套裝,Sweet Snacks & Candy,Oreo Holiday Cookie Kit,Oreo 節日曲奇套裝,Save-On-Foods,11.99,ea,2026-12-17 to 2026-12-26,
-660,Ox Tongue Cookies (Peppercorn),牛舌餅(甜花椒),Sweet Snacks & Candy,Ox Tongue Cookies (Peppercorn),牛舌餅(甜花椒),PriceSmart 佳廉,5.99,ea,2026-12-17 to 2026-12-26,6X50g
-661,Rice Cake Sweets,甜米餅,Sweet Snacks & Candy,Chestnut Mini Rice Cake / Honey Mini Rice Cake,,H-Mart 韓亞龍,4.98,each,2026-12-24 to 2026-12-30,50g x 10 / 40g x 5 | reclassified per audit r22
-662,Ritter Sport Assorted Flavors,Ritter Sport 各款朱古力,Sweet Snacks & Candy,Ritter Sport Assorted Flavors 100G,Ritter Sport 各款朱古力,88 Supermarket,3.28,each,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
-663,Sandwich Cookies,夾心曲奇,Sweet Snacks & Candy,Zero Cookie & Cream Sandwich,,H-Mart 韓亞龍,6.98,each,2026-12-24 to 2026-12-30,289g | reclassified per audit r22
-664,Sanritsu Figaro Cookies & Pies,sanritsu 綜合餅乾禮盒,Sweet Snacks & Candy,Sanritsu Figaro Cookies & Pies,sanritsu 綜合餅乾禮盒,PriceSmart 佳廉,8.99,ea,2026-12-17 to 2026-12-26,152g
-664,Sanritsu Figaro Cookies & Pies,sanritsu 綜合餅乾禮盒,Sweet Snacks & Candy,Sanritsu San Figaro Cookies & Pies,sanritsu 雅義曲奇餅乾禮盒,PriceSmart 佳廉,12.99,ea,2026-12-17 to 2026-12-26,241g
-665,SEIKI ICHIGO MOCHI SERIES,SEIKI日本麻薯系列,Sweet Snacks & Candy,SEIKI ICHIGO MOCHI SERIES 130g,SEIKI日本麻薯系列,Foody World 豐泰,2.88,each,2026-12-25 to 2026-12-31,
-666,Shortbread Cookies,Munchie's 伯爵茶短麵包曲奇,Sweet Snacks & Candy,Munchie's Earl Grey Shortbread Cookies,Munchie's 伯爵茶短麵包曲奇,Save-On-Foods,9.99,ea,2026-12-17 to 2026-12-26,330g
-667,Smart Sweets Candy,Smart Sweets 糖果,Sweet Snacks & Candy,Smart Sweets Candy,Smart Sweets 糖果,Save-On-Foods,8.0,ea,2026-12-17 to 2026-12-26,50g
-668,Snack Pie (Strawberry),草莓甜點批,Sweet Snacks & Candy,Big Pie (Strawberry),,H-Mart 韓亞龍,3.98,each,2026-12-24 to 2026-12-30,216g | reclassified per audit r22
-669,Thrive Gum or Lozenges,Thrive 香口膠或喉糖,Sweet Snacks & Candy,Thrive Gum or Lozenges,Thrive 香口膠或喉糖,Save-On-Foods,49.99,ea,2026-12-17 to 2026-12-26,
-670,Tivoli Akai Bohshi Cookie Pink,紅帽子粉盒綜合餅乾禮盒,Sweet Snacks & Candy,Tivoli Akai Bohshi Cookie Pink,紅帽子粉盒綜合餅乾禮盒,PriceSmart 佳廉,23.99,ea,2026-12-17 to 2026-12-26,266g
-671,Wakaoseika Golden Premium Cheese Langue De Chat,wakaoseika 黃金香芝士餅乾禮盒,Sweet Snacks & Candy,Wakaoseika Golden Premium Cheese Langue De Chat,wakaoseika 黃金香芝士餅乾禮盒,PriceSmart 佳廉,8.49,ea,2026-12-17 to 2026-12-26,70g
-672,Wakaoseika Premium Sweets Assortment,wakaoseika 優質綜合餅乾禮盒,Sweet Snacks & Candy,Wakaoseika Premium Sweets Assortment,wakaoseika 優質綜合餅乾禮盒,PriceSmart 佳廉,13.49,ea,2026-12-17 to 2026-12-26,136g
-673,Want Want Yogurt Ball Cake (Share Pack),旺旺小饃頭歡樂(雙享包),Sweet Snacks & Candy,Want Want Yogurt Ball Cake (Share Pack),旺旺小饃頭歡樂(雙享包),T&T 大統華,5.38,each,2026-12-25 to 2026-12-31,390g
-674,Western Family Gingerbread Fudge,Western Family 薑餅朱古力軟糖,Sweet Snacks & Candy,Western Family Gingerbread Fudge,Western Family 薑餅朱古力軟糖,Save-On-Foods,4.99,ea,2026-12-17 to 2026-12-26,150g
-675,Western Family Milk Chocolate CrÃªpes,Western Family 牛奶朱古力班戟,Sweet Snacks & Candy,Western Family Milk Chocolate CrÃªpes,Western Family 牛奶朱古力班戟,Save-On-Foods,5.49,ea,2026-12-17 to 2026-12-26,
-676,Western Family Shortbread Cookies,Western Family 牛油曲奇,Sweet Snacks & Candy,Western Family Shortbread Biscuit Assortment,Western Family 牛油曲奇雜錦,Save-On-Foods,11.99,ea,2026-12-17 to 2026-12-26,
-676,Western Family Shortbread Cookies,Western Family 牛油曲奇,Sweet Snacks & Candy,Western Family Shortbread Cookies,Western Family 牛油曲奇,Save-On-Foods,4.99,ea,2026-12-17 to 2026-12-26,170g or 200g
-677,Western Family Swiss Chocolate Bar,Western Family 瑞士朱古力條,Sweet Snacks & Candy,Western Family Swiss Chocolate Bar,Western Family 瑞士朱古力條,Buy-Low Foods,1.97,ea,2026-12-17 to 2026-12-26,100g
-678,XGXW SUGAR FREE BISCUIT SERIES,纖谷纖焙無糖輕膳餅乾系列,Sweet Snacks & Candy,XGXW SUGAR FREE BISCUIT SERIES 320g,纖谷纖焙無糖輕膳餅乾系列,Foody World 豐泰,4.48,each,2026-12-25 to 2026-12-31,
-679,Angel All Purpose Creamer,Angel 多用造忌廉,Hot Drink Infusions & Mixes,Angel All Purpose Creamer,,T&T 大統華,2.99,each,2026-12-25 to 2026-12-31,"2/$5.98 (or 3.35/ea), 370ml; Alberta stores only banner"
-679,Angel All Purpose Creamer,Angel 多用造忌廉,Hot Drink Infusions & Mixes,Angel All Purpose Creamer 370ML,Angel 多用造忌廉,88 Supermarket,2.48,each,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用
-680,Coffee,Maxwell House咖啡,Hot Drink Infusions & Mixes,Maxwell House Coffee,Maxwell House咖啡,Save-On-Foods,15.99,ea,2026-12-17 to 2026-12-26,864g or 900g
-681,Coffee Pods,Western Family 咖啡膠囊,Hot Drink Infusions & Mixes,Western Family Signature Coffee Pods,Western Family 咖啡膠囊,Save-On-Foods,10.99,ea,2026-12-17 to 2026-12-26,
-682,Folgers Classic Roast,Folgers 經典烘焙咖啡,Hot Drink Infusions & Mixes,Folgers Classic Roast,Folgers 經典烘焙咖啡,Save-On-Foods,7.99,ea,2026-12-17 to 2026-12-26,322g or 12's
-683,International Delight Coffee Enhancer,International Delight 咖啡調味劑,Hot Drink Infusions & Mixes,International Delight Coffee Enhancer,International Delight 咖啡調味劑,Buy-Low Foods,3.97,ea,2026-12-17 to 2026-12-26,
-684,Job's Tears Tea (Almond & Walnut),,Hot Drink Infusions & Mixes,Job's Tears Tea (Almond & Walnut),,H-Mart 韓亞龍,16.98,each,2026-12-24 to 2026-12-30,20g x 50
-685,Kicking Horse Ground Coffee,Kicking Horse 咖啡粉,Hot Drink Infusions & Mixes,Kicking Horse Ground Coffee,Kicking Horse 咖啡粉,Save-On-Foods,10.99,ea,2026-12-17 to 2026-12-26,
-685,Kicking Horse Ground Coffee,Kicking Horse 咖啡粉,Hot Drink Infusions & Mixes,Kicking Horse Ground Coffee,Kicking Horse 咖啡粉,Save-On-Foods,27.99,ea,2026-12-17 to 2026-12-26,"708g, 284g"
-686,Kicking Horse Organic Coffee,Kicking Horse 有機咖啡,Hot Drink Infusions & Mixes,Kicking Horse Organic Coffee,Kicking Horse 有機咖啡,Save-On-Foods,16.99,ea,2026-12-17 to 2026-12-26,454g
-687,Kicking Horse Whole Bean Coffee,Kicking Horse 全豆咖啡,Hot Drink Infusions & Mixes,Kicking Horse Whole Bean Coffee,Kicking Horse 全豆咖啡,Save-On-Foods,27.99,ea,2026-12-17 to 2026-12-26,850g
-688,Matcha Cold Brew Tea,抹茶冷萃茶,Hot Drink Infusions & Mixes,Guilt Matcha Cold Brew Tea Bag (Gyokuro/Jasmine),貴茶抹茶冷泡茶包(玉露/茉莉),T&T 大統華,4.66,each,2026-12-25 to 2026-12-31,21g | reclassified per audit r22
-689,Nescafe Instant Coffee,nescafe 速溶咖啡,Hot Drink Infusions & Mixes,Nescafe Instant Coffee 475G,nescafe 速溶咖啡,88 Supermarket,13.48,each,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
-689,Nescafe Instant Coffee,nescafe 速溶咖啡,Hot Drink Infusions & Mixes,Nescafe Rich Instant Coffee 170G,nescafe 特濃即溶咖啡,88 Supermarket,8.98,each,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
-690,Old Town White Coffee,舊街場白咖啡,Hot Drink Infusions & Mixes,Old Town White Coffee,舊街場白咖啡,T&T 大統華,8.66,each,2026-12-25 to 2026-12-31,375g-570g
-691,Ong Bau Salted Coffee,即溶鹽味咖啡,Hot Drink Infusions & Mixes,Ong Bau Salted Coffee 10X22G,即溶鹽味咖啡,88 Supermarket,5.48,each,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
-692,Ong Bau Salted Instant Coffee,,Hot Drink Infusions & Mixes,Ong Bau Salted Instant Coffee,,T&T 大統華,4.66,each,2026-12-25 to 2026-12-31,220g; Alberta stores only banner
-693,Only Goodness Tea,Only Goodness 茶,Hot Drink Infusions & Mixes,Only Goodness Tea,Only Goodness 茶,Save-On-Foods,3.99,ea,2026-12-17 to 2026-12-26,
-694,Starbucks Coffee,Starbucks 咖啡,Hot Drink Infusions & Mixes,Starbucks Coffee,Starbucks 咖啡,Buy-Low Foods,10.97,ea,2026-12-17 to 2026-12-26,240g or 10s
-695,Tim Hortons Coffee,Tim Hortons 咖啡,Hot Drink Infusions & Mixes,Tim Hortons Coffee,Tim Hortons 咖啡,Buy-Low Foods,22.97,ea,2026-12-17 to 2026-12-26,825g or 875g
-695,Tim Hortons Coffee,Tim Hortons 咖啡,Hot Drink Infusions & Mixes,Tim Hortons Coffee,Tim Hortons 咖啡,Save-On-Foods,12.99,ea,2026-12-17 to 2026-12-26,
-695,Tim Hortons Coffee,Tim Hortons 咖啡,Hot Drink Infusions & Mixes,Tim Hortons Coffee,Tim Hortons 咖啡,Save-On-Foods,22.99,ea,2026-12-17 to 2026-12-26,"300g or 12's, Ground (875g) or Pods (30's)"
-696,Tim Hortons French Vanilla Cappucino,Tim Hortons 雲呢拿泡沫咖啡,Hot Drink Infusions & Mixes,Tim Hortons French Vanilla Cappucino,Tim Hortons 雲呢拿泡沫咖啡,Save-On-Foods,7.99,ea,2026-12-17 to 2026-12-26,454g
-697,Tim Hortons Hot Chocolate,Tim Hortons 熱朱古力,Hot Drink Infusions & Mixes,Tim Hortons Hot Chocolate,Tim Hortons 熱朱古力,Save-On-Foods,6.49,ea,2026-12-17 to 2026-12-26,500g
-698,Western Family Candy Cane Hot Chocolate Mix,Western Family 拐杖糖朱古力粉,Hot Drink Infusions & Mixes,Western Family Candy Cane Hot Chocolate Mix,Western Family 拐杖糖朱古力粉,Save-On-Foods,8.99,ea,2026-12-17 to 2026-12-26,
-699,Bird's Nest Drink,燕窩飲品,Cold & Flavored Drinks,Brand's Bird's Nest Soup (Rock Sugar/No Added Sugar),白蘭氏燕窩(冰糖/無糖),T&T 大統華,64.97,each,2026-12-25 to 2026-12-31,68ml x 6 | reclassified per audit r22
-700,Bottled Coffee Drink,瓶裝咖啡飲品,Cold & Flavored Drinks,Starbucks Almond Oat Peppermint Mocha,Starbucks 杏仁燕麥薄荷朱古力咖啡,Save-On-Foods,5.99,ea,2026-12-17 to 2026-12-26,828 g | reclassified per audit r22
-701,Bottled Tea,樽裝茶,Cold & Flavored Drinks,NONGFU SPRING JASMINE TEA (CASE) 500mlx15,箱裝東方樹葉茉莉花茶,Foody World 豐泰,9.99,each,2026-12-25 to 2026-12-31,per case 500mlx15 | reclassified per audit r22
-702,Coca-Cola Beverages,coca cola 飲品,Cold & Flavored Drinks,Coca Cola Classic Fridgemate,可口可樂,PriceSmart 佳廉,7.99,ea,2026-12-17 to 2026-12-26,12X355mL; Buy 2 or More
-702,Coca-Cola Beverages,coca cola 飲品,Cold & Flavored Drinks,Coca-Cola Beverages,coca cola 飲品,Buy-Low Foods,7.97,ea,2026-12-17 to 2026-12-26,
-702,Coca-Cola Beverages,coca cola 飲品,Cold & Flavored Drinks,Coca-Cola Soft Drink,coca cola 汽水,Save-On-Foods,2.79,ea,2026-12-17 to 2026-12-26,
-702,Coca-Cola Beverages,coca cola 飲品,Cold & Flavored Drinks,Coca-Cola Soft Drinks,coca cola 汽水,Save-On-Foods,4.49,ea,2026-12-17 to 2026-12-26,
-702,Coca-Cola Beverages,coca cola 飲品,Cold & Flavored Drinks,Coca-Cola Soft Drinks,coca cola 汽水,Save-On-Foods,7.99,ea,2026-12-17 to 2026-12-26,
-702,Coca-Cola Beverages,coca cola 飲品,Cold & Flavored Drinks,Coca-Cola/Fanta Soft Drink,可口可樂/芬達汽水,T&T 大統華,2.49,each,2026-12-25 to 2026-12-31,"2/$4.98 (or 2.87/ea), 300ml"
-703,Coconut Milk Tea,聖誕小狗椰香奶茶,Cold & Flavored Drinks,Christmas Puppy Coconut Milk Tea,聖誕小狗椰香奶茶,T&T 大統華,5.99,each,2026-11-13 to 2026-12-26,/90ml; NEW 新商品; T&T Kitchen Winter Joy; 11/13-12/26; BC & Alberta stores only (except Surrey store)
-704,Coconut Tree Coconut Drink,椰樹牌椰汁,Cold & Flavored Drinks,Coconut Tree Coconut Drink,椰樹牌椰汁,T&T 大統華,4.44,each,2026-12-25 to 2026-12-31,"2/$8.88 (or 6.08/ea), 1.25L"
-705,Cranberry Juice,Ocean Spray 飲品,Cold & Flavored Drinks,Ocean Spray Beverage,Ocean Spray 飲品,Buy-Low Foods,3.77,ea,2026-12-17 to 2026-12-26,
-706,Fuze Iced Tea,Fuze 冰茶,Cold & Flavored Drinks,Fuze Iced Tea,Fuze 冰茶,Save-On-Foods,7.99,ea,2026-12-17 to 2026-12-26,
-707,Genki Forest Sparkling Water - 5 Varieties,Genki Forest蘇打汽水(箱) - 五款,Cold & Flavored Drinks,Genki Forest Sparkling Water - 5 Varieties,Genki Forest蘇打汽水(箱) - 五款,New Pacific 東昇超市,11.99,each,2026-12-24 to 2026-12-28,per case (箱)
-708,Honeymoon Dessert Mango Pomelo Sago Drink,蒲記甜品楊枝甘露,Cold & Flavored Drinks,Honeymoon Dessert Mango Pomelo Sago Drink 6x190g,蒲記甜品楊枝甘露,New Pacific 東昇超市,17.99,each,2026-12-24 to 2026-12-28,per box (BOX)
-709,Itoen Green Tea/Unsweetened Jasmine Green Tea,伊藤園日本綠茶/茉莉花茶,Cold & Flavored Drinks,Itoen Green Tea/Unsweetened Jasmine Green Tea,伊藤園日本綠茶/茉莉花茶,T&T 大統華,4.48,each,2026-12-25 to 2026-12-31,2L
-710,Korean Red Ginseng Extract,,Cold & Flavored Drinks,Korean Red Ginseng Extract,,H-Mart 韓亞龍,19.98,each,2026-12-24 to 2026-12-30,240g; Coquitlam Store Only; FREE GIFT
-711,Korean Red Ginseng Gold Extract (6-Year),,Cold & Flavored Drinks,Korean Red Ginseng Gold Extract (6-Year),,H-Mart 韓亞龍,214.2,each,2026-12-24 to 2026-12-30,Coquitlam Store Only; holiday gift
-712,Korean Rice Punch,韓國甜米飲,Cold & Flavored Drinks,Rice Punch / Cinnamon Punch,,H-Mart 韓亞龍,4.98,each,2026-12-24 to 2026-12-30,1.5L | reclassified per audit r22
-713,Master Kong Green Tea Drink Honey Jasmine Flavour,Master Kong綠茶-蜂蜜茉莉味,Cold & Flavored Drinks,Master Kong Green Tea Drink Honey Jasmine Flavour,Master Kong綠茶-蜂蜜茉莉味,PriceSmart 佳廉,2.99,ea,2026-12-17 to 2026-12-26,2L; My Offers first 3 at 2.69
-714,Minute Maid Juice,Minute Maid 果汁,Cold & Flavored Drinks,Minute Maid Juice,Minute Maid 果汁,Save-On-Foods,4.0,ea,2026-12-17 to 2026-12-26,
-714,Minute Maid Juice,Minute Maid 果汁,Cold & Flavored Drinks,Minute Maid Zero Sugar Juice,Minute Maid 無糖果汁,Save-On-Foods,2.99,ea,2026-12-17 to 2026-12-26,
-715,Ocean Spray Cranberry Cocktail,Ocean Spray 紅莓汁,Cold & Flavored Drinks,Ocean Spray Cranberry Cocktail,Ocean Spray 紅莓汁,Save-On-Foods,9.0,ea,2026-12-17 to 2026-12-26,
-716,Orange Juice,Western Family 橙汁,Cold & Flavored Drinks,Western Family Orange Juice,Western Family 橙汁,Buy-Low Foods,3.97,ea,2026-12-17 to 2026-12-26,
-717,Pepsi Soft Drink,百事汽水,Cold & Flavored Drinks,Pepsi Soft Drink,百事汽水,Buy-Low Foods,1.47,ea,2026-12-17 to 2026-12-26,
-718,San Pellegrino Ciao! Sparkling Beverages or Natural,San Pellegrino Ciao! 有氣飲品或天然,Cold & Flavored Drinks,San Pellegrino Ciao! Sparkling Beverages or Natural,San Pellegrino Ciao! 有氣飲品或天然,Save-On-Foods,6.99,ea,2026-12-17 to 2026-12-26,
-719,Simply Beverage,Simply Beverage,Cold & Flavored Drinks,Simply Beverage,Simply Beverage,Save-On-Foods,4.49,ea,2026-12-17 to 2026-12-26,
-720,Simply Cranberry Cocktail,小紅莓汁,Cold & Flavored Drinks,Simply Cranberry Cocktail,小紅莓汁,Save-On-Foods,4.99,ea,2026-12-17 to 2026-12-26,
-721,Simply Orange Juice,Simply Orange 橙汁,Cold & Flavored Drinks,Simply Orange Juice,Simply Orange 橙汁,Save-On-Foods,7.99,ea,2026-12-17 to 2026-12-26,
-722,Sparkling Waters,Western Family 有氣礦泉水,Cold & Flavored Drinks,Western Family Sparkling Water,Western Family 有氣礦泉水,Save-On-Foods,5.99,ea,2026-12-17 to 2026-12-26,
-723,Spring Water,Pure Life 礦泉水,Cold & Flavored Drinks,Pure Life Spring Water,Pure Life 礦泉水,Save-On-Foods,4.99,ea,2026-12-17 to 2026-12-26,
-724,WAHAHA VITAMIN A&D CALCIUM MILK BEVERAGE 240ml x24,娃哈哈AD鈣奶系列,Cold & Flavored Drinks,WAHAHA VITAMIN A&D CALCIUM MILK BEVERAGE 240ml x24,娃哈哈AD鈣奶系列,Foody World 豐泰,2.5,each,2026-12-25 to 2026-12-31,2/$5.00
-725,Western Family Sparkling Apple Juice,Western Family 蘋果氣泡果汁,Cold & Flavored Drinks,Western Family Sparkling Apple Juice,Western Family 蘋果氣泡果汁,Buy-Low Foods,3.97,ea,2026-12-17 to 2026-12-26,
-726,Western Family Spiced Apple Cider,Western Family 香蘋果汁,Cold & Flavored Drinks,Western Family Spiced Apple Cider,Western Family 香蘋果汁,Buy-Low Foods,3.47,ea,2026-12-17 to 2026-12-26,
-727,Western Family Spring Water,Western Family 蒸餾水,Cold & Flavored Drinks,Western Family Spring Water,Western Family 蒸餾水,Save-On-Foods,4.49,ea,2026-12-17 to 2026-12-26,
-728,Loxton De-Alcoholized Wine,Loxton 無酒精葡萄酒,Alcoholic Beverages,Loxton De-Alcoholized Wine,Loxton 無酒精葡萄酒,Save-On-Foods,8.99,ea,2026-12-17 to 2026-12-26,
-729,Non-Alcoholic Beers,Heineken Premium 無酒精啤酒,Alcoholic Beverages,Heineken Premium Non-Alcoholic Beer,Heineken Premium 無酒精啤酒,Save-On-Foods,19.99,ea,2026-12-17 to 2026-12-26,
-730,Niuriss Infant Formula Powder,Niuriss 嬰兒配方奶粉,Baby Food & Formula,Niuriss Infant Formula Powder,Niuriss 嬰兒配方奶粉,Save-On-Foods,35.99,ea,2026-12-17 to 2026-12-26,
-731,Once Upon a Farm Baby Food Puree,Once Upon a Farm 嬰兒果蓉,Baby Food & Formula,Once Upon a Farm Baby Food Puree,Once Upon a Farm 嬰兒果蓉,Save-On-Foods,12.0,ea,2026-12-17 to 2026-12-26,
-732,Bacon,煙肉,Deli & Sausages,Campfire Bacon,Campfire 煙肉,Buy-Low Foods,3.47,ea,2026-12-17 to 2026-12-26,375g
-732,Bacon,煙肉,Deli & Sausages,Western Family Thick Cut Bacon,Western Family 厚切煙肉,Save-On-Foods,13.99,ea,2026-12-17 to 2026-12-26,500g
-733,Cured/Cooked Ham,加工火腿,Deli & Sausages,Schneiders Ham,Schneiders 火腿,Save-On-Foods,11.99,ea,2026-12-17 to 2026-12-26,
-733,Cured/Cooked Ham,加工火腿,Deli & Sausages,Western Family Dinner Ham,Western Family 晚餐火腿,Buy-Low Foods,11.97,ea,2026-12-17 to 2026-12-26,650g
-733,Cured/Cooked Ham,加工火腿,Deli & Sausages,Western Family Signature Half Ham,Western Family 精選半邊火腿,Save-On-Foods,5.99,/lb,2026-12-17 to 2026-12-26,
-733,Cured/Cooked Ham,加工火腿,Deli & Sausages,Western Family Smoked Ham,Western Family 煙肉火腿,Save-On-Foods,2.99,/lb,2026-12-17 to 2026-12-26,6.59/kg
-734,European Cocktail Wieners,,Deli & Sausages,European Cocktail Wieners,,H-Mart 韓亞龍,7.98,each,2026-12-24 to 2026-12-30,375g
-735,Garlic Sausage,蒜味香腸,Deli & Sausages,FRESH SAUSAGES,新鮮香腸,Save-On-Foods,1.99,ea,2026-12-17 to 2026-12-26,
-735,Garlic Sausage,蒜味香腸,Deli & Sausages,Garlic Coil Sausage,蒜味腸卷,Save-On-Foods,7.99,ea,2026-12-17 to 2026-12-26,
-735,Garlic Sausage,蒜味香腸,Deli & Sausages,Garlic Sausage,蒜味香腸,Save-On-Foods,2.79,ea,2026-12-17 to 2026-12-26,250g
-736,Hereford Vienna Sausage,Hereford 維也納罐頭香腸,Deli & Sausages,Hereford Vienna Sausage 130G,Hereford 維也納罐頭香腸,88 Supermarket,1.48,each,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
-737,Johnsonville Sausages,Johnsonville 香腸,Deli & Sausages,Johnsonville Sausages,Johnsonville 香腸,Buy-Low Foods,5.97,ea,2026-12-17 to 2026-12-26,375g or 500g
-738,Kabanos Sausage,Kabanos 香腸,Deli & Sausages,Kabanos Sausage,Kabanos 香腸,Save-On-Foods,2.79,ea,2026-12-17 to 2026-12-26,
-739,Korean Sausage,韓國腸,Deli & Sausages,Korean Sweet Sausage,,H-Mart 韓亞龍,19.98,each,2026-12-24 to 2026-12-30,Holiday gift set | reclassified per audit r22
-740,Lunch Meat,,Deli & Sausages,Lunch Meat,,H-Mart 韓亞龍,1.98,each,2026-12-24 to 2026-12-30,340g; Downtown/Richmond stores ONLY
-741,Olymel EntrÃ©e,Olymel 燒雞,Deli & Sausages,Olymel EntrÃ©e,Olymel 燒雞,Save-On-Foods,9.99,ea,2026-12-17 to 2026-12-26,400g
-742,Prosciutto,意大利火腿,Deli & Sausages,San Daniele Prosciutto,意大利火腿,Buy-Low Foods,4.97,ea,2026-12-17 to 2026-12-26,
-743,Sausage Rings,Schneiders 腸仔圈,Deli & Sausages,Schneiders Sausage Ring,Schneiders 腸仔圈,Save-On-Foods,9.99,ea,2026-12-17 to 2026-12-26,
-744,Siwin Sweet Longanisa,,Deli & Sausages,Siwin Sweet Longanisa,,T&T 大統華,4.49,each,2026-12-25 to 2026-12-31,"2/$8.97 (or 5.27/ea), 375g; Alberta stores only banner"
-745,Taiwan Way FZ Taiwanese Pork Sausage Original/Garlic,台灣味急凍原味/蒜味台式香腸,Deli & Sausages,Taiwan Way FZ Taiwanese Pork Sausage Original/Garlic 375G,台灣味急凍原味/蒜味台式香腸,88 Supermarket,6.88,each,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
-746,Vienna Montreal Style Smoked Beef,Vienna 蒙特利爾式煙燻牛肉,Deli & Sausages,Vienna Montreal Style Smoked Beef,Vienna 蒙特利爾式煙燻牛肉,Save-On-Foods,3.49,/100g,2026-12-17 to 2026-12-26,
-747,Wing Wing Pork Sausage,樂榮臘腸,Deli & Sausages,Wing Wing Chinese Style Pork Sausage,榮業白臘腸,T&T 大統華,5.47,each,2026-12-25 to 2026-12-31,375g
-747,Wing Wing Pork Sausage,樂榮臘腸,Deli & Sausages,Wing Wing Pork Sausage 375G,樂榮臘腸,88 Supermarket,5.38,each,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
+494,Buenas Tipas Hopia (Mung Bean/Ube),,Bakery & Bread,Buenas Tipas Hopia (Mung Bean/Ube),,T&T 大統華,4.97,each,2026-12-25 to 2026-12-31,10 x 120g; Alberta stores only banner
+495,Buns,薯仔布里歐麵包,Bakery & Bread,Potato Brioche Buns,薯仔布里歐麵包,Save-On-Foods,3.99,ea,2026-12-17 to 2026-12-26,590g
+496,Cakes,冬季雜莓忌廉蛋糕,Bakery & Bread,Winter Berry Chantilly Cake,冬季雜莓忌廉蛋糕,Save-On-Foods,29.99,ea,2026-12-17 to 2026-12-26,1.36 kg
+497,CHESTNUT CREAM SWISS ROLL,栗香奶油卷,Bakery & Bread,CHESTNUT CREAM SWISS ROLL,栗香奶油卷,Foody World 豐泰,6.99,each,2026-12-25 to 2026-12-31,
+498,Christmas Cake,聖誕蛋糕,Bakery & Bread,Christmas Cake - Chocolate,,H-Mart 韓亞龍,47.0,each,2026-12-24 to 2026-12-30,reclassified per audit r22
+498,Christmas Cake,聖誕蛋糕,Bakery & Bread,Christmas Cake - Red Velvet,,H-Mart 韓亞龍,45.0,each,2026-12-24 to 2026-12-30,reclassified per audit r22
+498,Christmas Cake,聖誕蛋糕,Bakery & Bread,Christmas Cake - Ruby Strawberry,,H-Mart 韓亞龍,40.0,each,2026-12-24 to 2026-12-30,reclassified per audit r22
+499,Cinnamon Buns,玉桂卷,Bakery & Bread,Cinnamon Buns,玉桂卷,Save-On-Foods,5.99,ea,2026-12-17 to 2026-12-26,
+500,Colombin French Pie Cookie Selection,日本精選法式派綜合組,Bakery & Bread,Colombin French Pie Cookie Selection,日本精選法式派綜合組,PriceSmart 佳廉,18.99,ea,2026-12-17 to 2026-12-26,129g
+501,Country Harvest Bread,Country Harvest 麵包,Bakery & Bread,Country Harvest Bread,Country Harvest 麵包,Save-On-Foods,2.99,ea,2026-12-17 to 2026-12-26,600g
+502,DELUXE CROISSANT & WRAP PLATTER,豪華牛角包及卷餅拼盤,Bakery & Bread,DELUXE CROISSANT & WRAP PLATTER,豪華牛角包及卷餅拼盤,Save-On-Foods,69.99,ea,2026-12-17 to 2026-12-26,
+503,DESSERT SQUARE TRAY,甜品方盤,Bakery & Bread,DESSERT SQUARE TRAY,甜品方盤,Save-On-Foods,38.99,ea,2026-12-17 to 2026-12-26,
+504,Dijon Egg Yolk Bun,點匠奶黃鹹蛋包,Bakery & Bread,Dijon Egg Yolk Bun,點匠奶黃鹹蛋包,PriceSmart 佳廉,7.29,ea,2026-12-17 to 2026-12-26,380g
+505,Dinner Buns,Dinner包,Bakery & Bread,Dinner Buns,Dinner包,Save-On-Foods,3.49,ea,2026-12-17 to 2026-12-26,
+506,dinner rolls/crustini buns,餐包,Bakery & Bread,Butterflake Rolls,牛油餐包,Save-On-Foods,3.49,ea,2026-12-17 to 2026-12-26,
+506,dinner rolls/crustini buns,餐包,Bakery & Bread,Dinner Rolls,餐包,Buy-Low Foods,4.97,ea,2026-12-17 to 2026-12-26,
+506,dinner rolls/crustini buns,餐包,Bakery & Bread,King's Hawaiian Sweet Rolls,King's Hawaiian 甜餐包,Buy-Low Foods,3.97,ea,2026-12-17 to 2026-12-26,
+507,Durian Pastry,港式榴槤酥,Bakery & Bread,Hong Kong Style Durian Pastry,港式榴槤酥,T&T 大統華,7.5,each,2026-12-25 to 2026-12-31,"/box, 30g x 6 | reclassified per audit r22"
+508,English Muffins,Western Family 英式鬆餅,Bakery & Bread,Western Family English Muffins,Western Family 英式鬆餅,Buy-Low Foods,1.97,ea,2026-12-17 to 2026-12-26,360 g
+508,English Muffins,Western Family 英式鬆餅,Bakery & Bread,Western Family English Muffins,Western Family 英式鬆餅,Save-On-Foods,2.99,ea,2026-12-17 to 2026-12-26,
+509,Everything Bagels,Western Family 什錦包達,Bakery & Bread,Western Family Everything Bagels,Western Family 什錦包達,Save-On-Foods,3.49,ea,2026-12-17 to 2026-12-26,
+510,Furlani Garlic Toast Parmesan/Texas,Furlani 德州蒜蓉包士 蒜蓉/巴馬臣芝士味,Bakery & Bread,Furlani Garlic Toast Parmesan/Texas 638G,Furlani 德州蒜蓉包士 蒜蓉/巴馬臣芝士味,88 Supermarket,5.28,each,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
+511,Garlic Baguette,蒜香法國麵包,Bakery & Bread,Western Family Garlic Baguette,Western Family 蒜蓉法包,Buy-Low Foods,2.97,ea,2026-12-17 to 2026-12-26,
+512,"Goldilocks Cheese Loaf 8""",Goldilocks 芝士餐包8寸,Bakery & Bread,"Goldilocks Cheese Loaf 8"" 420G",Goldilocks 芝士餐包8寸,88 Supermarket,6.98,each,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
+513,Kimberley's Frosted Cookies or Cupcakes,Kimberley's 糖霜曲奇或杯子蛋糕,Bakery & Bread,Kimberley's Frosted Cookies or Cupcakes,Kimberley's 糖霜曲奇或杯子蛋糕,Buy-Low Foods,3.97,ea,2026-12-17 to 2026-12-26,284g or 383g
+514,Kitagawa Glazed Mochi Donut (Matcha/Chocolate),北村渡輝甜甜圈(抹茶/巧克力),Bakery & Bread,Kitagawa Glazed Mochi Donut (Matcha/Chocolate),北村渡輝甜甜圈(抹茶/巧克力),T&T 大統華,14.88,each,2026-12-25 to 2026-12-31,336g/ 400g
+515,Mango Pudding & Chestnut Cartoon cake,芒果布丁栗子卡通蛋糕,Bakery & Bread,Lychee Pudding and Blueberry Cartoon Cake,荔枝布丁藍莓卡通蛋糕,PriceSmart 佳廉,28.99,ea,2026-12-17 to 2026-12-26,regular $34.99
+515,Mango Pudding & Chestnut Cartoon cake,芒果布丁栗子卡通蛋糕,Bakery & Bread,Mango Pudding & Chestnut Cartoon cake,Mango布丁栗子卡通蛋糕,PriceSmart 佳廉,28.99,ea,2026-12-17 to 2026-12-26,
+515,Mango Pudding & Chestnut Cartoon cake,芒果布丁栗子卡通蛋糕,Bakery & Bread,Mango Pudding and Chestnut Cartoon Cake,Mango布丁栗子卡通蛋糕,PriceSmart 佳廉,28.99,ea,2026-12-17 to 2026-12-26,regular $34.99
+516,Mei Yee Swiss Roll Assorted,美怡各款瑞士卷,Bakery & Bread,Mei Yee Swiss Roll Assorted,美怡各款瑞士卷,88 Supermarket,4.48,each,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
+517,Mousse Cakes,Tuxedo Truffle 朱古力慕絲蛋糕,Bakery & Bread,Tuxedo Truffle Mousse Cake,Tuxedo Truffle 朱古力慕絲蛋糕,Save-On-Foods,12.99,ea,2026-12-17 to 2026-12-26,590g or 650g
+518,Muffins,香蕉朱古力粒鬆餅,Bakery & Bread,Banana Chocolate Chunk Muffins,香蕉朱古力粒鬆餅,Save-On-Foods,4.99,ea,2026-12-17 to 2026-12-26,540g
+519,pandesal (sweet bun),菲律賓餐包,Bakery & Bread,Aling Mary's Pandesal 780G,Aling Mary's 菲律賓餐包,88 Supermarket,5.48,each,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用
+519,pandesal (sweet bun),菲律賓餐包,Bakery & Bread,Pandesal (Sweet Bun),,T&T 大統華,6.5,each,2026-12-25 to 2026-12-31,/pack; Alberta stores only banner
+520,Portuguese Egg Tart,葡式蛋撻,Bakery & Bread,Portuguese Egg Tart,葡式蛋撻,T&T 大統華,7.0,each,2026-12-25 to 2026-12-31,"/box, 490g"
+521,Pumpkin Pie,南瓜批,Bakery & Bread,Pumpkin Pie,南瓜批,Buy-Low Foods,4.97,ea,2026-12-17 to 2026-12-26,
+521,Pumpkin Pie,南瓜批,Bakery & Bread,Signature Pumpkin Pie,南瓜批,Save-On-Foods,7.99,ea,2026-12-17 to 2026-12-26,750g
+522,Raisin Bread,提子方包,Bakery & Bread,Raisin Bread,提子方包,PriceSmart 佳廉,2.99,ea,2026-12-17 to 2026-12-26,450g
+523,Scones,檸檬紅莓鬆餅,Bakery & Bread,Lemon Cranberry Scones,檸檬紅莓鬆餅,Save-On-Foods,4.99,ea,2026-12-17 to 2026-12-26,
+524,Strawberry Cream Roll,草莓奶油卷,Bakery & Bread,Strawberry Cream Roll,鮮草莓生乳卷,T&T 大統華,13.95,each,2026-12-25 to 2026-12-31,"/box, 400g | reclassified per audit r22"
+525,Sundar by Western Family Mini Naan Bites,Western Family 迷你印度烤餅,Bakery & Bread,Sundar by Western Family Mini Naan Bites,Western Family 迷你印度烤餅,Save-On-Foods,2.49,ea,2026-12-17 to 2026-12-26,450g
+526,Swirl Cube XL,旋風立方特大裝,Bakery & Bread,Swirl Cube XL,旋風立方特大裝,Save-On-Foods,9.99,ea,2026-12-17 to 2026-12-26,
+527,TARO PASTRY,芋頭酥,Bakery & Bread,TARO PASTRY 460g,芋頭酥,Foody World 豐泰,11.99,each,2026-12-25 to 2026-12-31,
+528,taro/red bean/walnut buns,芋泥包／紅豆包／核桃紅豆包,Bakery & Bread,Japanese Red Bean,日式紅豆包,PriceSmart 佳廉,1.99,ea,2026-12-17 to 2026-12-26,94g
+528,taro/red bean/walnut buns,芋泥包／紅豆包／核桃紅豆包,Bakery & Bread,Red Bean Coconut Bread,紅豆椰絲吐司,T&T 大統華,3.5,each,2026-12-25 to 2026-12-31,"2/$7 (or 3.75/pack), 300g"
+528,taro/red bean/walnut buns,芋泥包／紅豆包／核桃紅豆包,Bakery & Bread,Red Bean Fish Shaped Bread,,H-Mart 韓亞龍,9.98,each,2026-12-24 to 2026-12-30,700g
+529,WISSDOO TOAST BREAD SERIES,味滋多吐司麵包系列,Bakery & Bread,WISSDOO TOAST BREAD SERIES 336-480g,味滋多吐司麵包系列,Foody World 豐泰,7.88,each,2026-12-25 to 2026-12-31,
+530,Yashiang Tea Sponge Cake,鴨屎香茶黃金蛋糕,Bakery & Bread,Yashiang Tea Sponge Cake,鴨屎香茶黃金蛋糕,T&T 大統華,3.48,each,2026-12-25 to 2026-12-31,"2/$6.95 (or 3.65/each), 200g"
+531,Ben & Jerry's Ice Cream,Ben & Jerry's 雪糕,Frozen Desserts,Ben & Jerry's Ice Cream,Ben & Jerry's 雪糕,Save-On-Foods,4.99,ea,2026-12-17 to 2026-12-26,
+532,Breyers Creamery Style Ice Cream,Breyers 忌廉雪糕,Frozen Desserts,Breyers Creamery Style French Vanilla,香草雪糕,PriceSmart 佳廉,3.99,ea,2026-12-17 to 2026-12-26,1.41L
+532,Breyers Creamery Style Ice Cream,Breyers 忌廉雪糕,Frozen Desserts,Breyers Creamery Style Ice Cream,Breyers 忌廉雪糕,Save-On-Foods,4.99,ea,2026-12-17 to 2026-12-26,
+533,Frozen Desserts,So Delicious 無乳雪糕,Frozen Desserts,So Delicious Dairy Free Frozen Dessert,So Delicious 無乳雪糕,Save-On-Foods,5.99,ea,2026-12-17 to 2026-12-26,
+534,Fruit Pies,Apple紅莓批,Frozen Desserts,Apple Cranberry Overload Pie,Apple紅莓批,Save-On-Foods,19.99,ea,2026-12-17 to 2026-12-26,1.04 kg
+535,Grazy Non-Dairy Dessert,Grazy 純素甜品,Frozen Desserts,Grazy Non-Dairy Dessert,Grazy 純素甜品,Save-On-Foods,7.99,ea,2026-12-17 to 2026-12-26,
+536,Ice Cream Taiyaki (Original / Matcha),,Frozen Desserts,Ice Cream Taiyaki (Original / Matcha),,H-Mart 韓亞龍,4.98,each,2026-12-24 to 2026-12-30,80ml x 5
+537,Mengniu Ice Bar (Green Bean/Crispy Chocolate),蒙牛雪條(綠色心情/脆芯脆),Frozen Desserts,Mengniu Ice Bar (Green Bean/Crispy Chocolate),蒙牛雪條(綠色心情/脆芯脆),T&T 大統華,8.97,each,2026-12-25 to 2026-12-31,70g x 5/ 70g x 8
+538,San Miguel Gold Label Ice Cream Assorted 1.5L,Kem San Miguel Gold Label 各款雪糕,Frozen Desserts,San Miguel Gold Label Ice Cream Assorted 1.5L,Kem San Miguel Gold Label 各款雪糕,88 Supermarket,8.88,each,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用
+539,Sara's Green Tea Ice Cream Cake,抹茶綠茶雪糕蛋糕,Frozen Desserts,Sara's Green Tea Ice Cream Cake,抹茶綠茶雪糕蛋糕,PriceSmart 佳廉,21.99,ea,2026-12-17 to 2026-12-26,1.4L
+540,Shirakiku Matcha Ice Cream,shirakiku 抹茶雪糕,Frozen Desserts,Shirakiku Matcha Ice Cream,shirakiku 抹茶雪糕,PriceSmart 佳廉,5.99,ea,2026-12-17 to 2026-12-26,1L
+541,Sorbetero Frozen Dairy Dessert (Mango/Purple Yam/Coconut),,Frozen Desserts,Sorbetero Frozen Dairy Dessert (Mango/Purple Yam/Coconut),,T&T 大統華,6.97,each,2026-12-25 to 2026-12-31,1.4L; Alberta stores only banner
+542,Western Family Signature Ice Cream,Western Family 精選雪糕,Frozen Desserts,Western Family Signature Ice Cream,Western Family 精選雪糕,Buy-Low Foods,4.97,ea,2026-12-17 to 2026-12-26,
+543,Binggrae Flavoured Milk Drink,冰極牛奶飲料,Milk & Cream,Binggrae Flavoured Milk Drink,冰極牛奶飲料,T&T 大統華,7.97,each,2026-12-25 to 2026-12-31,200ml x 6
+544,Carnation Thick Cream 170ML,三花牌厚忌廉,Milk & Cream,Carnation Thick Cream 170ML,三花牌厚忌廉,88 Supermarket,2.98,each,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
+545,Earth's Own Oat Nog,Earth's Own 燕麥奶飲品,Milk & Cream,Earth's Own Barista Oat/Soy Protein Beverage,咖啡師燕麥奶/豆奶,T&T 大統華,5.97,each,2026-12-25 to 2026-12-31,946ml
+545,Earth's Own Oat Nog,Earth's Own 燕麥奶飲品,Milk & Cream,Earth's Own Oat Nog,Earth's Own 燕麥奶飲品,Save-On-Foods,3.99,ea,2026-12-17 to 2026-12-26,
+546,Mlikus Milk Drink,Mlikus 牛奶飲品,Milk & Cream,Mlikus (Original / Melon / Strawberry),,H-Mart 韓亞龍,4.98,each,2026-12-24 to 2026-12-30,36ml x 8 | reclassified per audit r22
+547,Silk Beverage,Silk Beverage,Milk & Cream,Silk Beverage,Silk Beverage,Save-On-Foods,3.99,ea,2026-12-17 to 2026-12-26,
+548,Silk Oat Barista,Silk 燕麥 Barista,Milk & Cream,Silk Oat Barista,Silk 燕麥 Barista,Save-On-Foods,5.49,ea,2026-12-17 to 2026-12-26,
+549,SUNRISE SOYA BEVERAGE SERIES 3.95L,SUNRISE豆漿皇系列,Milk & Cream,SUNRISE SOYA BEVERAGE SERIES 3.95L,SUNRISE豆漿皇系列,Foody World 豐泰,6.59,each,2026-12-25 to 2026-12-31,
+550,Superior Unsweetened Soy Drink,superior tofu 淡豆漿,Milk & Cream,Superior Tofu Unsweetened Soy Drink,superior tofu 淡豆漿,PriceSmart 佳廉,4.19,ea,2026-12-17 to 2026-12-26,1.89L
+551,TT MILK BEVERAGE SERIES,天太牛奶飲品系列,Milk & Cream,TT MILK BEVERAGE SERIES 6x250ml,天太牛奶飲品系列,Foody World 豐泰,9.88,each,2026-12-25 to 2026-12-31,
+552,Western Family Real Whipped Cream,Western Family 真忌廉,Milk & Cream,Western Family Real Whipped Cream,Western Family 真忌廉,Buy-Low Foods,3.77,ea,2026-12-17 to 2026-12-26,225g
+553,Alexis de Portneuf Brise du Matin Cheese or Camembert,Alexis de Portneuf 晨風芝士或金文拔芝士,Cheese & Butter,"Alexis de Portneuf Brise du Matin Cheese or Camembert, 300g",Alexis de Portneuf 晨風芝士或金文拔芝士 300克,Buy-Low Foods,7.97,ea,2026-12-17 to 2026-12-26,300g
+554,Babybel Cheese or Plant-Based,Babybel 芝士或植物基,Cheese & Butter,Babybel Cheese or Plant-Based,Babybel 芝士或植物基,Save-On-Foods,5.99,ea,2026-12-17 to 2026-12-26,120g
+555,Balderson Cheddar Cheese,Balderson Cheddar 芝士,Cheese & Butter,Balderson Cheddar Cheese,Balderson Cheddar 芝士,Save-On-Foods,12.99,ea,2026-12-17 to 2026-12-26,"280g, 250g or 280g"
+555,Balderson Cheddar Cheese,Balderson Cheddar 芝士,Cheese & Butter,Balderson Cheddar Cheese,Balderson Cheddar 芝士,Save-On-Foods,13.99,ea,2026-12-17 to 2026-12-26,
+555,Balderson Cheddar Cheese,Balderson Cheddar 芝士,Cheese & Butter,Balderson Truffle Cheddar Cheese,Balderson Truffle Cheddar 芝士,Save-On-Foods,13.99,ea,2026-12-17 to 2026-12-26,
+556,Boursin Cheese,Boursin 芝士,Cheese & Butter,Boursin Cheese,Boursin 芝士,Save-On-Foods,6.49,ea,2026-12-17 to 2026-12-26,150g
+557,Butter,Western Family 牛油,Cheese & Butter,Western Family Butter,Western Family 牛油,Buy-Low Foods,4.97,ea,2026-12-17 to 2026-12-26,"454g, 1 kg, 350g"
+558,Castello Blue Cheese,Castello 藍芝士,Cheese & Butter,Castello Blue Cheese,Castello 藍芝士,Save-On-Foods,3.99,ea,2026-12-17 to 2026-12-26,
+559,Castello Tickler Cheddar Cheese,Castello Tickler 車打芝士,Cheese & Butter,Castello Tickler Cheddar Cheese,Castello Tickler 車打芝士,Save-On-Foods,12.0,ea,2026-12-17 to 2026-12-26,Avg. 400g
+560,Cheddar Cheese,Glenstal 愛爾蘭車打芝士,Cheese & Butter,Glenstal Irish Cheddar Cheese,Glenstal 愛爾蘭車打芝士,Save-On-Foods,9.49,ea,2026-12-17 to 2026-12-26,150g
+561,Cheese,Kraft 芝士片,Cheese & Butter,Kraft Cheese Singles,Kraft 芝士片,Save-On-Foods,6.99,ea,2026-12-17 to 2026-12-26,
+562,Cheese Fondue,Fromalp Gourmet 火鍋芝士,Cheese & Butter,Fromalp Gourmet Fondue,Fromalp Gourmet 火鍋芝士,Buy-Low Foods,14.47,ea,2026-12-17 to 2026-12-26,450g
+563,Cracker Barrel Cheese,Cracker Barrel 芝士,Cheese & Butter,Cracker Barrel Cheese,Cracker Barrel 芝士,Buy-Low Foods,8.47,ea,2026-12-17 to 2026-12-26,"600g, 180g or 200g"
+564,Cream Cheese & Dips,忌廉芝士及蘸醬,Cheese & Butter,Kraft Philadelphia Cream Cheese,Kraft Philadelphia 忌廉芝士,Save-On-Foods,3.99,ea,2026-12-17 to 2026-12-26,
+564,Cream Cheese & Dips,忌廉芝士及蘸醬,Cheese & Butter,Kraft Philadelphia Dips,Kraft Philadelphia 芝士醬,Buy-Low Foods,3.97,ea,2026-12-17 to 2026-12-26,227g
+565,Dutch Edam Ball,荷蘭Edam波波芝士,Cheese & Butter,Dutch Edam Ball,荷蘭Edam波波芝士,Save-On-Foods,4.49,ea,2026-12-17 to 2026-12-26,
+566,El Pastor Cow Cheese Log,El Pastor 牛芝士條,Cheese & Butter,El Pastor Cow Cheese Log,El Pastor 牛芝士條,Save-On-Foods,5.99,ea,2026-12-17 to 2026-12-26,210g
+567,El Pastor Cow Cheese Pearls,El Pastor 芝士珍珠,Cheese & Butter,El Pastor Cow Cheese Pearls,El Pastor 芝士珍珠,Save-On-Foods,6.99,ea,2026-12-17 to 2026-12-26,210g
+568,Gouda Cheese,Pure Gold 荷蘭芝士,Cheese & Butter,Pure Gold Gouda Cheese,Pure Gold 荷蘭芝士,Save-On-Foods,9.99,ea,2026-12-17 to 2026-12-26,
+569,Gruyère Cheese,煙燻GruyÃ¨re芝士,Cheese & Butter,Smoked GruyÃ¨re Cheese,煙燻GruyÃ¨re芝士,Save-On-Foods,3.29,ea,2026-12-17 to 2026-12-26,
+570,Nuts for Cheese Dip,芝士沾醬用果仁,Cheese & Butter,Nuts for Cheese Dip,芝士沾醬用果仁,Save-On-Foods,7.49,ea,2026-12-17 to 2026-12-26,226g
+571,San Miguel Magnolia Cheezee,Magnolia 芝士磚,Cheese & Butter,San Miguel Magnolia Cheezee 440G,Magnolia 芝士磚,88 Supermarket,7.98,each,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用
+572,Saputo Mozzarellissima,Saputo 水牛芝士,Cheese & Butter,Saputo Mozzarellissima 340G,Saputo 水牛芝士,88 Supermarket,6.28,each,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
+573,The Laughing Cow Cheese,The Laughing Cow 笑牛芝士,Cheese & Butter,The Laughing Cow Cheese,The Laughing Cow 芝士,Save-On-Foods,4.99,ea,2026-12-17 to 2026-12-26,"140g, 133g or 140g"
+573,The Laughing Cow Cheese,The Laughing Cow 笑牛芝士,Cheese & Butter,The Laughing Cow Cheese Dippers,The Laughing Cow 芝士沾醬,Save-On-Foods,4.99,ea,2026-12-17 to 2026-12-26,
+574,Western Family Cream Cheese,Western Family 忌廉芝士,Cheese & Butter,Western Family Cream Cheese,Western Family 忌廉芝士,Buy-Low Foods,2.77,ea,2026-12-17 to 2026-12-26,227g or 250g
+575,Western Family Feta Cheese,Western Family 菲塔芝士,Cheese & Butter,Western Family Feta Cheese,Western Family 菲塔芝士,Save-On-Foods,5.99,ea,2026-12-17 to 2026-12-26,200g
+576,Western Family Ricotta Cheese,Western Family 意大利軟芝士,Cheese & Butter,Western Family Ricotta Cheese,Western Family 意大利軟芝士,Save-On-Foods,6.99,ea,2026-12-17 to 2026-12-26,500g
+577,Coconut Yogurt,Silk 椰子乳酪,Yogurt,Silk Coconut Yogurt,Silk 椰子乳酪,Save-On-Foods,4.29,ea,2026-12-17 to 2026-12-26,4 x 100g
+578,Danone Oîkos Greek Yogurt,Danone Oîkos 希臘式乳酪,Yogurt,Danone Oîkos Greek Yogurt,Danone Oîkos 希臘式乳酪,Buy-Low Foods,6.47,ea,2026-12-17 to 2026-12-26,650g or 750g
+579,12 Grain Mix,,Cereals & Oats,12 Grain Mix,,H-Mart 韓亞龍,22.98,each,2026-12-24 to 2026-12-30,1.35kg
+580,Goldroast Nutritious Cereal,金味營養麥片,Cereals & Oats,Goldroast Nutritious Cereal,金味營養麥片,T&T 大統華,7.97,each,2026-12-25 to 2026-12-31,600g
+581,HEROYAL AUSTRALIAN PURE OATMEAL,heroyal 澳洲純燕麥片,Cereals & Oats,HEROYAL AUSTRALIAN PURE OATMEAL 2.08kg,heroyal 澳洲純燕麥片,Foody World 豐泰,9.99,each,2026-12-25 to 2026-12-31,
+582,HEROYAL ORGANIC PURE OATMEAL,heroyal 有機純燕麥片,Cereals & Oats,HEROYAL ORGANIC PURE OATMEAL 1kg,heroyal 有機純燕麥片,Foody World 豐泰,7.88,each,2026-12-25 to 2026-12-31,
+583,Instant Cereal,即溶穀物飲,Cereals & Oats,Energen Instant Cereal (Vanilla/Chocolate),,T&T 大統華,8.88,each,2026-12-25 to 2026-12-31,1200g; Alberta stores only banner | reclassified per audit r22
+584,Kellogg's Cereal,Kellogg's 穀物早餐,Cereals & Oats,Kellogg's Cereal,Kellogg's 穀物早餐,Buy-Low Foods,5.47,ea,2026-12-17 to 2026-12-26,600g or 650g
+585,Lotus Root Powder,藕粉,Cereals & Oats,LI ZiQi Osmanthus Nut Lotus Root Powder 350g,李子柒桂花堅果藕粉,New Pacific 東昇超市,10.99,each,2026-12-24 to 2026-12-28,reclassified per audit r22
+586,Oatmeal,Western Family 蛋白質燕麥片,Cereals & Oats,Western Family Protein Oatmeal,Western Family 蛋白質燕麥片,Save-On-Foods,9.0,ea,2026-12-17 to 2026-12-26,300g
+587,Post Shreddies Cereal,Post 麥片,Cereals & Oats,Post Shreddies Cereal,Post 麥片,Save-On-Foods,5.99,ea,2026-12-17 to 2026-12-26,635g / 600g
+588,Quaker High Protein Oatmeal,Quaker 高蛋白燕麥片,Cereals & Oats,Quaker High Protein Oatmeal,Quaker 高蛋白燕麥片,Save-On-Foods,10.0,ea,2026-12-17 to 2026-12-26,228g
+589,Rolled Oats,Only Goodness 原片燕麥,Cereals & Oats,Only Goodness Rolled Oats,Only Goodness 原片燕麥,Save-On-Foods,6.49,ea,2026-12-17 to 2026-12-26,1 kg
+590,Terra Granola,Terra Granola,Cereals & Oats,Terra Granola,Terra Granola,Save-On-Foods,8.49,ea,2026-12-17 to 2026-12-26,
+591,Western Family Granola,Western Family 麥片,Cereals & Oats,Western Family Granola,Western Family 麥片,Save-On-Foods,5.99,ea,2026-12-17 to 2026-12-26,600g
+592,Ace Crackers,,Savory Snacks,Ace Crackers,,H-Mart 韓亞龍,4.98,each,2026-12-24 to 2026-12-30,304g
+593,Assorted Seaweed Crackers,,Savory Snacks,Assorted Seaweed Crackers,,H-Mart 韓亞龍,9.98,each,2026-12-24 to 2026-12-30,1kg
+594,Cheetos Snacks,Cheetos 零食,Savory Snacks,Cheetos Snacks,Cheetos 零食,Save-On-Foods,8.0,ea,2026-12-17 to 2026-12-26,205g or 285g
+595,Christie Crackers,Christie Crackers,Savory Snacks,Christie Crackers,Christie Crackers,Buy-Low Foods,1.97,ea,2026-12-17 to 2026-12-26,
+595,Christie Crackers,Christie Crackers,Savory Snacks,Christie Ritz Crackers,Christie Ritz 梳打餅,Save-On-Foods,5.0,ea,2026-12-17 to 2026-12-26,
+595,Christie Crackers,Christie Crackers,Savory Snacks,Christie Ritz Original Crackers,利是脆餅,PriceSmart 佳廉,5.0,ea,2026-12-17 to 2026-12-26,2 for 5.00; 180g
+596,Codfish Skin Snack,魚皮零食,Savory Snacks,Xianghai Egg Yolk Codfish Skin,香港蛋黃魚皮,T&T 大統華,10.97,each,2026-12-25 to 2026-12-31,500g | reclassified per audit r22
+597,Hardbite Potato Chips,Hardbite 薯片,Savory Snacks,Hardbite Potato Chips,Hardbite 薯片,Save-On-Foods,9.0,ea,2026-12-17 to 2026-12-26,150g
+598,Honey Butter Chips,,Savory Snacks,Honey Butter Chips,,H-Mart 韓亞龍,2.98,each,2026-12-24 to 2026-12-30,60g
+599,HY PRAWN CRACKERS SERIES,華元蝦肉蝦餅系列,Savory Snacks,HY PRAWN CRACKERS SERIES 100g,華元蝦肉蝦餅系列,Foody World 豐泰,3.48,each,2026-12-25 to 2026-12-31,
+600,Kameda Seika Crispy Rice Crackers Potapota Yaki,龜田波塔米國,Savory Snacks,Kameda Seika Crispy Rice Crackers Potapota Yaki,龜田波塔米國,PriceSmart 佳廉,2.99,ea,2026-12-17 to 2026-12-26,100g
+601,KangCheng Shallot Cookies,康成 三星蔥餅,Savory Snacks,KangCheng Shallot Cookies,康成 三星蔥餅,PriceSmart 佳廉,2.99,ea,2026-12-17 to 2026-12-26,100g
+602,Konjac Snack (Spicy),魔芋爽,Savory Snacks,WEILONG KONJAC SNACK/SEAWEED SNACK 360g,衛龍魔芋爽/風吃海帶,Foody World 豐泰,5.48,each,2026-12-25 to 2026-12-31,reclassified per audit r22
+603,Lay's Potato Chips,Lay's 薯片,Savory Snacks,Lay's Potato Chips,Lay's 薯片,Save-On-Foods,7.0,ea,2026-12-17 to 2026-12-26,220g or 235g
+604,M.Y. San Sky Flakes Crackers,M.Y. San 梳打餅,Savory Snacks,M.Y. San Sky Flakes Crackers,M.Y. San 梳打餅,Save-On-Foods,6.49,ea,2026-12-17 to 2026-12-26,600g
+604,M.Y. San Sky Flakes Crackers,M.Y. San 梳打餅,Savory Snacks,M.Y. San Skyflake Cracker Pail 800G,盒裝空中霸王餅,88 Supermarket,5.98,each,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
+605,Miss Vickie's Potato Chips,Miss Vickie's 薯片,Savory Snacks,Miss Vickie's Potato Chips,Miss Vickie's 薯片,Save-On-Foods,9.0,ea,2026-12-17 to 2026-12-26,200g
+606,Nut Mix,NaturSource 雜果仁,Savory Snacks,NaturSource Nut Mix,NaturSource 雜果仁,Save-On-Foods,13.99,ea,2026-12-17 to 2026-12-26,
+607,old dutch potato chips,Old Dutch 薯片,Savory Snacks,Old Dutch Original Potato Chips,薯片,PriceSmart 佳廉,7.5,ea,2026-12-17 to 2026-12-26,2 for 7.50; 235g
+607,old dutch potato chips,Old Dutch 薯片,Savory Snacks,Old Dutch Potato Chips,Old Dutch 薯片,Save-On-Foods,7.5,ea,2026-12-17 to 2026-12-26,150g-255g or 200g
+607,old dutch potato chips,Old Dutch 薯片,Savory Snacks,Old Dutch Potato Chips (235g) or Ridgies (200g),Old Dutch 薯片 (235g) 或 Ridgies (200g),Buy-Low Foods,2.97,ea,2026-12-17 to 2026-12-26,(235g) or Ridges (200g)
+608,One One Rice Cracker (Cheese Corn/Sweet),,Savory Snacks,One One Rice Cracker (Cheese Corn/Sweet),,T&T 大統華,2.49,each,2026-12-25 to 2026-12-31,"2/$4.98 (or 2.87/ea), 160g/ 219g; Alberta stores only banner"
+609,Orion Turtle Chips Korean Chicken,好麗友烏龜餅 韓式炸雞味,Savory Snacks,Orion Turtle Chips Korean Chicken,好麗友烏龜餅 韓式炸雞味,PriceSmart 佳廉,7.0,ea,2026-12-17 to 2026-12-26,2 for 7.00; 160g
+610,Potato Cracker,薯片餅,Savory Snacks,Jiayou Potato Cracker,嘉友土豆餅乾,T&T 大統華,3.49,each,2026-12-25 to 2026-12-31,"2/$6.98 (or 3.99/ea), 318g | reclassified per audit r22"
+611,Potato Stick,薯條餅,Savory Snacks,Lay's Cilantro Potato Stick,樂事香菜薯條,T&T 大統華,3.97,each,2026-12-25 to 2026-12-31,72g | reclassified per audit r22
+612,Que Pasa Rolled Tortilla Chips,Que Pasa 墨西哥粟米片,Savory Snacks,Que Pasa Rolled Tortilla Chips,Que Pasa 墨西哥粟米片,Save-On-Foods,9.0,ea,2026-12-17 to 2026-12-26,250g
+613,Rice Cracker,米餅,Savory Snacks,Bestore Cucumber Vegetable Rice Cracker,良品黃瓜味十蔬米餅,T&T 大統華,6.98,each,2026-12-25 to 2026-12-31,reclassified per audit r22
+614,Roasted Laver (20% Regular / Parade),,Savory Snacks,Roasted Laver (20% Regular / Parade),,H-Mart 韓亞龍,6.98,each,2026-12-24 to 2026-12-30,4g x 12 / 8g x 12
+615,Roasted Laver Paras,,Savory Snacks,Roasted Laver Paras,,H-Mart 韓亞龍,3.98,each,2026-12-24 to 2026-12-30,50g
+616,Shrimp Crackers / Honey Twist / Snow Crab (Family Size),,Savory Snacks,Shrimp Crackers / Honey Twist / Snow Crab (Family Size),,H-Mart 韓亞龍,5.98,each,2026-12-24 to 2026-12-30,400g / 258g / 200g
+617,Six Fortune DIY Popcorn Chicken Combo Powder,六福鹽酥雞粉,Savory Snacks,Six Fortune DIY Popcorn Chicken Combo Powder,六福鹽酥雞粉,PriceSmart 佳廉,5.49,ea,2026-12-17 to 2026-12-26,150g; My Offers first 4 at 4.49
+618,SkyFlakes Crackers,,Savory Snacks,SkyFlakes Crackers,,H-Mart 韓亞龍,5.98,each,2026-12-24 to 2026-12-30,600g
+619,Soda Biscuits,蘇打餅,Savory Snacks,HuangJi Agaricus Mushroom Chicken Soda Biscuits,煌記姬松茸雞肉蘇打餅乾,PriceSmart 佳廉,2.99,ea,2026-12-17 to 2026-12-26,156g | reclassified per audit r22
+620,Soo Five Spices Beef Jerky,獅牌五香牛肉乾,Savory Snacks,Soo Five Spices Beef Jerky,獅牌五香牛肉乾,PriceSmart 佳廉,17.99,ea,2026-12-17 to 2026-12-26,284g
+621,Spicy Peanut,山東麻辣椒花生,Savory Snacks,Spicy Peanut,山東麻辣椒花生,T&T 大統華,4.99,each,2026-12-25 to 2026-12-31,"/box, 320g"
+622,Squid Strips,魷魚絲,Savory Snacks,LYY Squid Strips (Spicy Turkey Flavor/Pepper),老成都魷魚條(火鍋味/黑胡椒),T&T 大統華,9.97,each,2026-12-25 to 2026-12-31,180g | reclassified per audit r22
+623,Stove Top Stuffing,Stove Top 餡料,Savory Snacks,Stove Top Stuffing,Stove Top 餡料,Save-On-Foods,3.0,ea,2026-12-17 to 2026-12-26,120g
+624,SYY YAM CHIP SERIES,薯洋洋山藥薄片實惠裝,Savory Snacks,SYY YAM CHIP SERIES 4x90g,薯洋洋山藥薄片實惠裝,Foody World 豐泰,5.88,each,2026-12-25 to 2026-12-31,
+625,T&T Organic Roasted Seaweed,大統華有機海苔,Savory Snacks,T&T Organic Roasted Seaweed,大統華有機海苔,T&T 大統華,7.33,each,2026-12-25 to 2026-12-31,5g x 12
+626,Tortilla Chips,墨西哥粟米片,Savory Snacks,Tostitos Tortilla Chips,Tostitos 粟米片,Save-On-Foods,8.0,ea,2026-12-17 to 2026-12-26,
+627,Tri-Color Rice Cracker,,Savory Snacks,Tri-Color Rice Cracker,,H-Mart 韓亞龍,6.98,each,2026-12-24 to 2026-12-30,170g
+628,Western Family Popcorn,Western Family 爆谷,Savory Snacks,Korean Traditional Popcorn,,H-Mart 韓亞龍,3.98,each,2026-12-24 to 2026-12-30,270g
+628,Western Family Popcorn,Western Family 爆谷,Savory Snacks,Western Family Popcorn,Western Family 爆谷,Buy-Low Foods,4.97,ea,2026-12-17 to 2026-12-26,
+629,YYW SPRING ONION CRACKER,原野屋香蔥薄餅,Savory Snacks,YYW SPRING ONION CRACKER 170g,原野屋香蔥薄餅,Foody World 豐泰,2.24,each,2026-12-25 to 2026-12-31,2/$4.48
+630,Almond Cake,杏仁餅,Sweet Snacks & Candy,GUIA ALMOND CAKE SERIES 200g,東望洋粒粒杏仁餅系列,Foody World 豐泰,2.99,each,2026-12-25 to 2026-12-31,reclassified per audit r22
+631,Beli-Wa Classic / Cocoa,,Sweet Snacks & Candy,Beli-Wa Classic / Cocoa,,H-Mart 韓亞龍,6.98,each,2026-12-24 to 2026-12-30,12 pcs; 408g
+632,Chocolate Boxes,朱古力禮盒,Sweet Snacks & Candy,Pot of Gold Chocolate,Pot of Gold 朱古力,Save-On-Foods,4.99,ea,2026-12-17 to 2026-12-26,245g
+633,Christie Cookies,Christie 曲奇,Sweet Snacks & Candy,Christie Cookies,Christie 曲奇,Save-On-Foods,6.0,ea,2026-12-17 to 2026-12-26,
+634,Christie Oreo Cookies Assorted,精選奧利奧夾心餅乾,Sweet Snacks & Candy,Christie Oreo Cookies Assorted 261-270G,精選奧利奧夾心餅乾,88 Supermarket,3.98,each,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
+635,Couque D'asse (Chocolate),,Sweet Snacks & Candy,Couque D'asse (Chocolate),,H-Mart 韓亞龍,4.98,each,2026-12-24 to 2026-12-30,202g
+636,Couque D'asse (White / Coffee),,Sweet Snacks & Candy,Couque D'asse (White / Coffee),,H-Mart 韓亞龍,4.98,each,2026-12-24 to 2026-12-30,299g
+637,Dailifuku Mochi (Assorted),,Sweet Snacks & Candy,Dailifuku Mochi (Assorted),,H-Mart 韓亞龍,1.67,each,2026-12-24 to 2026-12-30,Mix & Match 3 for $5.00; 110g; strawberry/kiwi/grape/mango/peach
+638,Dao Xiang Cun Sesame Crispy Cookie,稻香村黑芝麻桃酥,Sweet Snacks & Candy,Dao Xiang Cun Sesame Crispy Cookie 800g,稻香村黑芝麻桃酥,New Pacific 東昇超市,19.99,each,2026-12-24 to 2026-12-28,
+639,Hershey's Christmas Kisses,Hershey's 聖誕朱古力,Sweet Snacks & Candy,Hershey's Christmas Kisses,Hershey's 聖誕朱古力,Save-On-Foods,2.19,ea,2026-12-17 to 2026-12-26,
+640,Honeyroy Agwedd,,Sweet Snacks & Candy,Honeyroy Agwedd,,H-Mart 韓亞龍,19.98,each,2026-12-24 to 2026-12-30,Holiday gift; FREE GIFT included
+641,Khong Guan Assorted Biscuits Rose Tin,康元玫瑰什錦餅,Sweet Snacks & Candy,Khong Guan Assorted Biscuits Rose Tin 700G,康元玫瑰什錦餅,88 Supermarket,7.98,each,2026-12-25 to 2026-12-31,Sale ends Dec 30 (page banner: WHOLE WEEK DEALS DEC 24 TO DEC 30); Valid at all locations 全分店適用
+642,Konjac Dessert,蒟蒻果凍,Sweet Snacks & Candy,Yogurt Konjac Dessert,,H-Mart 韓亞龍,2.98,each,2026-12-24 to 2026-12-30,350g | reclassified per audit r22
+643,Kozy Shack Pudding,Kozy Shack 布甸,Sweet Snacks & Candy,Kozy Shack Pudding,Kozy Shack 布甸,Save-On-Foods,3.49,ea,2026-12-17 to 2026-12-26,624g
+644,Lava Pistachio Mochi Puff,爆漿開心果麻糬泡芙,Sweet Snacks & Candy,Lava Pistachio Mochi Puff,爆漿開心果麻糬泡芙,T&T 大統華,4.95,each,2026-12-25 to 2026-12-31,"2/$9.90 (or $6/box), 110g x 2"
+645,Lindt Lindor Chocolate Balls,Lindt Lindor 朱古力球,Sweet Snacks & Candy,Lindt Lindor Chocolate Balls,Lindt Lindor 朱古力球,Save-On-Foods,6.99,ea,2026-12-17 to 2026-12-26,
+646,LOTTE FILLED COOKIES,LOTTE夾心小熊餅乾系列,Sweet Snacks & Candy,LOTTE FILLED COOKIES 195g,LOTTE夾心小熊餅乾系列,Foody World 豐泰,4.99,each,2026-12-25 to 2026-12-31,
+647,Lotte Pepero Strawberry,草莓巧克力棒,Sweet Snacks & Candy,Lotte Pepero Strawberry,草莓巧克力棒,PriceSmart 佳廉,6.0,ea,2026-12-17 to 2026-12-26,4 for 6.00; 32g
+648,Lotte Peppero Big Pack (Almond) White Chocolate,樂天巧克力大包(杏仁/白巧克力),Sweet Snacks & Candy,Lotte Peppero Big Pack (Almond) White Chocolate,樂天巧克力大包(杏仁/白巧克力),T&T 大統華,8.88,each,2026-12-25 to 2026-12-31,256g
+649,Milk Chocolate Covered Almonds,朱古力杏仁,Sweet Snacks & Candy,Milk Chocolate Covered Almonds,朱古力杏仁,Save-On-Foods,2.89,ea,2026-12-17 to 2026-12-26,
+650,Nakayama Sweet Marron,中山甜栗果子禮盒,Sweet Snacks & Candy,Nakayama Sweet Marron,中山甜栗果子禮盒,PriceSmart 佳廉,12.99,ea,2026-12-17 to 2026-12-26,282g
+651,Oreo Holiday Cookie Kit,Oreo 節日曲奇套裝,Sweet Snacks & Candy,Oreo Holiday Cookie Kit,Oreo 節日曲奇套裝,Save-On-Foods,11.99,ea,2026-12-17 to 2026-12-26,
+652,Ox Tongue Cookies (Peppercorn),牛舌餅(甜花椒),Sweet Snacks & Candy,Ox Tongue Cookies (Peppercorn),牛舌餅(甜花椒),PriceSmart 佳廉,5.99,ea,2026-12-17 to 2026-12-26,6X50g
+653,Rice Cake Sweets,甜米餅,Sweet Snacks & Candy,Chestnut Mini Rice Cake / Honey Mini Rice Cake,,H-Mart 韓亞龍,4.98,each,2026-12-24 to 2026-12-30,50g x 10 / 40g x 5 | reclassified per audit r22
+654,Ritter Sport Assorted Flavors,Ritter Sport 各款朱古力,Sweet Snacks & Candy,Ritter Sport Assorted Flavors 100G,Ritter Sport 各款朱古力,88 Supermarket,3.28,each,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
+655,Sandwich Cookies,夾心曲奇,Sweet Snacks & Candy,Zero Cookie & Cream Sandwich,,H-Mart 韓亞龍,6.98,each,2026-12-24 to 2026-12-30,289g | reclassified per audit r22
+656,Sanritsu Figaro Cookies & Pies,sanritsu 綜合餅乾禮盒,Sweet Snacks & Candy,Sanritsu Figaro Cookies & Pies,sanritsu 綜合餅乾禮盒,PriceSmart 佳廉,8.99,ea,2026-12-17 to 2026-12-26,152g
+656,Sanritsu Figaro Cookies & Pies,sanritsu 綜合餅乾禮盒,Sweet Snacks & Candy,Sanritsu San Figaro Cookies & Pies,sanritsu 雅義曲奇餅乾禮盒,PriceSmart 佳廉,12.99,ea,2026-12-17 to 2026-12-26,241g
+657,SEIKI ICHIGO MOCHI SERIES,SEIKI日本麻薯系列,Sweet Snacks & Candy,SEIKI ICHIGO MOCHI SERIES 130g,SEIKI日本麻薯系列,Foody World 豐泰,2.88,each,2026-12-25 to 2026-12-31,
+658,Shortbread Cookies,Munchie's 伯爵茶短麵包曲奇,Sweet Snacks & Candy,Munchie's Earl Grey Shortbread Cookies,Munchie's 伯爵茶短麵包曲奇,Save-On-Foods,9.99,ea,2026-12-17 to 2026-12-26,330g
+659,Smart Sweets Candy,Smart Sweets 糖果,Sweet Snacks & Candy,Smart Sweets Candy,Smart Sweets 糖果,Save-On-Foods,8.0,ea,2026-12-17 to 2026-12-26,50g
+660,Snack Pie (Strawberry),草莓甜點批,Sweet Snacks & Candy,Big Pie (Strawberry),,H-Mart 韓亞龍,3.98,each,2026-12-24 to 2026-12-30,216g | reclassified per audit r22
+661,Thrive Gum or Lozenges,Thrive 香口膠或喉糖,Sweet Snacks & Candy,Thrive Gum or Lozenges,Thrive 香口膠或喉糖,Save-On-Foods,49.99,ea,2026-12-17 to 2026-12-26,
+662,Tivoli Akai Bohshi Cookie Pink,紅帽子粉盒綜合餅乾禮盒,Sweet Snacks & Candy,Tivoli Akai Bohshi Cookie Pink,紅帽子粉盒綜合餅乾禮盒,PriceSmart 佳廉,23.99,ea,2026-12-17 to 2026-12-26,266g
+663,Wakaoseika Golden Premium Cheese Langue De Chat,wakaoseika 黃金香芝士餅乾禮盒,Sweet Snacks & Candy,Wakaoseika Golden Premium Cheese Langue De Chat,wakaoseika 黃金香芝士餅乾禮盒,PriceSmart 佳廉,8.49,ea,2026-12-17 to 2026-12-26,70g
+664,Wakaoseika Premium Sweets Assortment,wakaoseika 優質綜合餅乾禮盒,Sweet Snacks & Candy,Wakaoseika Premium Sweets Assortment,wakaoseika 優質綜合餅乾禮盒,PriceSmart 佳廉,13.49,ea,2026-12-17 to 2026-12-26,136g
+665,Want Want Yogurt Ball Cake (Share Pack),旺旺小饃頭歡樂(雙享包),Sweet Snacks & Candy,Want Want Yogurt Ball Cake (Share Pack),旺旺小饃頭歡樂(雙享包),T&T 大統華,5.38,each,2026-12-25 to 2026-12-31,390g
+666,Western Family Gingerbread Fudge,Western Family 薑餅朱古力軟糖,Sweet Snacks & Candy,Western Family Gingerbread Fudge,Western Family 薑餅朱古力軟糖,Save-On-Foods,4.99,ea,2026-12-17 to 2026-12-26,150g
+667,Western Family Milk Chocolate CrÃªpes,Western Family 牛奶朱古力班戟,Sweet Snacks & Candy,Western Family Milk Chocolate CrÃªpes,Western Family 牛奶朱古力班戟,Save-On-Foods,5.49,ea,2026-12-17 to 2026-12-26,
+668,Western Family Shortbread Cookies,Western Family 牛油曲奇,Sweet Snacks & Candy,Western Family Shortbread Biscuit Assortment,Western Family 牛油曲奇雜錦,Save-On-Foods,11.99,ea,2026-12-17 to 2026-12-26,
+668,Western Family Shortbread Cookies,Western Family 牛油曲奇,Sweet Snacks & Candy,Western Family Shortbread Cookies,Western Family 牛油曲奇,Save-On-Foods,4.99,ea,2026-12-17 to 2026-12-26,170g or 200g
+669,Western Family Swiss Chocolate Bar,Western Family 瑞士朱古力條,Sweet Snacks & Candy,Western Family Swiss Chocolate Bar,Western Family 瑞士朱古力條,Buy-Low Foods,1.97,ea,2026-12-17 to 2026-12-26,100g
+670,XGXW SUGAR FREE BISCUIT SERIES,纖谷纖焙無糖輕膳餅乾系列,Sweet Snacks & Candy,XGXW SUGAR FREE BISCUIT SERIES 320g,纖谷纖焙無糖輕膳餅乾系列,Foody World 豐泰,4.48,each,2026-12-25 to 2026-12-31,
+671,Coffee,Maxwell House咖啡,Hot Drink Infusions & Mixes,Maxwell House Coffee,Maxwell House咖啡,Save-On-Foods,15.99,ea,2026-12-17 to 2026-12-26,864g or 900g
+672,Coffee Pods,Western Family 咖啡膠囊,Hot Drink Infusions & Mixes,Western Family Signature Coffee Pods,Western Family 咖啡膠囊,Save-On-Foods,10.99,ea,2026-12-17 to 2026-12-26,
+673,Folgers Classic Roast,Folgers 經典烘焙咖啡,Hot Drink Infusions & Mixes,Folgers Classic Roast,Folgers 經典烘焙咖啡,Save-On-Foods,7.99,ea,2026-12-17 to 2026-12-26,322g or 12's
+674,International Delight Coffee Enhancer,International Delight 咖啡調味劑,Hot Drink Infusions & Mixes,International Delight Coffee Enhancer,International Delight 咖啡調味劑,Buy-Low Foods,3.97,ea,2026-12-17 to 2026-12-26,
+675,Job's Tears Tea (Almond & Walnut),,Hot Drink Infusions & Mixes,Job's Tears Tea (Almond & Walnut),,H-Mart 韓亞龍,16.98,each,2026-12-24 to 2026-12-30,20g x 50
+676,Kicking Horse Ground Coffee,Kicking Horse 咖啡粉,Hot Drink Infusions & Mixes,Kicking Horse Ground Coffee,Kicking Horse 咖啡粉,Save-On-Foods,10.99,ea,2026-12-17 to 2026-12-26,
+676,Kicking Horse Ground Coffee,Kicking Horse 咖啡粉,Hot Drink Infusions & Mixes,Kicking Horse Ground Coffee,Kicking Horse 咖啡粉,Save-On-Foods,27.99,ea,2026-12-17 to 2026-12-26,"708g, 284g"
+677,Kicking Horse Organic Coffee,Kicking Horse 有機咖啡,Hot Drink Infusions & Mixes,Kicking Horse Organic Coffee,Kicking Horse 有機咖啡,Save-On-Foods,16.99,ea,2026-12-17 to 2026-12-26,454g
+678,Kicking Horse Whole Bean Coffee,Kicking Horse 全豆咖啡,Hot Drink Infusions & Mixes,Kicking Horse Whole Bean Coffee,Kicking Horse 全豆咖啡,Save-On-Foods,27.99,ea,2026-12-17 to 2026-12-26,850g
+679,Matcha Cold Brew Tea,抹茶冷萃茶,Hot Drink Infusions & Mixes,Guilt Matcha Cold Brew Tea Bag (Gyokuro/Jasmine),貴茶抹茶冷泡茶包(玉露/茉莉),T&T 大統華,4.66,each,2026-12-25 to 2026-12-31,21g | reclassified per audit r22
+680,Nescafe Instant Coffee,nescafe 速溶咖啡,Hot Drink Infusions & Mixes,Nescafe Instant Coffee 475G,nescafe 速溶咖啡,88 Supermarket,13.48,each,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
+680,Nescafe Instant Coffee,nescafe 速溶咖啡,Hot Drink Infusions & Mixes,Nescafe Rich Instant Coffee 170G,nescafe 特濃即溶咖啡,88 Supermarket,8.98,each,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
+681,Old Town White Coffee,舊街場白咖啡,Hot Drink Infusions & Mixes,Old Town White Coffee,舊街場白咖啡,T&T 大統華,8.66,each,2026-12-25 to 2026-12-31,375g-570g
+682,Ong Bau Salted Coffee,即溶鹽味咖啡,Hot Drink Infusions & Mixes,Ong Bau Salted Coffee 10X22G,即溶鹽味咖啡,88 Supermarket,5.48,each,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
+683,Ong Bau Salted Instant Coffee,,Hot Drink Infusions & Mixes,Ong Bau Salted Instant Coffee,,T&T 大統華,4.66,each,2026-12-25 to 2026-12-31,220g; Alberta stores only banner
+684,Only Goodness Tea,Only Goodness 茶,Hot Drink Infusions & Mixes,Only Goodness Tea,Only Goodness 茶,Save-On-Foods,3.99,ea,2026-12-17 to 2026-12-26,
+685,Starbucks Coffee,Starbucks 咖啡,Hot Drink Infusions & Mixes,Starbucks Coffee,Starbucks 咖啡,Buy-Low Foods,10.97,ea,2026-12-17 to 2026-12-26,240g or 10s
+686,Tim Hortons Coffee,Tim Hortons 咖啡,Hot Drink Infusions & Mixes,Tim Hortons Coffee,Tim Hortons 咖啡,Buy-Low Foods,22.97,ea,2026-12-17 to 2026-12-26,825g or 875g
+686,Tim Hortons Coffee,Tim Hortons 咖啡,Hot Drink Infusions & Mixes,Tim Hortons Coffee,Tim Hortons 咖啡,Save-On-Foods,12.99,ea,2026-12-17 to 2026-12-26,
+686,Tim Hortons Coffee,Tim Hortons 咖啡,Hot Drink Infusions & Mixes,Tim Hortons Coffee,Tim Hortons 咖啡,Save-On-Foods,22.99,ea,2026-12-17 to 2026-12-26,"300g or 12's, Ground (875g) or Pods (30's)"
+687,Tim Hortons French Vanilla Cappucino,Tim Hortons 雲呢拿泡沫咖啡,Hot Drink Infusions & Mixes,Tim Hortons French Vanilla Cappucino,Tim Hortons 雲呢拿泡沫咖啡,Save-On-Foods,7.99,ea,2026-12-17 to 2026-12-26,454g
+688,Tim Hortons Hot Chocolate,Tim Hortons 熱朱古力,Hot Drink Infusions & Mixes,Tim Hortons Hot Chocolate,Tim Hortons 熱朱古力,Save-On-Foods,6.49,ea,2026-12-17 to 2026-12-26,500g
+689,Western Family Candy Cane Hot Chocolate Mix,Western Family 拐杖糖朱古力粉,Hot Drink Infusions & Mixes,Western Family Candy Cane Hot Chocolate Mix,Western Family 拐杖糖朱古力粉,Save-On-Foods,8.99,ea,2026-12-17 to 2026-12-26,
+690,Bird's Nest Drink,燕窩飲品,Cold & Flavored Drinks,Brand's Bird's Nest Soup (Rock Sugar/No Added Sugar),白蘭氏燕窩(冰糖/無糖),T&T 大統華,64.97,each,2026-12-25 to 2026-12-31,68ml x 6 | reclassified per audit r22
+691,Bottled Coffee Drink,瓶裝咖啡飲品,Cold & Flavored Drinks,Starbucks Almond Oat Peppermint Mocha,Starbucks 杏仁燕麥薄荷朱古力咖啡,Save-On-Foods,5.99,ea,2026-12-17 to 2026-12-26,828 g | reclassified per audit r22
+692,Bottled Tea,樽裝茶,Cold & Flavored Drinks,NONGFU SPRING JASMINE TEA (CASE) 500mlx15,箱裝東方樹葉茉莉花茶,Foody World 豐泰,9.99,each,2026-12-25 to 2026-12-31,per case 500mlx15 | reclassified per audit r22
+693,Coca-Cola Beverages,coca cola 飲品,Cold & Flavored Drinks,Coca Cola Classic Fridgemate,可口可樂,PriceSmart 佳廉,7.99,ea,2026-12-17 to 2026-12-26,12X355mL; Buy 2 or More
+693,Coca-Cola Beverages,coca cola 飲品,Cold & Flavored Drinks,Coca-Cola Beverages,coca cola 飲品,Buy-Low Foods,7.97,ea,2026-12-17 to 2026-12-26,
+693,Coca-Cola Beverages,coca cola 飲品,Cold & Flavored Drinks,Coca-Cola Soft Drink,coca cola 汽水,Save-On-Foods,2.79,ea,2026-12-17 to 2026-12-26,
+693,Coca-Cola Beverages,coca cola 飲品,Cold & Flavored Drinks,Coca-Cola Soft Drinks,coca cola 汽水,Save-On-Foods,4.49,ea,2026-12-17 to 2026-12-26,
+693,Coca-Cola Beverages,coca cola 飲品,Cold & Flavored Drinks,Coca-Cola Soft Drinks,coca cola 汽水,Save-On-Foods,7.99,ea,2026-12-17 to 2026-12-26,
+693,Coca-Cola Beverages,coca cola 飲品,Cold & Flavored Drinks,Coca-Cola/Fanta Soft Drink,可口可樂/芬達汽水,T&T 大統華,2.49,each,2026-12-25 to 2026-12-31,"2/$4.98 (or 2.87/ea), 300ml"
+694,Coconut Milk Tea,聖誕小狗椰香奶茶,Cold & Flavored Drinks,Christmas Puppy Coconut Milk Tea,聖誕小狗椰香奶茶,T&T 大統華,5.99,each,2026-11-13 to 2026-12-26,/90ml; NEW 新商品; T&T Kitchen Winter Joy; 11/13-12/26; BC & Alberta stores only (except Surrey store)
+695,Coconut Tree Coconut Drink,椰樹牌椰汁,Cold & Flavored Drinks,Coconut Tree Coconut Drink,椰樹牌椰汁,T&T 大統華,4.44,each,2026-12-25 to 2026-12-31,"2/$8.88 (or 6.08/ea), 1.25L"
+696,Cranberry Juice,Ocean Spray 飲品,Cold & Flavored Drinks,Ocean Spray Beverage,Ocean Spray 飲品,Buy-Low Foods,3.77,ea,2026-12-17 to 2026-12-26,
+697,Fuze Iced Tea,Fuze 冰茶,Cold & Flavored Drinks,Fuze Iced Tea,Fuze 冰茶,Save-On-Foods,7.99,ea,2026-12-17 to 2026-12-26,
+698,Genki Forest Sparkling Water - 5 Varieties,Genki Forest蘇打汽水(箱) - 五款,Cold & Flavored Drinks,Genki Forest Sparkling Water - 5 Varieties,Genki Forest蘇打汽水(箱) - 五款,New Pacific 東昇超市,11.99,each,2026-12-24 to 2026-12-28,per case (箱)
+699,Honeymoon Dessert Mango Pomelo Sago Drink,蒲記甜品楊枝甘露,Cold & Flavored Drinks,Honeymoon Dessert Mango Pomelo Sago Drink 6x190g,蒲記甜品楊枝甘露,New Pacific 東昇超市,17.99,each,2026-12-24 to 2026-12-28,per box (BOX)
+700,Itoen Green Tea/Unsweetened Jasmine Green Tea,伊藤園日本綠茶/茉莉花茶,Cold & Flavored Drinks,Itoen Green Tea/Unsweetened Jasmine Green Tea,伊藤園日本綠茶/茉莉花茶,T&T 大統華,4.48,each,2026-12-25 to 2026-12-31,2L
+701,Korean Red Ginseng Extract,,Cold & Flavored Drinks,Korean Red Ginseng Extract,,H-Mart 韓亞龍,19.98,each,2026-12-24 to 2026-12-30,240g; Coquitlam Store Only; FREE GIFT
+702,Korean Red Ginseng Gold Extract (6-Year),,Cold & Flavored Drinks,Korean Red Ginseng Gold Extract (6-Year),,H-Mart 韓亞龍,214.2,each,2026-12-24 to 2026-12-30,Coquitlam Store Only; holiday gift
+703,Korean Rice Punch,韓國甜米飲,Cold & Flavored Drinks,Rice Punch / Cinnamon Punch,,H-Mart 韓亞龍,4.98,each,2026-12-24 to 2026-12-30,1.5L | reclassified per audit r22
+704,Master Kong Green Tea Drink Honey Jasmine Flavour,Master Kong綠茶-蜂蜜茉莉味,Cold & Flavored Drinks,Master Kong Green Tea Drink Honey Jasmine Flavour,Master Kong綠茶-蜂蜜茉莉味,PriceSmart 佳廉,2.99,ea,2026-12-17 to 2026-12-26,2L; My Offers first 3 at 2.69
+705,Minute Maid Juice,Minute Maid 果汁,Cold & Flavored Drinks,Minute Maid Juice,Minute Maid 果汁,Save-On-Foods,4.0,ea,2026-12-17 to 2026-12-26,
+705,Minute Maid Juice,Minute Maid 果汁,Cold & Flavored Drinks,Minute Maid Zero Sugar Juice,Minute Maid 無糖果汁,Save-On-Foods,2.99,ea,2026-12-17 to 2026-12-26,
+706,Ocean Spray Cranberry Cocktail,Ocean Spray 紅莓汁,Cold & Flavored Drinks,Ocean Spray Cranberry Cocktail,Ocean Spray 紅莓汁,Save-On-Foods,9.0,ea,2026-12-17 to 2026-12-26,
+707,Orange Juice,Western Family 橙汁,Cold & Flavored Drinks,Western Family Orange Juice,Western Family 橙汁,Buy-Low Foods,3.97,ea,2026-12-17 to 2026-12-26,
+708,Pepsi Soft Drink,百事汽水,Cold & Flavored Drinks,Pepsi Soft Drink,百事汽水,Buy-Low Foods,1.47,ea,2026-12-17 to 2026-12-26,
+709,San Pellegrino Ciao! Sparkling Beverages or Natural,San Pellegrino Ciao! 有氣飲品或天然,Cold & Flavored Drinks,San Pellegrino Ciao! Sparkling Beverages or Natural,San Pellegrino Ciao! 有氣飲品或天然,Save-On-Foods,6.99,ea,2026-12-17 to 2026-12-26,
+710,Simply Beverage,Simply Beverage,Cold & Flavored Drinks,Simply Beverage,Simply Beverage,Save-On-Foods,4.49,ea,2026-12-17 to 2026-12-26,
+711,Simply Cranberry Cocktail,小紅莓汁,Cold & Flavored Drinks,Simply Cranberry Cocktail,小紅莓汁,Save-On-Foods,4.99,ea,2026-12-17 to 2026-12-26,
+712,Simply Orange Juice,Simply Orange 橙汁,Cold & Flavored Drinks,Simply Orange Juice,Simply Orange 橙汁,Save-On-Foods,7.99,ea,2026-12-17 to 2026-12-26,
+713,Sparkling Waters,Western Family 有氣礦泉水,Cold & Flavored Drinks,Western Family Sparkling Water,Western Family 有氣礦泉水,Save-On-Foods,5.99,ea,2026-12-17 to 2026-12-26,
+714,Spring Water,Pure Life 礦泉水,Cold & Flavored Drinks,Pure Life Spring Water,Pure Life 礦泉水,Save-On-Foods,4.99,ea,2026-12-17 to 2026-12-26,
+715,WAHAHA VITAMIN A&D CALCIUM MILK BEVERAGE 240ml x24,娃哈哈AD鈣奶系列,Cold & Flavored Drinks,WAHAHA VITAMIN A&D CALCIUM MILK BEVERAGE 240ml x24,娃哈哈AD鈣奶系列,Foody World 豐泰,2.5,each,2026-12-25 to 2026-12-31,2/$5.00
+716,Western Family Sparkling Apple Juice,Western Family 蘋果氣泡果汁,Cold & Flavored Drinks,Western Family Sparkling Apple Juice,Western Family 蘋果氣泡果汁,Buy-Low Foods,3.97,ea,2026-12-17 to 2026-12-26,
+717,Western Family Spiced Apple Cider,Western Family 香蘋果汁,Cold & Flavored Drinks,Western Family Spiced Apple Cider,Western Family 香蘋果汁,Buy-Low Foods,3.47,ea,2026-12-17 to 2026-12-26,
+718,Western Family Spring Water,Western Family 蒸餾水,Cold & Flavored Drinks,Western Family Spring Water,Western Family 蒸餾水,Save-On-Foods,4.49,ea,2026-12-17 to 2026-12-26,
+719,Loxton De-Alcoholized Wine,Loxton 無酒精葡萄酒,Alcoholic Beverages,Loxton De-Alcoholized Wine,Loxton 無酒精葡萄酒,Save-On-Foods,8.99,ea,2026-12-17 to 2026-12-26,
+720,Non-Alcoholic Beers,Heineken Premium 無酒精啤酒,Alcoholic Beverages,Heineken Premium Non-Alcoholic Beer,Heineken Premium 無酒精啤酒,Save-On-Foods,19.99,ea,2026-12-17 to 2026-12-26,
+721,Niuriss Infant Formula Powder,Niuriss 嬰兒配方奶粉,Baby Food & Formula,Niuriss Infant Formula Powder,Niuriss 嬰兒配方奶粉,Save-On-Foods,35.99,ea,2026-12-17 to 2026-12-26,
+722,Once Upon a Farm Baby Food Puree,Once Upon a Farm 嬰兒果蓉,Baby Food & Formula,Once Upon a Farm Baby Food Puree,Once Upon a Farm 嬰兒果蓉,Save-On-Foods,12.0,ea,2026-12-17 to 2026-12-26,
+723,Bacon,煙肉,Deli & Sausages,Campfire Bacon,Campfire 煙肉,Buy-Low Foods,3.47,ea,2026-12-17 to 2026-12-26,375g
+723,Bacon,煙肉,Deli & Sausages,Western Family Thick Cut Bacon,Western Family 厚切煙肉,Save-On-Foods,13.99,ea,2026-12-17 to 2026-12-26,500g
+724,Cured/Cooked Ham,加工火腿,Deli & Sausages,Schneiders Ham,Schneiders 火腿,Save-On-Foods,11.99,ea,2026-12-17 to 2026-12-26,
+724,Cured/Cooked Ham,加工火腿,Deli & Sausages,Western Family Dinner Ham,Western Family 晚餐火腿,Buy-Low Foods,11.97,ea,2026-12-17 to 2026-12-26,650g
+724,Cured/Cooked Ham,加工火腿,Deli & Sausages,Western Family Signature Half Ham,Western Family 精選半邊火腿,Save-On-Foods,5.99,/lb,2026-12-17 to 2026-12-26,
+724,Cured/Cooked Ham,加工火腿,Deli & Sausages,Western Family Smoked Ham,Western Family 煙肉火腿,Save-On-Foods,2.99,/lb,2026-12-17 to 2026-12-26,6.59/kg
+725,European Cocktail Wieners,,Deli & Sausages,European Cocktail Wieners,,H-Mart 韓亞龍,7.98,each,2026-12-24 to 2026-12-30,375g
+726,Garlic Sausage,蒜味香腸,Deli & Sausages,FRESH SAUSAGES,新鮮香腸,Save-On-Foods,1.99,ea,2026-12-17 to 2026-12-26,
+726,Garlic Sausage,蒜味香腸,Deli & Sausages,Garlic Coil Sausage,蒜味腸卷,Save-On-Foods,7.99,ea,2026-12-17 to 2026-12-26,
+726,Garlic Sausage,蒜味香腸,Deli & Sausages,Garlic Sausage,蒜味香腸,Save-On-Foods,2.79,ea,2026-12-17 to 2026-12-26,250g
+727,Hereford Vienna Sausage,Hereford 維也納罐頭香腸,Deli & Sausages,Hereford Vienna Sausage 130G,Hereford 維也納罐頭香腸,88 Supermarket,1.48,each,2026-12-25 to 2026-12-31,Vancouver stores only 優惠只限溫哥華所有店舖
+728,Johnsonville Sausages,Johnsonville 香腸,Deli & Sausages,Johnsonville Sausages,Johnsonville 香腸,Buy-Low Foods,5.97,ea,2026-12-17 to 2026-12-26,375g or 500g
+729,Kabanos Sausage,Kabanos 香腸,Deli & Sausages,Kabanos Sausage,Kabanos 香腸,Save-On-Foods,2.79,ea,2026-12-17 to 2026-12-26,
+730,Korean Sausage,韓國腸,Deli & Sausages,Korean Sweet Sausage,,H-Mart 韓亞龍,19.98,each,2026-12-24 to 2026-12-30,Holiday gift set | reclassified per audit r22
+731,Lunch Meat,,Deli & Sausages,Lunch Meat,,H-Mart 韓亞龍,1.98,each,2026-12-24 to 2026-12-30,340g; Downtown/Richmond stores ONLY
+732,Prosciutto,意大利火腿,Deli & Sausages,San Daniele Prosciutto,意大利火腿,Buy-Low Foods,4.97,ea,2026-12-17 to 2026-12-26,
+733,Sausage Rings,Schneiders 腸仔圈,Deli & Sausages,Schneiders Sausage Ring,Schneiders 腸仔圈,Save-On-Foods,9.99,ea,2026-12-17 to 2026-12-26,
+734,Siwin Sweet Longanisa,,Deli & Sausages,Siwin Sweet Longanisa,,T&T 大統華,4.49,each,2026-12-25 to 2026-12-31,"2/$8.97 (or 5.27/ea), 375g; Alberta stores only banner"
+735,Taiwan Way FZ Taiwanese Pork Sausage Original/Garlic,台灣味急凍原味/蒜味台式香腸,Deli & Sausages,Taiwan Way FZ Taiwanese Pork Sausage Original/Garlic 375G,台灣味急凍原味/蒜味台式香腸,88 Supermarket,6.88,each,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
+736,Vienna Montreal Style Smoked Beef,Vienna 蒙特利爾式煙燻牛肉,Deli & Sausages,Vienna Montreal Style Smoked Beef,Vienna 蒙特利爾式煙燻牛肉,Save-On-Foods,3.49,/100g,2026-12-17 to 2026-12-26,
+737,Wing Wing Pork Sausage,樂榮臘腸,Deli & Sausages,Wing Wing Chinese Style Pork Sausage,榮業白臘腸,T&T 大統華,5.47,each,2026-12-25 to 2026-12-31,375g
+737,Wing Wing Pork Sausage,樂榮臘腸,Deli & Sausages,Wing Wing Pork Sausage 375G,樂榮臘腸,88 Supermarket,5.38,each,2026-12-25 to 2026-12-31,Richmond only 列治文分店限定
