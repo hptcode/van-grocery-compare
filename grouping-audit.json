@@ -1,5 +1,5 @@
 {
- "source_commit": "68527f7 2026-12-26 07:02:20 +0000 (last commit touching deploy/data.json)",
+ "source_commit": "80008e7 2026-12-26 07:04:30 +0000 (last commit touching deploy/data.json)",
  "rows": [
   {
    "group_label": "Apples",
@@ -809,7 +809,7 @@
   },
   {
    "group_label": "Bitter Melon",
-   "group_label_zh": "",
+   "group_label_zh": "苦瓜",
    "category": "Fresh Vegetables",
    "member_name": "Bitter Melon",
    "member_zh": "",
