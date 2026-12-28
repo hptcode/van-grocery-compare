@@ -228,7 +228,7 @@ function renderItems(){
   // 'ALL' shows everything; when searching with text, also search across all categories
   const act=selectedStores();
   const list=DATA.filter(d=>(curCat==='ALL'||!curCat||d.category===curCat)&&
-    (!q||(d.name.toLowerCase().includes(q)||(d.name_zh||'').includes(q)||(d.search||'').includes(q)))&&
+    (!q||(d.name.toLowerCase().includes(q)||(d.name_zh||'').includes(q)||(d.search||'').toLowerCase().includes(q)))&&  /* Patrick: search member item names - d.search must be lowercased too (q is already lc) */
     act.some(s=>ents(d,s).length));
   // Patrick 2026-12-02: ALWAYS sort the Items column by the 34-category
   // order, regardless of how many stores are selected
