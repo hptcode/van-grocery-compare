@@ -1,5 +1,5 @@
 {
- "source_commit": "a3e5744 2027-01-01 15:16:55 +0000 (last commit touching deploy/data.json)",
+ "source_commit": "f6d5bc7 2027-01-01 15:23:30 +0000 (last commit touching deploy/data.json)",
  "rows": [
   {
    "group_label": "Apples",
@@ -8052,6 +8052,19 @@
    "group_label": "Canned Beans & Vegetables",
    "group_label_zh": "罐頭豆類與蔬菜",
    "category": "Canned & Jarred Goods",
+   "member_name": "Swad Sarson Da Saag 800 g",
+   "member_zh": "Swad 沙森達薩格 800 克",
+   "store": "FreshCo",
+   "price": 2.29,
+   "unit": "ea",
+   "valid_period": "2027-01-01 to 2027-01-06",
+   "note": "",
+   "group_id": 168
+  },
+  {
+   "group_label": "Canned Beans & Vegetables",
+   "group_label_zh": "罐頭豆類與蔬菜",
+   "category": "Canned & Jarred Goods",
    "member_name": "Western Family Canned Beans",
    "member_zh": "Western Family 罐裝豆",
    "store": "Save-On-Foods",
@@ -14173,7 +14186,7 @@
   },
   {
    "group_label": "Mozzarella, Paneer & Shredded/Grated Cheese",
-   "group_label_zh": "水牛芝士、印度奶酪與芝士碎",
+   "group_label_zh": "",
    "category": "Cheese & Butter",
    "member_name": "Armstrong Shredded Cheese",
    "member_zh": "Armstrong 絲狀起司",
@@ -14186,7 +14199,7 @@
   },
   {
    "group_label": "Mozzarella, Paneer & Shredded/Grated Cheese",
-   "group_label_zh": "水牛芝士、印度奶酪與芝士碎",
+   "group_label_zh": "",
    "category": "Cheese & Butter",
    "member_name": "BRAR'S MALAI PANEER, 375 G",
    "member_zh": "Brar's 馬來芝士，375克",
@@ -14199,7 +14212,20 @@
   },
   {
    "group_label": "Mozzarella, Paneer & Shredded/Grated Cheese",
-   "group_label_zh": "水牛芝士、印度奶酪與芝士碎",
+   "group_label_zh": "",
+   "category": "Cheese & Butter",
+   "member_name": "Chalo! Paneer 300 g",
+   "member_zh": "Chalo! 起司 300 克",
+   "store": "FreshCo",
+   "price": 4.0,
+   "unit": "ea",
+   "valid_period": "2027-01-01 to 2027-01-06",
+   "note": "",
+   "group_id": 239
+  },
+  {
+   "group_label": "Mozzarella, Paneer & Shredded/Grated Cheese",
+   "group_label_zh": "",
    "category": "Cheese & Butter",
    "member_name": "Compliments Cheese Bars 400 g or Shredded Cheese 226-320 g",
    "member_zh": "Compliments 起司條 400 克或起司絲 226-320 克",
@@ -14212,7 +14238,7 @@
   },
   {
    "group_label": "Mozzarella, Paneer & Shredded/Grated Cheese",
-   "group_label_zh": "水牛芝士、印度奶酪與芝士碎",
+   "group_label_zh": "",
    "category": "Cheese & Butter",
    "member_name": "KRAFT GRATED PARMESAN CHEESE 250 G OR PIZZA KIT 850 G",
    "member_zh": "Kraft 磨碎的帕瑪森起司 250 G 或披薩套裝 850 G",
@@ -14225,7 +14251,7 @@
   },
   {
    "group_label": "Mozzarella, Paneer & Shredded/Grated Cheese",
-   "group_label_zh": "水牛芝士、印度奶酪與芝士碎",
+   "group_label_zh": "",
    "category": "Cheese & Butter",
    "member_name": "Nanak Paneer Pakora or Tandoori Poppers 454 g",
    "member_zh": "Nanak Paneer Pakora 或 Tandoori Poppers 454 克",
@@ -14238,7 +14264,7 @@
   },
   {
    "group_label": "Mozzarella, Paneer & Shredded/Grated Cheese",
-   "group_label_zh": "水牛芝士、印度奶酪與芝士碎",
+   "group_label_zh": "",
    "category": "Cheese & Butter",
    "member_name": "NANAK PANEER, 341 G",
    "member_zh": "Nanak 帕尼爾，341 G",
@@ -14251,7 +14277,7 @@
   },
   {
    "group_label": "Mozzarella, Paneer & Shredded/Grated Cheese",
-   "group_label_zh": "水牛芝士、印度奶酪與芝士碎",
+   "group_label_zh": "",
    "category": "Cheese & Butter",
    "member_name": "NO NAME® SHREDDED CHEESE, 900 G",
    "member_zh": "no name 切碎的奶酪，900 克",
@@ -14264,7 +14290,7 @@
   },
   {
    "group_label": "Mozzarella, Paneer & Shredded/Grated Cheese",
-   "group_label_zh": "水牛芝士、印度奶酪與芝士碎",
+   "group_label_zh": "",
    "category": "Cheese & Butter",
    "member_name": "Sitara paneer.",
    "member_zh": "Sitara 芝士。",
@@ -15930,6 +15956,19 @@
    "group_label": "Snack Mixes, Trail Mix & Seasoned Peanuts",
    "group_label_zh": "雜錦小吃與調味果仁",
    "category": "Savory Snacks",
+   "member_name": "Bikano Snacks 125-150 g Selected Varieties",
+   "member_zh": "Bikano 零食 125-150 克 精選品種",
+   "store": "FreshCo",
+   "price": 1.79,
+   "unit": "ea",
+   "valid_period": "2027-01-01 to 2027-01-06",
+   "note": "",
+   "group_id": 255
+  },
+  {
+   "group_label": "Snack Mixes, Trail Mix & Seasoned Peanuts",
+   "group_label_zh": "雜錦小吃與調味果仁",
+   "category": "Savory Snacks",
    "member_name": "CHRISTIE CRISPERS OR BITS & BITES, 145 G",
    "member_zh": "Christie 薯片或小塊和小塊，145 G",
    "store": "Superstore",
@@ -17328,6 +17367,19 @@
    "unit": "30gx6/box",
    "valid_period": "2027-01-01 to 2027-01-07",
    "note": "reclassified per audit r22",
+   "group_id": 268
+  },
+  {
+   "group_label": "Snack Cakes, Pies, Mochi & Asian Pastries",
+   "group_label_zh": "零食蛋糕與亞洲甜點",
+   "category": "Sweet Snacks & Candy",
+   "member_name": "Nanak Gulabjamun 908 g",
+   "member_zh": "Nanak 古拉布加蒙 908 克",
+   "store": "FreshCo",
+   "price": 7.99,
+   "unit": "ea",
+   "valid_period": "2027-01-01 to 2027-01-06",
+   "note": "",
    "group_id": 268
   },
   {
@@ -19060,71 +19112,6 @@
    "group_id": 290
   },
   {
-   "group_label": "Bikano Snacks Selected Varieties",
-   "group_label_zh": "Bikano 零食 精選品種",
-   "category": "Grocery",
-   "member_name": "Bikano Snacks 125-150 g Selected Varieties",
-   "member_zh": "Bikano 零食 125-150 克 精選品種",
-   "store": "FreshCo",
-   "price": 1.79,
-   "unit": "ea",
-   "valid_period": "2027-01-01 to 2027-01-06",
-   "note": "",
-   "group_id": 291
-  },
-  {
-   "group_label": "Chalo! Paneer",
-   "group_label_zh": "Chalo! 起司",
-   "category": "Grocery",
-   "member_name": "Chalo! Paneer 300 g",
-   "member_zh": "Chalo! 起司 300 克",
-   "store": "FreshCo",
-   "price": 4.0,
-   "unit": "ea",
-   "valid_period": "2027-01-01 to 2027-01-06",
-   "note": "",
-   "group_id": 292
-  },
-  {
-   "group_label": "Compliments Scent Booster",
-   "group_label_zh": "Compliments 香味增強劑",
-   "category": "Grocery",
-   "member_name": "Compliments Scent Booster 422 g",
-   "member_zh": "Compliments 香味增強劑 422 克",
-   "store": "FreshCo",
-   "price": 7.99,
-   "unit": "ea",
-   "valid_period": "2027-01-01 to 2027-01-06",
-   "note": "",
-   "group_id": 293
-  },
-  {
-   "group_label": "Nanak Gulabjamun",
-   "group_label_zh": "Nanak 古拉布加蒙",
-   "category": "Grocery",
-   "member_name": "Nanak Gulabjamun 908 g",
-   "member_zh": "Nanak 古拉布加蒙 908 克",
-   "store": "FreshCo",
-   "price": 7.99,
-   "unit": "ea",
-   "valid_period": "2027-01-01 to 2027-01-06",
-   "note": "",
-   "group_id": 294
-  },
-  {
-   "group_label": "Swad Sarson Da Saag",
-   "group_label_zh": "Swad 沙森達薩格",
-   "category": "Grocery",
-   "member_name": "Swad Sarson Da Saag 800 g",
-   "member_zh": "Swad 沙森達薩格 800 克",
-   "store": "FreshCo",
-   "price": 2.29,
-   "unit": "ea",
-   "valid_period": "2027-01-01 to 2027-01-06",
-   "note": "",
-   "group_id": 295
-  },
-  {
    "group_label": "Asian & Chinese Cured Sausages",
    "group_label_zh": "中式臘腸及亞洲風味腸",
    "category": "Deli & Sausages",
@@ -19135,7 +19122,7 @@
    "unit": "375g",
    "valid_period": "2027-01-01 to 2027-01-07",
    "note": "2/$8.57; or $5.27/ea; no Chinese print on tile | reclassified per audit r22",
-   "group_id": 296
+   "group_id": 291
   },
   {
    "group_label": "Asian & Chinese Cured Sausages",
@@ -19148,7 +19135,7 @@
    "unit": "ea",
    "valid_period": "",
    "note": "370g; Richmond location only; whole week Jan 01-07",
-   "group_id": 296
+   "group_id": 291
   },
   {
    "group_label": "Asian & Chinese Cured Sausages",
@@ -19161,7 +19148,7 @@
    "unit": "250gx2",
    "valid_period": "2027-01-01 to 2027-01-07",
    "note": "reclassified per audit r22",
-   "group_id": 296
+   "group_id": 291
   },
   {
    "group_label": "Asian & Chinese Cured Sausages",
@@ -19174,7 +19161,7 @@
    "unit": "900g",
    "valid_period": "2027-01-01 to 2027-01-07",
    "note": "reclassified per audit r22",
-   "group_id": 296
+   "group_id": 291
   },
   {
    "group_label": "Asian & Chinese Cured Sausages",
@@ -19187,7 +19174,7 @@
    "unit": "ea",
    "valid_period": "2026-12-30 to 2027-01-06",
    "note": "reclassified per audit r22",
-   "group_id": 296
+   "group_id": 291
   },
   {
    "group_label": "Asian & Chinese Cured Sausages",
@@ -19200,7 +19187,7 @@
    "unit": "ea",
    "valid_period": "",
    "note": "375g; Whole week deal Dec 31-Jan 06; sale ends Jan 06 | reclassified per audit r22",
-   "group_id": 296
+   "group_id": 291
   },
   {
    "group_label": "Breakfast Sausages & Bacon",
@@ -19213,7 +19200,7 @@
    "unit": "ea",
    "valid_period": "2026-12-31 to 2027-01-06",
    "note": "",
-   "group_id": 297
+   "group_id": 292
   },
   {
    "group_label": "Breakfast Sausages & Bacon",
@@ -19226,7 +19213,7 @@
    "unit": "ea",
    "valid_period": "2027-01-01 to 2027-01-06",
    "note": "",
-   "group_id": 297
+   "group_id": 292
   },
   {
    "group_label": "Breakfast Sausages & Bacon",
@@ -19239,7 +19226,7 @@
    "unit": "ea",
    "valid_period": "2026-12-30 to 2027-01-06",
    "note": "",
-   "group_id": 297
+   "group_id": 292
   },
   {
    "group_label": "Breakfast Sausages & Bacon",
@@ -19252,7 +19239,7 @@
    "unit": "ea",
    "valid_period": "2026-12-31 to 2027-01-06",
    "note": "",
-   "group_id": 297
+   "group_id": 292
   },
   {
    "group_label": "Breakfast Sausages & Bacon",
@@ -19265,7 +19252,7 @@
    "unit": "ea",
    "valid_period": "2026-12-27 to 2027-01-01",
    "note": "",
-   "group_id": 297
+   "group_id": 292
   },
   {
    "group_label": "Cured, Smoked & Charcuterie",
@@ -19278,7 +19265,7 @@
    "unit": "ea",
    "valid_period": "2027-01-01 to 2027-01-06",
    "note": "reclassified per audit r22 | reclassified per audit r22",
-   "group_id": 298
+   "group_id": 293
   },
   {
    "group_label": "Fresh & Dinner Sausages",
@@ -19291,7 +19278,7 @@
    "unit": "ea",
    "valid_period": "2027-01-01 to 2027-01-06",
    "note": "",
-   "group_id": 299
+   "group_id": 294
   },
   {
    "group_label": "Fresh & Dinner Sausages",
@@ -19304,7 +19291,7 @@
    "unit": "ea",
    "valid_period": "2027-01-01 to 2027-01-06",
    "note": "reclassified per audit r22",
-   "group_id": 299
+   "group_id": 294
   },
   {
    "group_label": "Fresh & Dinner Sausages",
@@ -19317,7 +19304,7 @@
    "unit": "ea",
    "valid_period": "2026-12-30 to 2027-01-06",
    "note": "reclassified per audit r22",
-   "group_id": 299
+   "group_id": 294
   },
   {
    "group_label": "Fresh & Dinner Sausages",
@@ -19330,7 +19317,7 @@
    "unit": "ea",
    "valid_period": "2026-12-30 to 2027-01-06",
    "note": "reclassified per audit r22",
-   "group_id": 299
+   "group_id": 294
   },
   {
    "group_label": "Fresh & Dinner Sausages",
@@ -19343,7 +19330,7 @@
    "unit": "ea",
    "valid_period": "2026-12-27 to 2027-01-01",
    "note": "reclassified per audit r22",
-   "group_id": 299
+   "group_id": 294
   },
   {
    "group_label": "Fresh & Dinner Sausages",
@@ -19356,7 +19343,7 @@
    "unit": "ea",
    "valid_period": "2026-12-27 to 2027-01-01",
    "note": "reclassified per audit r22",
-   "group_id": 299
+   "group_id": 294
   },
   {
    "group_label": "Fresh & Dinner Sausages",
@@ -19369,7 +19356,7 @@
    "unit": "ea",
    "valid_period": "2026-12-30 to 2027-01-06",
    "note": "reclassified per audit r22",
-   "group_id": 299
+   "group_id": 294
   },
   {
    "group_label": "Hot Dogs & Wieners",
@@ -19382,7 +19369,7 @@
    "unit": "ea",
    "valid_period": "2027-01-01 to 2027-01-06",
    "note": "reclassified per audit r22",
-   "group_id": 300
+   "group_id": 295
   },
   {
    "group_label": "Hot Dogs & Wieners",
@@ -19395,7 +19382,7 @@
    "unit": "ea",
    "valid_period": "2026-12-30 to 2027-01-06",
    "note": "reclassified per audit r22",
-   "group_id": 300
+   "group_id": 295
   },
   {
    "group_label": "Hot Dogs & Wieners",
@@ -19408,7 +19395,7 @@
    "unit": "ea",
    "valid_period": "2026-12-27 to 2027-01-01",
    "note": "reclassified per audit r22",
-   "group_id": 300
+   "group_id": 295
   },
   {
    "group_label": "Lunchmate® or Schneiders® Kits",
@@ -19421,7 +19408,7 @@
    "unit": "ea",
    "valid_period": "2027-01-01 to 2027-01-06",
    "note": "",
-   "group_id": 301
+   "group_id": 296
   },
   {
    "group_label": "Sliced Deli Meats",
@@ -19434,7 +19421,7 @@
    "unit": "ea",
    "valid_period": "2026-12-27 to 2027-01-01",
    "note": "reclassified per audit r22",
-   "group_id": 302
+   "group_id": 297
   },
   {
    "group_label": "Sliced Deli Meats",
@@ -19447,7 +19434,7 @@
    "unit": "ea",
    "valid_period": "2027-01-01 to 2027-01-06",
    "note": "reclassified per audit r22",
-   "group_id": 302
+   "group_id": 297
   },
   {
    "group_label": "Sliced Deli Meats",
@@ -19460,7 +19447,7 @@
    "unit": "ea",
    "valid_period": "2027-01-01 to 2027-01-06",
    "note": "reclassified per audit r22",
-   "group_id": 302
+   "group_id": 297
   },
   {
    "group_label": "Sliced Deli Meats",
@@ -19473,7 +19460,7 @@
    "unit": "ea",
    "valid_period": "2026-12-30 to 2027-01-06",
    "note": "reclassified per audit r22",
-   "group_id": 302
+   "group_id": 297
   },
   {
    "group_label": "Sliced Deli Meats",
@@ -19486,7 +19473,7 @@
    "unit": "ea",
    "valid_period": "2027-01-02 to 2027-01-07",
    "note": "",
-   "group_id": 302
+   "group_id": 297
   },
   {
    "group_label": "Sliced Deli Meats",
@@ -19499,7 +19486,7 @@
    "unit": "ea",
    "valid_period": "",
    "note": "Nem nuong Kim Chau; Whole week deal Dec 31-Jan 06; sale ends Jan 06",
-   "group_id": 302
+   "group_id": 297
   },
   {
    "group_label": "Sliced Deli Meats",
@@ -19512,7 +19499,7 @@
    "unit": "ea",
    "valid_period": "2026-12-30 to 2027-01-06",
    "note": "reclassified per audit r22",
-   "group_id": 302
+   "group_id": 297
   },
   {
    "group_label": "Sliced Deli Meats",
@@ -19525,7 +19512,7 @@
    "unit": "ea",
    "valid_period": "2026-12-30 to 2027-01-06",
    "note": "reclassified per audit r22",
-   "group_id": 302
+   "group_id": 297
   },
   {
    "group_label": "Sliced Deli Meats",
@@ -19538,7 +19525,7 @@
    "unit": "ea",
    "valid_period": "2026-12-30 to 2027-01-06",
    "note": "reclassified per audit r22",
-   "group_id": 302
+   "group_id": 297
   },
   {
    "group_label": "Sliced Deli Meats",
@@ -19551,7 +19538,7 @@
    "unit": "ea",
    "valid_period": "2026-12-30 to 2027-01-06",
    "note": "",
-   "group_id": 302
+   "group_id": 297
   },
   {
    "group_label": "Sliced Deli Meats",
@@ -19564,7 +19551,7 @@
    "unit": "ea",
    "valid_period": "2026-12-30 to 2027-01-06",
    "note": "reclassified per audit r22",
-   "group_id": 302
+   "group_id": 297
   },
   {
    "group_label": "Sliced Deli Meats",
@@ -19577,7 +19564,7 @@
    "unit": "ea",
    "valid_period": "2026-12-30 to 2027-01-06",
    "note": "reclassified per audit r22",
-   "group_id": 302
+   "group_id": 297
   },
   {
    "group_label": "Sliced Deli Meats",
@@ -19590,7 +19577,7 @@
    "unit": "ea",
    "valid_period": "2026-12-31 to 2027-01-06",
    "note": "reclassified per audit r22",
-   "group_id": 302
+   "group_id": 297
   },
   {
    "group_label": "Sliced Deli Meats",
@@ -19603,7 +19590,7 @@
    "unit": "ea",
    "valid_period": "2027-01-01 to 2027-01-06",
    "note": "reclassified per audit r22",
-   "group_id": 302
+   "group_id": 297
   },
   {
    "group_label": "Sliced Deli Meats",
@@ -19616,7 +19603,7 @@
    "unit": "ea",
    "valid_period": "",
    "note": "1.2kg; Whole week deal Dec 31-Jan 06; sale ends Jan 06",
-   "group_id": 302
+   "group_id": 297
   },
   {
    "group_label": "Sliced Deli Meats",
@@ -19629,7 +19616,7 @@
    "unit": "ea",
    "valid_period": "2026-12-31 to 2027-01-06",
    "note": "reclassified per audit r22",
-   "group_id": 302
+   "group_id": 297
   },
   {
    "group_label": "Sliced Deli Meats",
@@ -19642,7 +19629,7 @@
    "unit": "ea",
    "valid_period": "2026-12-31 to 2027-01-06",
    "note": "reclassified per audit r22",
-   "group_id": 302
+   "group_id": 297
   },
   {
    "group_label": "Specialty Deli & Meat Snacks",
@@ -19655,7 +19642,7 @@
    "unit": "ea",
    "valid_period": "2026-12-30 to 2027-01-06",
    "note": "reclassified per audit r22",
-   "group_id": 303
+   "group_id": 298
   },
   {
    "group_label": "Specialty Deli & Meat Snacks",
@@ -19668,7 +19655,7 @@
    "unit": "ea",
    "valid_period": "2026-12-30 to 2027-01-06",
    "note": "reclassified per audit r22",
-   "group_id": 303
+   "group_id": 298
   },
   {
    "group_label": "Specialty Deli & Meat Snacks",
@@ -19681,7 +19668,7 @@
    "unit": "ea",
    "valid_period": "2026-12-30 to 2027-01-06",
    "note": "reclassified per audit r22",
-   "group_id": 303
+   "group_id": 298
   },
   {
    "group_label": "Specialty Deli & Meat Snacks",
@@ -19694,7 +19681,7 @@
    "unit": "ea",
    "valid_period": "2026-12-27 to 2027-01-01",
    "note": "reclassified per audit r22",
-   "group_id": 303
+   "group_id": 298
   },
   {
    "group_label": "Meat Alternatives",
@@ -19707,7 +19694,7 @@
    "unit": "ea",
    "valid_period": "2026-12-31 to 2027-01-06",
    "note": "reclassified per audit r22",
-   "group_id": 304
+   "group_id": 299
   },
   {
    "group_label": "Meat Alternatives",
@@ -19720,13 +19707,13 @@
    "unit": "ea",
    "valid_period": "2026-12-31 to 2027-01-06",
    "note": "reclassified per audit r22",
-   "group_id": 304
+   "group_id": 299
   }
  ],
- "groups": 304,
+ "groups": 299,
  "stores": 13,
  "uncategorized_groups": 0,
- "grocery_fallback_groups": 5,
+ "grocery_fallback_groups": 0,
  "members_without_zh": 23,
  "standing_notes": [
   "Same name+store appearing twice within one group = two real flyer lines at different prices (e.g. size variants), not a duplicate error.",
