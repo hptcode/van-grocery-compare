@@ -1,5 +1,5 @@
 {
- "source_commit": "078e4e1 2027-01-01 15:30:15 +0000 (last commit touching deploy/data.json)",
+ "source_commit": "acdc3f4 2027-01-01 20:36:51 +0000 (last commit touching deploy/data.json)",
  "rows": [
   {
    "group_label": "Apples",
@@ -6165,7 +6165,7 @@
   },
   {
    "group_label": "Frozen Chicken Nuggets, Strips & Wings",
-   "group_label_zh": "",
+   "group_label_zh": "急凍雞塊雞柳與雞翼",
    "category": "Frozen Meals",
    "member_name": "Hot Chi Soy Marinated Chicken",
    "member_zh": "韓式雞肉",
@@ -6178,7 +6178,7 @@
   },
   {
    "group_label": "Frozen Chicken Nuggets, Strips & Wings",
-   "group_label_zh": "",
+   "group_label_zh": "急凍雞塊雞柳與雞翼",
    "category": "Frozen Meals",
    "member_name": "Janes Pub Style Chicken Strips, Nuggets or Burgers Frozen 1.1 kg or Restaurant Style Boneless Chicken Fillets, Bites or Crispy Chicken Sandwich Frozen 710-750 g",
    "member_zh": "Janes 酒吧風格冷凍雞肉條、雞塊或漢堡 1.1 公斤或餐廳風格冷凍無骨雞肉片、雞肉塊或脆皮雞肉三明治 710-750 克",
@@ -6191,7 +6191,7 @@
   },
   {
    "group_label": "Frozen Chicken Nuggets, Strips & Wings",
-   "group_label_zh": "",
+   "group_label_zh": "急凍雞塊雞柳與雞翼",
    "category": "Frozen Meals",
    "member_name": "Maple Leaf Prime® Breaded Chicken, Stuffed Chicken Cutlettes or Chicken Meatballs 568-700 g",
    "member_zh": "Maple Leaf Prime® 裹麵包屑的雞肉、釀雞肉餅或雞肉丸 568-700 克",
@@ -6204,7 +6204,7 @@
   },
   {
    "group_label": "Frozen Chicken Nuggets, Strips & Wings",
-   "group_label_zh": "",
+   "group_label_zh": "急凍雞塊雞柳與雞翼",
    "category": "Frozen Meals",
    "member_name": "NO NAME® CHICKEN STRIPS",
    "member_zh": "no name 雞條",
@@ -6217,7 +6217,7 @@
   },
   {
    "group_label": "Frozen Chicken Nuggets, Strips & Wings",
-   "group_label_zh": "",
+   "group_label_zh": "急凍雞塊雞柳與雞翼",
    "category": "Frozen Meals",
    "member_name": "Pinty's Chicken Wings, Chunks, Flings, Strips and Burgers Frozen 700-790 g",
    "member_zh": "Pinty's 冷凍雞翅、雞塊、雞塊、雞條和漢堡 700-790 克",
@@ -6230,7 +6230,7 @@
   },
   {
    "group_label": "Frozen Chicken Nuggets, Strips & Wings",
-   "group_label_zh": "",
+   "group_label_zh": "急凍雞塊雞柳與雞翼",
    "category": "Frozen Meals",
    "member_name": "Western Family Hot Honey Garlic Mini Chicken Tenders",
    "member_zh": "Western Family 蜜糖蒜香迷你雞柳",
@@ -6243,7 +6243,7 @@
   },
   {
    "group_label": "Frozen Corn Dogs & Steamed Bananas",
-   "group_label_zh": "",
+   "group_label_zh": "急凍熱狗棒與蒸香蕉",
    "category": "Frozen Meals",
    "member_name": "Corn Dogs (Cheese / Whole Cheese / Potato Cheese) 80g x 5 / 80g x 5 / 100g x 4",
    "member_zh": "熱狗棒(芝士/全芝士/薯仔芝士) 80g x 5 / 80g x 5 / 100g x 4",
@@ -6256,7 +6256,7 @@
   },
   {
    "group_label": "Frozen Corn Dogs & Steamed Bananas",
-   "group_label_zh": "",
+   "group_label_zh": "急凍熱狗棒與蒸香蕉",
    "category": "Frozen Meals",
    "member_name": "Pogo Original 4 pk",
    "member_zh": "Pogo 原版4PK",
@@ -6269,7 +6269,7 @@
   },
   {
    "group_label": "Frozen Corn Dogs & Steamed Bananas",
-   "group_label_zh": "",
+   "group_label_zh": "急凍熱狗棒與蒸香蕉",
    "category": "Frozen Meals",
    "member_name": "Wooyang frozen corn dogs",
    "member_zh": "Wooyang 冷凍玉米熱狗",
@@ -6529,7 +6529,7 @@
   },
   {
    "group_label": "Frozen Flatbreads & Savoury Pastries",
-   "group_label_zh": "",
+   "group_label_zh": "急凍薄餅酥皮卷與鹹派",
    "category": "Frozen Meals",
    "member_name": "Alfa Phyllo Twists or Rollinis 1 kg",
    "member_zh": "Alfa 酥皮扭紋或卷 1 公斤",
@@ -6542,7 +6542,7 @@
   },
   {
    "group_label": "Frozen Flatbreads & Savoury Pastries",
-   "group_label_zh": "",
+   "group_label_zh": "急凍薄餅酥皮卷與鹹派",
    "category": "Frozen Meals",
    "member_name": "Fino Fine Foods Mediterranean Margherita Flatbread 450 g",
    "member_zh": "Fino Fine Foods 地中海瑪格麗特薄餅 450 克",
@@ -6555,7 +6555,7 @@
   },
   {
    "group_label": "Frozen Flatbreads & Savoury Pastries",
-   "group_label_zh": "",
+   "group_label_zh": "急凍薄餅酥皮卷與鹹派",
    "category": "Frozen Meals",
    "member_name": "PC MINI CHICKEN EMPAÑADAS OR BEEF JAMAICAN PATTIES, 480 G",
    "member_zh": "PC 迷你雞肉肉餡餅或牙買加牛肉餡餅，480 克",
@@ -6568,7 +6568,7 @@
   },
   {
    "group_label": "Frozen Flatbreads & Savoury Pastries",
-   "group_label_zh": "",
+   "group_label_zh": "急凍薄餅酥皮卷與鹹派",
    "category": "Frozen Meals",
    "member_name": "Swiss Chalet Meat Pies Frozen 650-655 g",
    "member_zh": "Swiss Chalet 冷凍肉餡餅 650-655 克",
@@ -10403,7 +10403,7 @@
   },
   {
    "group_label": "Dry Pasta",
-   "group_label_zh": "",
+   "group_label_zh": "意粉與通心粉",
    "category": "Grains, Rice & Pasta",
    "member_name": "Barilla pasta",
    "member_zh": "Barilla 義大利麵",
@@ -10416,7 +10416,7 @@
   },
   {
    "group_label": "Dry Pasta",
-   "group_label_zh": "",
+   "group_label_zh": "意粉與通心粉",
    "category": "Grains, Rice & Pasta",
    "member_name": "CHEF BOYARDEE PASTA, 418/425 G",
    "member_zh": "Chef Boyardee 義大利麵，418/425 G",
@@ -10429,7 +10429,7 @@
   },
   {
    "group_label": "Dry Pasta",
-   "group_label_zh": "",
+   "group_label_zh": "意粉與通心粉",
    "category": "Grains, Rice & Pasta",
    "member_name": "Italpasta Lasagna 375-500 g, Manicotti, Jumbo Shells or Cannelloni 225-340 g",
    "member_zh": "Italpasta 千層麵 375-500 公克、義式捲麵、大貝殼麵或義式麵捲 225-340 公克",
@@ -12483,7 +12483,7 @@
   },
   {
    "group_label": "Bagels & English Muffins",
-   "group_label_zh": "",
+   "group_label_zh": "貝果與英式鬆餅",
    "category": "Bakery & Bread",
    "member_name": "Dempster's English Muffins 6pk or Compliments Tortillas 10\" 366-610 g",
    "member_zh": "Dempster's | Compliments Dempster's 英式鬆餅 6 包或 Compliments 玉米餅 10 英寸 366-610 克",
@@ -12496,7 +12496,7 @@
   },
   {
    "group_label": "Bagels & English Muffins",
-   "group_label_zh": "",
+   "group_label_zh": "貝果與英式鬆餅",
    "category": "Bakery & Bread",
    "member_name": "NO NAME® BAGELS, 450-510 G",
    "member_zh": "No Name 百吉餅，450-510 克",
@@ -12509,7 +12509,7 @@
   },
   {
    "group_label": "Bagels & English Muffins",
-   "group_label_zh": "",
+   "group_label_zh": "貝果與英式鬆餅",
    "category": "Bakery & Bread",
    "member_name": "NO NAME® ENGLISH MUFFINS, 6'S",
    "member_zh": "no name 英式鬆餅，6 塊",
@@ -12522,7 +12522,7 @@
   },
   {
    "group_label": "Bagels & English Muffins",
-   "group_label_zh": "",
+   "group_label_zh": "貝果與英式鬆餅",
    "category": "Bakery & Bread",
    "member_name": "Western Family English Muffins",
    "member_zh": "Western Family 英式鬆餅",
@@ -16201,7 +16201,7 @@
   },
   {
    "group_label": "Tortilla Chips, Corn Chips & Taco Shells",
-   "group_label_zh": "",
+   "group_label_zh": "墨西哥粟米片與薄餅",
    "category": "Savory Snacks",
    "member_name": "Doritos 210-280 g or Ruffles 180-200 g",
    "member_zh": "多力多滋 210-280 公克或樂事洋芋片 180-200 公克",
@@ -16214,7 +16214,7 @@
   },
   {
    "group_label": "Tortilla Chips, Corn Chips & Taco Shells",
-   "group_label_zh": "",
+   "group_label_zh": "墨西哥粟米片與薄餅",
    "category": "Savory Snacks",
    "member_name": "DORITOS TORTILLA CHIPS, 210-280 G",
    "member_zh": "Doritos 玉米片，210-280 克",
@@ -16227,7 +16227,7 @@
   },
   {
    "group_label": "Tortilla Chips, Corn Chips & Taco Shells",
-   "group_label_zh": "",
+   "group_label_zh": "墨西哥粟米片與薄餅",
    "category": "Savory Snacks",
    "member_name": "La Cocina Tortilla Chips Assorted 300-400G",
    "member_zh": "La Cocina 各款墨西哥薯片",
@@ -16240,7 +16240,7 @@
   },
   {
    "group_label": "Tortilla Chips, Corn Chips & Taco Shells",
-   "group_label_zh": "",
+   "group_label_zh": "墨西哥粟米片與薄餅",
    "category": "Savory Snacks",
    "member_name": "OLD DUTCH POTATO CHIPS 200-235 G, SNACKS 250-290 G, ARRIBA 235/245 G OR RESTAURANTE TORTILLA CHIPS 275/290 G",
    "member_zh": "Old Dutch 洋芋片 200-235 G、點心 250-290 G、ARRIBA 235/245 G 或餐廳玉米片 275/290 G",
@@ -16253,7 +16253,7 @@
   },
   {
    "group_label": "Tortilla Chips, Corn Chips & Taco Shells",
-   "group_label_zh": "",
+   "group_label_zh": "墨西哥粟米片與薄餅",
    "category": "Savory Snacks",
    "member_name": "Old El Paso Taco Kits 250-510 g Selected Varieties",
    "member_zh": "Old El Paso 墨西哥捲餅套裝 250-510 克 精選品種",
@@ -16266,7 +16266,7 @@
   },
   {
    "group_label": "Tortilla Chips, Corn Chips & Taco Shells",
-   "group_label_zh": "",
+   "group_label_zh": "墨西哥粟米片與薄餅",
    "category": "Savory Snacks",
    "member_name": "Que Pasa Flavoured Tortilla Chips",
    "member_zh": "Que Pasa 味粟米片",
@@ -16279,7 +16279,7 @@
   },
   {
    "group_label": "Tortilla Chips, Corn Chips & Taco Shells",
-   "group_label_zh": "",
+   "group_label_zh": "墨西哥粟米片與薄餅",
    "category": "Savory Snacks",
    "member_name": "Takis rolled tortilla chips",
    "member_zh": "Takis 捲玉米片",
@@ -16292,7 +16292,7 @@
   },
   {
    "group_label": "Tortilla Chips, Corn Chips & Taco Shells",
-   "group_label_zh": "",
+   "group_label_zh": "墨西哥粟米片與薄餅",
    "category": "Savory Snacks",
    "member_name": "Tostitos Tortilla Chips",
    "member_zh": "Tostitos 粟米片",
@@ -16305,7 +16305,7 @@
   },
   {
    "group_label": "Tortilla Chips, Corn Chips & Taco Shells",
-   "group_label_zh": "",
+   "group_label_zh": "墨西哥粟米片與薄餅",
    "category": "Savory Snacks",
    "member_name": "Western Family Authentic Corn Tortillas",
    "member_zh": "Western Family 正宗粟米薄餅",
@@ -16734,7 +16734,7 @@
   },
   {
    "group_label": "Granola Bars & Protein Bars",
-   "group_label_zh": "",
+   "group_label_zh": "穀物棒與蛋白棒",
    "category": "Sweet Snacks & Candy",
    "member_name": "Kellogg's Core Bars 125-384 g",
    "member_zh": "Kellogg's Core Bars 125-384克",
@@ -16747,7 +16747,7 @@
   },
   {
    "group_label": "Granola Bars & Protein Bars",
-   "group_label_zh": "",
+   "group_label_zh": "穀物棒與蛋白棒",
    "category": "Sweet Snacks & Candy",
    "member_name": "KELLOGG'S RX BARS, 52/55 G",
    "member_zh": "Kellogg's RX 蛋白棒，52/55 G",
@@ -16760,7 +16760,7 @@
   },
   {
    "group_label": "Granola Bars & Protein Bars",
-   "group_label_zh": "",
+   "group_label_zh": "穀物棒與蛋白棒",
    "category": "Sweet Snacks & Candy",
    "member_name": "Made Good granola bars",
    "member_zh": "Made Good 格蘭諾拉麥片棒",
@@ -16773,7 +16773,7 @@
   },
   {
    "group_label": "Granola Bars & Protein Bars",
-   "group_label_zh": "",
+   "group_label_zh": "穀物棒與蛋白棒",
    "category": "Sweet Snacks & Candy",
    "member_name": "MADE GOOD GRANOLA BARS, MORNINGS OR CRUNCHY SQUARES, 120‑150 G",
    "member_zh": "Made Good 早餐或脆脆方塊燕麥條, 120‑150 克",
@@ -16786,7 +16786,7 @@
   },
   {
    "group_label": "Granola Bars & Protein Bars",
-   "group_label_zh": "",
+   "group_label_zh": "穀物棒與蛋白棒",
    "category": "Sweet Snacks & Candy",
    "member_name": "Nature Valley granola bars",
    "member_zh": "Nature Valley 格蘭諾拉麥片棒",
@@ -16799,7 +16799,7 @@
   },
   {
    "group_label": "Granola Bars & Protein Bars",
-   "group_label_zh": "",
+   "group_label_zh": "穀物棒與蛋白棒",
    "category": "Sweet Snacks & Candy",
    "member_name": "Nature Valley Granola Bars or Betty Crocker Fruit Snacks 128-230 g",
    "member_zh": "Nature Valley | Betty Crocker Nature Valley 格蘭諾拉麥片棒或 Betty Crocker 水果零食 128-230 克",
@@ -16812,7 +16812,7 @@
   },
   {
    "group_label": "Granola Bars & Protein Bars",
-   "group_label_zh": "",
+   "group_label_zh": "穀物棒與蛋白棒",
    "category": "Sweet Snacks & Candy",
    "member_name": "Nature Valley Granola Bars or Fruit Snacks Selected Varieties 637 g-1.28 kg",
    "member_zh": "Nature Valley 格蘭諾拉麥片棒或水果零食精選品種 637 g-1.28 kg",
@@ -16825,7 +16825,7 @@
   },
   {
    "group_label": "Granola Bars & Protein Bars",
-   "group_label_zh": "",
+   "group_label_zh": "穀物棒與蛋白棒",
    "category": "Sweet Snacks & Candy",
    "member_name": "NO NAME® GRANOLA BARS, 120-175 G",
    "member_zh": "no name 格蘭諾拉麥片棒，120-175 G",
@@ -16838,7 +16838,7 @@
   },
   {
    "group_label": "Granola Bars & Protein Bars",
-   "group_label_zh": "",
+   "group_label_zh": "穀物棒與蛋白棒",
    "category": "Sweet Snacks & Candy",
    "member_name": "Pure Protein bars",
    "member_zh": "Pure Protein 蛋白棒",
@@ -16851,7 +16851,7 @@
   },
   {
    "group_label": "Granola Bars & Protein Bars",
-   "group_label_zh": "",
+   "group_label_zh": "穀物棒與蛋白棒",
    "category": "Sweet Snacks & Candy",
    "member_name": "Quaker Chewy or Dipps Granola Bars Club Pack 935-960 g",
    "member_zh": "Quaker 耐嚼或 Dipps 格蘭諾拉麥片棒俱樂部裝 935-960 克",
@@ -16864,7 +16864,7 @@
   },
   {
    "group_label": "Granola Bars & Protein Bars",
-   "group_label_zh": "",
+   "group_label_zh": "穀物棒與蛋白棒",
    "category": "Sweet Snacks & Candy",
    "member_name": "QUAKER DIPPS OR CHEWY GRANOLA BARS, , 120-156 G",
    "member_zh": "Quaker DIPPS 或耐嚼格蘭諾拉麥片棒，120-156 G",
@@ -16877,7 +16877,7 @@
   },
   {
    "group_label": "Granola Bars & Protein Bars",
-   "group_label_zh": "",
+   "group_label_zh": "穀物棒與蛋白棒",
    "category": "Sweet Snacks & Candy",
    "member_name": "SIMPLY PROTEIN CRISPY BARS, 12/40 G",
    "member_zh": "Simply Protein 脆皮條，12/40 G",
@@ -16890,7 +16890,7 @@
   },
   {
    "group_label": "Granola Bars & Protein Bars",
-   "group_label_zh": "",
+   "group_label_zh": "穀物棒與蛋白棒",
    "category": "Sweet Snacks & Candy",
    "member_name": "TRUBAR PROTEIN BAR, 50 G",
    "member_zh": "Trubar 蛋白棒，50 G",
