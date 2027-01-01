@@ -1,5 +1,5 @@
 {
- "source_commit": "afb5fc2 2027-01-01 03:48:53 +0000 (last commit touching deploy/data.json)",
+ "source_commit": "511f925 2027-01-01 03:52:22 +0000 (last commit touching deploy/data.json)",
  "rows": [
   {
    "group_label": "Apples",
@@ -2473,7 +2473,7 @@
   },
   {
    "group_label": "Frozen Fruits",
-   "group_label_zh": "Compliments 急凍雜果",
+   "group_label_zh": "急凍雜果",
    "category": "Refrigerated & Frozen Produce",
    "member_name": "Compliments Frozen Fruit 1.5 kg",
    "member_zh": "Compliments 急凍雜果 1.5 公斤",
@@ -2486,7 +2486,7 @@
   },
   {
    "group_label": "Frozen Fruits",
-   "group_label_zh": "Compliments 急凍雜果",
+   "group_label_zh": "急凍雜果",
    "category": "Refrigerated & Frozen Produce",
    "member_name": "NO NAME® FROZEN FRUIT, 300/400 G",
    "member_zh": "no name 冷凍水果，300/400 G",
