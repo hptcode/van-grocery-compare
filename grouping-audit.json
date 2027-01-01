@@ -1,5 +1,5 @@
 {
- "source_commit": "38154fb 2027-01-01 01:36:28 +0000 (last commit touching deploy/data.json)",
+ "source_commit": "53ceda7 2027-01-01 02:34:40 +0000 (last commit touching deploy/data.json)",
  "rows": [
   {
    "group_label": "Apples",
@@ -7319,19 +7319,6 @@
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
    "group_id": 336
-  },
-  {
-   "group_label": "Corned Beef (Canned)",
-   "group_label_zh": "罐頭鹹牛肉",
-   "category": "Canned & Jarred Goods",
-   "member_name": "COMPLIMENTS Roast Beef, Montreal Smoked Meat, Corned Beef or Pastrami",
-   "member_zh": "Compliments 烤牛肉、蒙特利爾煙肉、鹹牛肉或煙燻牛肉",
-   "store": "Safeway",
-   "price": 3.99,
-   "unit": "ea",
-   "valid_period": "2026-12-25 to 2026-12-31",
-   "note": "reclassified per audit r22 | reclassified per audit r22",
-   "group_id": 337
   },
   {
    "group_label": "Corned Beef (Canned)",
@@ -18274,6 +18261,19 @@
    "member_zh": "Compliments Dell 肉類 400 克",
    "store": "FreshCo",
    "price": 6.49,
+   "unit": "ea",
+   "valid_period": "2026-12-25 to 2026-12-31",
+   "note": "reclassified per audit r22",
+   "group_id": 986
+  },
+  {
+   "group_label": "Sliced Deli Meats",
+   "group_label_zh": "切片凍肉及三文治火腿",
+   "category": "Deli & Sausages",
+   "member_name": "COMPLIMENTS Roast Beef, Montreal Smoked Meat, Corned Beef or Pastrami",
+   "member_zh": "Compliments 烤牛肉、蒙特利爾煙肉、鹹牛肉或煙燻牛肉",
+   "store": "Safeway",
+   "price": 3.99,
    "unit": "ea",
    "valid_period": "2026-12-25 to 2026-12-31",
    "note": "reclassified per audit r22",
