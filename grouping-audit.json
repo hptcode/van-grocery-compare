@@ -1,5 +1,5 @@
 {
- "source_commit": "765965b 2027-01-01 14:21:55 +0000 (last commit touching deploy/data.json)",
+ "source_commit": "0752367 2027-01-01 14:39:41 +0000 (last commit touching deploy/data.json)",
  "rows": [
   {
    "group_label": "Apples",
@@ -10195,33 +10195,7 @@
   },
   {
    "group_label": "Rice Noodles, Vermicelli & Buckwheat Grains",
-   "group_label_zh": "",
-   "category": "Grains, Rice & Pasta",
-   "member_name": "AMING Longkow Vermicelli 500g",
-   "member_zh": "阿民龍口綠豆粉絲大包",
-   "store": "New Pacific 東昇超市",
-   "price": 3.59,
-   "unit": "ea",
-   "valid_period": "2026-12-31 to 2027-01-04",
-   "note": "reclassified per audit r22",
-   "group_id": 197
-  },
-  {
-   "group_label": "Rice Noodles, Vermicelli & Buckwheat Grains",
-   "group_label_zh": "",
-   "category": "Grains, Rice & Pasta",
-   "member_name": "Aning Vermicelli Green Bean 500G",
-   "member_zh": "兩氏食品 綠豆粉絲",
-   "store": "88 Supermarket",
-   "price": 2.88,
-   "unit": "ea",
-   "valid_period": "",
-   "note": "500g; weekly deal Jan 01-07; Richmond location only | reclassified per audit r22",
-   "group_id": 197
-  },
-  {
-   "group_label": "Rice Noodles, Vermicelli & Buckwheat Grains",
-   "group_label_zh": "",
+   "group_label_zh": "米粉、河粉、粉絲與蕎麥",
    "category": "Grains, Rice & Pasta",
    "member_name": "Dai Phat Rice Vermicelli (Fresh/ Hue)",
    "member_zh": "",
@@ -10234,7 +10208,7 @@
   },
   {
    "group_label": "Rice Noodles, Vermicelli & Buckwheat Grains",
-   "group_label_zh": "",
+   "group_label_zh": "米粉、河粉、粉絲與蕎麥",
    "category": "Grains, Rice & Pasta",
    "member_name": "Golden Swallow Rice Vermicelli 400G",
    "member_zh": "金燕東莞米粉",
@@ -10247,20 +10221,7 @@
   },
   {
    "group_label": "Rice Noodles, Vermicelli & Buckwheat Grains",
-   "group_label_zh": "",
-   "category": "Grains, Rice & Pasta",
-   "member_name": "HAOHUANLUO RIVER SNAIL RICE NOODLE SERIES 220-270g",
-   "member_zh": "好歡螺螺螄粉系列",
-   "store": "Foody World 豐泰",
-   "price": 2.5,
-   "unit": "ea",
-   "valid_period": "2027-01-01 to 2027-01-07",
-   "note": "2 for $5.00; reg $3.99",
-   "group_id": 197
-  },
-  {
-   "group_label": "Rice Noodles, Vermicelli & Buckwheat Grains",
-   "group_label_zh": "",
+   "group_label_zh": "米粉、河粉、粉絲與蕎麥",
    "category": "Grains, Rice & Pasta",
    "member_name": "JHC Rice Vermicelli AAA/BUN TAY DO 1KG",
    "member_zh": "JHC 鮮米粉",
@@ -10273,20 +10234,7 @@
   },
   {
    "group_label": "Rice Noodles, Vermicelli & Buckwheat Grains",
-   "group_label_zh": "",
-   "category": "Grains, Rice & Pasta",
-   "member_name": "Liuzhou Luosifen",
-   "member_zh": "臭宝螺蛳粉 原味/爆爆浓汤/臭豆腐",
-   "store": "Big Crazy 柏仁超市",
-   "price": 2.69,
-   "unit": "ea",
-   "valid_period": "",
-   "note": "reg $4.19/ea",
-   "group_id": 197
-  },
-  {
-   "group_label": "Rice Noodles, Vermicelli & Buckwheat Grains",
-   "group_label_zh": "",
+   "group_label_zh": "米粉、河粉、粉絲與蕎麥",
    "category": "Grains, Rice & Pasta",
    "member_name": "Long Kow Quick Cellophane Noodles (10pc)",
    "member_zh": "龍口快煮粉絲十把裝",
@@ -10299,20 +10247,7 @@
   },
   {
    "group_label": "Rice Noodles, Vermicelli & Buckwheat Grains",
-   "group_label_zh": "",
-   "category": "Grains, Rice & Pasta",
-   "member_name": "TianXiaohua Potato Vermicelli, Sesame Paste/Chili Sauce Flavor 288g",
-   "member_zh": "田小花 0脂拌粉流汁土豆粉-麻醬/紅油味",
-   "store": "New Pacific 東昇超市",
-   "price": 0.99,
-   "unit": "ea",
-   "valid_period": "2026-12-31 to 2027-01-04",
-   "note": "Chinese label top edge cut on page 3; name from page 2 bottom row + flavor",
-   "group_id": 197
-  },
-  {
-   "group_label": "Rice Noodles, Vermicelli & Buckwheat Grains",
-   "group_label_zh": "",
+   "group_label_zh": "米粉、河粉、粉絲與蕎麥",
    "category": "Grains, Rice & Pasta",
    "member_name": "Wai Wai Bihoon Rice Vermicelli 10X50G",
    "member_zh": "健力米粉",
@@ -10322,6 +10257,32 @@
    "valid_period": "",
    "note": "10x50g; Vancouver locations only; whole week Jan 01-07",
    "group_id": 197
+  },
+  {
+   "group_label": "Rice Noodles, Vermicelli & Cold Noodles",
+   "group_label_zh": "米粉、粉絲與冷麵",
+   "category": "Grains, Rice & Pasta",
+   "member_name": "AMING Longkow Vermicelli 500g",
+   "member_zh": "阿民龍口綠豆粉絲大包",
+   "store": "New Pacific 東昇超市",
+   "price": 3.59,
+   "unit": "ea",
+   "valid_period": "2026-12-31 to 2027-01-04",
+   "note": "reclassified per audit r22",
+   "group_id": 198
+  },
+  {
+   "group_label": "Rice Noodles, Vermicelli & Cold Noodles",
+   "group_label_zh": "米粉、粉絲與冷麵",
+   "category": "Grains, Rice & Pasta",
+   "member_name": "Aning Vermicelli Green Bean 500G",
+   "member_zh": "兩氏食品 綠豆粉絲",
+   "store": "88 Supermarket",
+   "price": 2.88,
+   "unit": "ea",
+   "valid_period": "",
+   "note": "500g; weekly deal Jan 01-07; Richmond location only | reclassified per audit r22",
+   "group_id": 198
   },
   {
    "group_label": "Rice Noodles, Vermicelli & Cold Noodles",
@@ -10347,6 +10308,19 @@
    "unit": "ea",
    "valid_period": "",
    "note": "CLEARANCE; Best Before 2027.02.17; Cold Noodles with Broth",
+   "group_id": 198
+  },
+  {
+   "group_label": "Rice Noodles, Vermicelli & Cold Noodles",
+   "group_label_zh": "米粉、粉絲與冷麵",
+   "category": "Grains, Rice & Pasta",
+   "member_name": "HAOHUANLUO RIVER SNAIL RICE NOODLE SERIES 220-270g",
+   "member_zh": "好歡螺螺螄粉系列",
+   "store": "Foody World 豐泰",
+   "price": 2.5,
+   "unit": "ea",
+   "valid_period": "2027-01-01 to 2027-01-07",
+   "note": "2 for $5.00; reg $3.99",
    "group_id": 198
   },
   {
@@ -10379,6 +10353,19 @@
    "group_label": "Rice Noodles, Vermicelli & Cold Noodles",
    "group_label_zh": "米粉、粉絲與冷麵",
    "category": "Grains, Rice & Pasta",
+   "member_name": "Liuzhou Luosifen",
+   "member_zh": "臭宝螺蛳粉 原味/爆爆浓汤/臭豆腐",
+   "store": "Big Crazy 柏仁超市",
+   "price": 2.69,
+   "unit": "ea",
+   "valid_period": "",
+   "note": "reg $4.19/ea",
+   "group_id": 198
+  },
+  {
+   "group_label": "Rice Noodles, Vermicelli & Cold Noodles",
+   "group_label_zh": "米粉、粉絲與冷麵",
+   "category": "Grains, Rice & Pasta",
    "member_name": "Pyeongyang Cold Noodles 926g",
    "member_zh": "平壤冷麵 926g",
    "store": "H-Mart 韓亞龍",
@@ -10399,6 +10386,19 @@
    "unit": "3 packs",
    "valid_period": "",
    "note": "3 for $7.00; 454g each; Whole week deal Dec 31-Jan 06; sale ends Jan 06",
+   "group_id": 198
+  },
+  {
+   "group_label": "Rice Noodles, Vermicelli & Cold Noodles",
+   "group_label_zh": "米粉、粉絲與冷麵",
+   "category": "Grains, Rice & Pasta",
+   "member_name": "TianXiaohua Potato Vermicelli, Sesame Paste/Chili Sauce Flavor 288g",
+   "member_zh": "田小花 0脂拌粉流汁土豆粉-麻醬/紅油味",
+   "store": "New Pacific 東昇超市",
+   "price": 0.99,
+   "unit": "ea",
+   "valid_period": "2026-12-31 to 2027-01-04",
+   "note": "Chinese label top edge cut on page 3; name from page 2 bottom row + flavor",
    "group_id": 198
   },
   {
