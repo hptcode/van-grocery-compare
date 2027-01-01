@@ -1,5 +1,5 @@
 {
- "source_commit": "91269ad 2027-01-01 14:42:54 +0000 (last commit touching deploy/data.json)",
+ "source_commit": "8b13582 2027-01-01 14:50:23 +0000 (last commit touching deploy/data.json)",
  "rows": [
   {
    "group_label": "Apples",
@@ -1511,7 +1511,7 @@
   },
   {
    "group_label": "Cauliflower",
-   "group_label_zh": "椰菜",
+   "group_label_zh": "椰菜花",
    "category": "Fresh Vegetables",
    "member_name": "Your Fresh Market™ broccoli and cauliflower florets",
    "member_zh": "Your Fresh Market 綠花椰菜和花椰菜小花",
@@ -1524,7 +1524,7 @@
   },
   {
    "group_label": "Cauliflower",
-   "group_label_zh": "椰菜",
+   "group_label_zh": "椰菜花",
    "category": "Fresh Vegetables",
    "member_name": "Your Fresh Market™ broccoli or broccoli and cauliflower florets.",
    "member_zh": "Your Fresh Market 西蘭花或綠花椰菜和花椰菜小花。",
@@ -1537,7 +1537,7 @@
   },
   {
    "group_label": "Cauliflower",
-   "group_label_zh": "椰菜",
+   "group_label_zh": "椰菜花",
    "category": "Fresh Vegetables",
    "member_name": "Your Fresh Market™ broccoli or broccoli cauliflower florets",
    "member_zh": "Your Fresh Market 綠花椰菜或青花菜花椰菜小花",
