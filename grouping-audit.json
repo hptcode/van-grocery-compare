@@ -1,5 +1,5 @@
 {
- "source_commit": "c25a7b4 2027-01-01 03:56:31 +0000 (last commit touching deploy/data.json)",
+ "source_commit": "d865f55 2027-01-01 04:29:08 +0000 (last commit touching deploy/data.json)",
  "rows": [
   {
    "group_label": "Apples",
@@ -6830,6 +6830,19 @@
    "group_label": "Dried Fruits & Chocolate-Covered Nuts",
    "group_label_zh": "乾果紅棗與朱古力果仁",
    "category": "Bulk/Dried Food",
+   "member_name": "Compliments Chocolate Covered Almonds or Raisins 900 g",
+   "member_zh": "Compliments巧克力覆蓋杏仁或葡萄乾900克",
+   "store": "FreshCo",
+   "price": 13.99,
+   "unit": "ea",
+   "valid_period": "2026-12-25 to 2026-12-31",
+   "note": "",
+   "group_id": 165
+  },
+  {
+   "group_label": "Dried Fruits & Chocolate-Covered Nuts",
+   "group_label_zh": "乾果紅棗與朱古力果仁",
+   "category": "Bulk/Dried Food",
    "member_name": "Dried Pitted Prunes",
    "member_zh": "無核提子乾",
    "store": "Save-On-Foods",
@@ -7031,19 +7044,6 @@
    "price": 13.49,
    "unit": "ea",
    "valid_period": "2026-12-27 to 2027-01-01",
-   "note": "",
-   "group_id": 170
-  },
-  {
-   "group_label": "Tree Nuts & Mixed Nuts",
-   "group_label_zh": "杏仁核桃腰果與雜錦果仁",
-   "category": "Bulk/Dried Food",
-   "member_name": "Compliments Chocolate Covered Almonds or Raisins 900 g",
-   "member_zh": "Compliments巧克力覆蓋杏仁或葡萄乾900克",
-   "store": "FreshCo",
-   "price": 13.99,
-   "unit": "ea",
-   "valid_period": "2026-12-25 to 2026-12-31",
    "note": "",
    "group_id": 170
   },
