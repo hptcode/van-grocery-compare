@@ -1,5 +1,5 @@
 {
- "source_commit": "cbea902 2027-01-01 14:58:52 +0000 (last commit touching deploy/data.json)",
+ "source_commit": "a024449 2027-01-01 15:13:48 +0000 (last commit touching deploy/data.json)",
  "rows": [
   {
    "group_label": "Apples",
@@ -1640,8 +1640,8 @@
    "group_id": 36
   },
   {
-   "group_label": "Ginger Root.",
-   "group_label_zh": "薑根。",
+   "group_label": "Ginger",
+   "group_label_zh": "薑",
    "category": "Fresh Vegetables",
    "member_name": "Fresh Ginger Root",
    "member_zh": "新鮮大肉薑",
@@ -1653,8 +1653,8 @@
    "group_id": 37
   },
   {
-   "group_label": "Ginger Root.",
-   "group_label_zh": "薑根。",
+   "group_label": "Ginger",
+   "group_label_zh": "薑",
    "category": "Fresh Vegetables",
    "member_name": "Ginger root.",
    "member_zh": "薑根。",
